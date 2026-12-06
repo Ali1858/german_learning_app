@@ -412,7 +412,7 @@ mark.ck-hit{background:rgba(250,204,21,.5);color:inherit;border-radius:0;padding
     <button class="btn" id="btnFc" aria-haspopup="dialog">Flashcard</button>
     <button class="btn" id="btnComic" aria-haspopup="dialog">Comic</button>
     <button class="btn" id="btnCk" aria-haspopup="dialog">Chunks</button>
-    <a class="btn" id="btnSatz" href="satz.html" title="Satz Sets: Verben in Sätzen üben">Verben</a>
+    <button class="btn" id="btnSatz" aria-haspopup="dialog" title="Satz Sets: Verben in Sätzen üben">Verben</button>
     <button class="btn" id="btnDisplay" aria-expanded="true" aria-controls="panel">Display</button>
   </div>
   <div id="panel">
@@ -852,6 +852,8 @@ function fcDone(){
   $("fcX").onclick=fcClose; $("fcSet").onclick=()=>{FC.round=1;fcSetup();};
   $("fcRestart").onclick=()=>{FC.round=1;if(FC.source==="fails")fcStartFails(FC.mode);else fcStart(FC.mode);};
   if(m.length)$("fcAgain").onclick=()=>{const all=FC.deck;FC.round++;fcStart(FC.mode,m);FC.deck=all;};}
+/* ---------- Satz Sets (verb practice): a separate page, satz.html, next to this file (tools/build_satz.py) ---------- */
+$("btnSatz").onclick=()=>{location.href="satz.html";};
 $("btnFc").onclick=()=>fcOpen("words");$("btnCk").onclick=()=>fcOpen("chunks");
 /* ---------- comic: one comic per chapter (comic/chapters/chNN.js), drawn on demand ---------- */
 const COMIC=/*COMIC*/(()=>{const CHAPTERS=[],NOTES={};
