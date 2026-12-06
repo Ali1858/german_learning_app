@@ -19,14 +19,14 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
 --m:#7aa2ff;--f:#ff7a9a;--n:#4ade80;--nom:#2dd4bf;--akk:#b197fc;--dat:#fbbf24;--gen:#f472b6;--acc:#b197fc;color-scheme:dark}
 *,*::before,*::after{box-sizing:inherit}
 html,body{margin:0}
-body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:17px;line-height:1.5;-webkit-text-size-adjust:100%}
 button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 /* top bar (as on the story page) */
 .top{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:8px;padding:8px 12px;max-width:760px;margin:0 auto}
 .bar .ttl{flex:1;min-width:0;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.btn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;color:var(--fg);text-decoration:none;display:inline-flex;align-items:center}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 15px;font-size:15px;cursor:pointer;color:var(--fg);text-decoration:none;display:inline-flex;align-items:center}
 #panel{max-width:760px;margin:0 auto;padding:4px 14px 14px;max-height:62vh;overflow-y:auto;overscroll-behavior:contain}
 #panel[hidden]{display:none}
 .plab{font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:12px 0 6px}
@@ -46,27 +46,27 @@ button{font:inherit;color:inherit}
 .tools button{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
 button:focus-visible,input:focus-visible,.w:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 /* page */
-main{max-width:720px;margin:0 auto;padding:22px 18px 160px}
-.hero h1{font-family:var(--serif);font-weight:600;font-size:34px;line-height:1.15;margin:6px 0 4px;letter-spacing:-.01em}
-.hero .sub{color:var(--muted);font-family:var(--serif);font-style:italic;margin:0 0 16px}
+main{max-width:780px;margin:0 auto;padding:24px 20px 160px;transition:margin .2s}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:40px;line-height:1.15;margin:6px 0 4px;letter-spacing:-.01em}
+.hero .sub{color:var(--muted);font-family:var(--serif);font-style:italic;font-size:19px;margin:0 0 18px}
 .row{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
 .row::-webkit-scrollbar{display:none}
-.chip{white-space:nowrap;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:15px;cursor:pointer;flex:none}
+.chip{white-space:nowrap;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:7px 16px;font-size:16px;cursor:pointer;flex:none}
 .chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-#verbs .chip{font-size:14px;padding:5px 12px}
-.count{color:var(--muted);font-size:14px;margin:4px 0 0}
+#verbs .chip{font-size:15px;padding:6px 13px}
+.count{color:var(--muted);font-size:15px;margin:4px 0 0}
 /* sentences: one flowing column like the story text */
 #list{margin-top:14px}
 .s{display:grid;grid-template-columns:2.2em 1fr auto;gap:2px 10px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
 .s:first-child{border-top:0}
-.s .no{color:var(--muted);font-size:13px;padding-top:.9em;text-align:right;font-variant-numeric:tabular-nums}
-.txt{font-family:var(--serif);font-size:19.5px;line-height:2.15}
-.en{display:none;font-size:15px;line-height:1.5;color:var(--muted);margin:2px 0 4px;padding-left:10px;border-left:3px solid var(--line)}
+.s .no{color:var(--muted);font-size:14px;padding-top:.9em;text-align:right;font-variant-numeric:tabular-nums}
+.txt{font-family:var(--serif);font-size:22px;line-height:2.1}
+.en{display:none;font-size:16.5px;line-height:1.5;color:var(--muted);margin:2px 0 4px;padding-left:10px;border-left:3px solid var(--line)}
 body.tr .en{display:block}
-.play{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:50%;width:36px;height:36px;cursor:pointer;font-size:13px;margin-top:.5em}
-.vt{display:none;font-size:12px;font-weight:700;color:var(--muted);margin-top:2px;letter-spacing:.02em}
+.play{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:13px;margin-top:.5em}
+.vt{display:none;font-size:13px;font-weight:700;color:var(--muted);margin-top:2px;letter-spacing:.02em}
 body.vtags .vt{display:block}
-.b1n{display:none;font-size:12.5px;color:var(--muted);margin-top:2px}
+.b1n{display:none;font-size:13.5px;color:var(--muted);margin-top:2px}
 body.b1 .b1n{display:block}
 .w{border-radius:4px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .w.sel{background:rgba(250,204,21,.3)}
@@ -84,12 +84,23 @@ body.nw .cwd{background:var(--new);border-radius:5px;padding:1px 3px}
 /* tap sheet */
 .sheet{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -10px 34px rgba(10,14,22,.22);border-radius:16px 16px 0 0;padding:16px 18px calc(env(safe-area-inset-bottom,0px) + 20px);display:none;z-index:40}
 .sheet.on{display:block}
-.sheet .in{max-width:720px;margin:0 auto;display:grid;gap:6px;font-size:16px}
-.sheet h2{font-family:var(--serif);font-weight:600;font-size:23px;margin:0}
+.sheet .in{max-width:720px;margin:0 auto;display:grid;gap:7px;font-size:17px}
+.sheet h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0}
+.pp{margin-top:4px;padding-top:8px;border-top:1px solid var(--line)}
+.pp small{display:block;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pp div{padding:4px 0 4px 10px;border-left:3px solid var(--c,var(--line));margin:4px 0;line-height:1.35}
+.pp b{font-family:var(--serif)}.pp i{font-family:var(--serif)}.pp span{display:block;color:var(--muted);font-size:14.5px}
+@media (min-width:700px){
+  .sheet{left:auto;right:18px;bottom:18px;width:380px;max-height:calc(100vh - 100px);overflow-y:auto;border:1px solid var(--line);border-radius:16px}
+}
+@media (min-width:1100px){
+  .sheet{top:76px;bottom:auto}
+  body.son main{margin-left:max(18px,calc((100vw - 780px - 400px)/2))}
+}
 .sheet .x{position:absolute;right:10px;top:8px;border:0;background:none;color:var(--muted);font-size:24px;cursor:pointer;padding:6px 10px}
 .sheet .chip{font-size:14px;padding:5px 12px}
 .pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;margin-right:4px;border:1px solid var(--line)}
-@media (max-width:480px){.txt{font-size:18.5px}.hero h1{font-size:29px}.bar{gap:5px;padding:8px}.bar .btn{padding:6px 10px;font-size:13px}}
+@media (max-width:480px){.txt{font-size:20px}.hero h1{font-size:32px}main{padding:20px 14px 160px}.bar{gap:5px;padding:8px}.bar .btn{padding:6px 10px;font-size:13px}}
 </style>
 </head>
 <body class="gen cas trg end b1 nw">
@@ -134,7 +145,8 @@ const GEN={m:'der',f:'die',n:'das'};
 const KIND={perfekt:'Perfekt',nebensatz:'Verb at the end (subordinate clause)',rel:'Relative clause',modal:'Modal verb + infinitive at the end',imperativ:'Imperative',trennbar:'Separable verb: prefix at the end',zuinf:'zu + infinitive',reflex:'Reflexive verb',inversion:'Inversion: verb in position 2'};
 const TOG=[['gen','Gender colors'],['cas','Case underlines'],['trg','Trigger colors'],['end','Ending cues'],['b1','B1 hints'],['nw','New-word highlight'],['vtags','Verb tags'],['tr','Translation']];
 const MODES={full:['gen','cas','trg','end','b1','nw'],case:['cas','trg'],plain:[]};
-let on=new Set(MODES.full),filter=null,fsz=19.5,rate=0.7,sel=null;
+const PREP=/*PREP*/{"anfangen":[["mit","Dat","mit der Arbeit anfangen","to start (with) work"]],"aufstehen":[],"aufmachen":[],"zumachen":[],"aufräumen":[],"einkaufen":[["bei","Dat","beim Bäcker einkaufen","to shop at the baker's"],["für","Akk","für das Wochenende einkaufen","to shop for the weekend"]],"einladen":[["zu","Dat","zum Essen einladen","to invite to dinner"]],"anrufen":[["bei","Dat","bei der Firma anrufen","to call the company"]],"abholen":[["von","Dat","vom Bahnhof abholen","to pick up from the station"]],"ausgehen":[["mit","Dat","mit Freunden ausgehen","to go out with friends"],["von","Dat","von etwas ausgehen","to assume something"]],"ankommen":[["in","Dat","in Berlin ankommen","to arrive in Berlin"],["auf","Akk","Es kommt auf das Wetter an.","It depends on the weather."]],"zurückkommen":[["aus","Dat","aus dem Urlaub zurückkommen","to come back from holiday"],["nach","Dat","nach Hause zurückkommen","to come back home"]],"mitbringen":[["zu","Dat","zur Party mitbringen","to bring along to the party"]],"mitkommen":[["zu","Dat","zum Konzert mitkommen","to come along to the concert"],["mit","Dat","mit uns mitkommen","to come along with us"]],"fernsehen":[],"vorhaben":[],"vorbereiten":[["auf","Akk","sich auf die Prüfung vorbereiten","to prepare for the exam"]],"ausfallen":[["wegen","Gen","wegen Krankheit ausfallen","to be cancelled because of illness"]],"umziehen":[["nach","Dat","nach Köln umziehen","to move to Cologne"],["in","Akk","in eine neue Wohnung umziehen","to move into a new flat"]],"ausziehen":[["aus","Dat","aus der Wohnung ausziehen","to move out of the flat"]],"anziehen":[],"aufhören":[["mit","Dat","mit dem Rauchen aufhören","to stop smoking"]],"zuhören":[],"abfahren":[["von","Dat","von Gleis 3 abfahren","to leave from platform 3"],["nach","Dat","nach München abfahren","to leave for Munich"]],"einschlafen":[["vor","Dat","vor dem Fernseher einschlafen","to fall asleep in front of the TV"]],"aufwachen":[["von","Dat","vom Lärm aufwachen","to wake up from the noise"]],"nachdenken":[["über","Akk","über das Angebot nachdenken","to think about the offer"]],"stattfinden":[["in","Dat","im Büro stattfinden","to take place in the office"]],"teilnehmen":[["an","Dat","am Kurs teilnehmen","to take part in the course"]],"weitergehen":[["mit","Dat","Wie geht es mit dem Projekt weiter?","How does the project continue?"]],"hinsetzen":[["auf","Akk","sich auf den Stuhl hinsetzen","to sit down on the chair"]],"aussehen":[["wie","Nom","wie ein Arzt aussehen","to look like a doctor"]],"anmelden":[["für","Akk","sich für den Kurs anmelden","to sign up for the course"],["bei","Dat","sich beim Amt anmelden","to register at the office"]],"abmelden":[["von","Dat","sich vom Kurs abmelden","to cancel the course"],["bei","Dat","sich beim Amt abmelden","to deregister at the office"]],"einsteigen":[["in","Akk","in den Zug einsteigen","to get on the train"]],"aussteigen":[["aus","Dat","aus dem Bus aussteigen","to get off the bus"]],"umsteigen":[["in","Akk","in die S-Bahn umsteigen","to change to the S-Bahn"]],"abgeben":[["bei","Dat","beim Lehrer abgeben","to hand in to the teacher"]],"aufpassen":[["auf","Akk","auf die Kinder aufpassen","to look after the children"]],"wegfahren":[["für","Akk","für eine Woche wegfahren","to go away for a week"]],"weggehen":[["von","Dat","von zu Hause weggehen","to leave home"]],"herausfinden":[],"auffallen":[],"vorschlagen":[],"annehmen":[],"zurückgeben":[],"loslassen":[],"losgehen":[],"kennenlernen":[["auf","Dat","auf einer Party kennenlernen","to meet at a party"]],"spazieren gehen":[["in","Dat","im Park spazieren gehen","to go for a walk in the park"]],"verstehen":[["unter","Dat","Was verstehst du unter Glück?","What do you mean by happiness?"],["sich mit","Dat","sich gut mit jemandem verstehen","to get on well with someone"]],"bekommen":[["von","Dat","ein Geschenk von der Oma bekommen","to get a present from Grandma"],["zu","Dat","zum Geburtstag bekommen","to get for one's birthday"]],"besuchen":[],"bezahlen":[["für","Akk","für das Essen bezahlen","to pay for the meal"],["mit","Dat","mit Karte bezahlen","to pay by card"]],"beginnen":[["mit","Dat","mit dem Kurs beginnen","to begin the course"]],"empfehlen":[],"entschuldigen":[["für","Akk","sich für die Verspätung entschuldigen","to apologise for being late"],["bei","Dat","sich bei der Lehrerin entschuldigen","to apologise to the teacher"]],"erzählen":[["von","Dat","von der Reise erzählen","to tell about the trip"],["über","Akk","über die Familie erzählen","to talk about the family"]],"erklären":[],"vergessen":[],"verlieren":[["gegen","Akk","gegen Bayern verlieren","to lose against Bayern"]],"versuchen":[],"gehören":[["zu","Dat","zur Familie gehören","to be part of the family"]],"gefallen":[],"zerstören":[],"verkaufen":[["an","Akk","das Auto an einen Freund verkaufen","to sell the car to a friend"],["für","Akk","für 100 Euro verkaufen","to sell for 100 euros"]],"vergleichen":[["mit","Dat","Berlin mit München vergleichen","to compare Berlin with Munich"]],"verbringen":[["mit","Dat","Zeit mit der Familie verbringen","to spend time with the family"]],"versprechen":[],"verbieten":[],"verbessern":[],"verdienen":[["mit","Dat","Geld mit Musik verdienen","to earn money with music"]],"vermissen":[],"verändern":[],"verlassen":[["sich auf","Akk","sich auf einen Freund verlassen","to rely on a friend"]],"benutzen":[["für","Akk","für die Arbeit benutzen","to use for work"]],"bestellen":[["bei","Dat","beim Kellner bestellen","to order from the waiter"],["für","Akk","für zwei Personen bestellen","to order for two people"]],"beschreiben":[],"bemerken":[],"bewegen":[],"bewerben":[["um","Akk","sich um eine Stelle bewerben","to apply for a job"],["bei","Dat","sich bei einer Firma bewerben","to apply to a company"]],"bedeuten":[["für","Akk","Das bedeutet viel für mich.","That means a lot to me."]],"entdecken":[],"entscheiden":[["für","Akk","sich für die Stelle entscheiden","to decide on the job"],["gegen","Akk","sich gegen das Angebot entscheiden","to decide against the offer"]],"entwickeln":[],"erreichen":[],"erinnern":[["an","Akk","sich an den Urlaub erinnern","to remember the holiday"]],"erlauben":[],"erfahren":[["von","Dat","von einem Freund erfahren","to find out from a friend"],["über","Akk","etwas über die Stadt erfahren","to learn something about the city"]],"erwarten":[["von","Dat","viel von jemandem erwarten","to expect a lot from someone"]],"erhalten":[["von","Dat","einen Brief von der Bank erhalten","to receive a letter from the bank"]],"erscheinen":[["in","Dat","in der Zeitung erscheinen","to appear in the newspaper"]],"gebrauchen":[["für","Akk","für die Küche gebrauchen","to use for the kitchen"]],"genießen":[],"gewinnen":[["gegen","Akk","gegen das andere Team gewinnen","to win against the other team"]],"missbrauchen":[],"missverstehen":[],"empfangen":[],"enttäuschen":[["von","Dat","von jemandem enttäuscht sein","to be disappointed by someone"]],"verschwinden":[["aus","Dat","aus dem Zimmer verschwinden","to disappear from the room"]],"sein":[["in","Dat","in der Küche sein","to be in the kitchen"],["bei","Dat","bei Freunden sein","to be at friends' (place)"]],"haben":[["Angst vor","Dat","Angst vor Hunden haben","to be afraid of dogs"],["Lust auf","Akk","Lust auf Eis haben","to feel like ice cream"]],"werden":[["zu","Dat","zu Eis werden","to turn into ice"]],"gehen":[["zu","Dat","zum Arzt gehen","to go to the doctor"],["nach","Dat","nach Hause gehen","to go home"],["in","Akk","ins Kino gehen","to go to the cinema"]],"kommen":[["aus","Dat","aus Spanien kommen","to come from Spain"],["zu","Dat","zu uns kommen","to come to us"]],"fahren":[["mit","Dat","mit dem Bus fahren","to go by bus"],["nach","Dat","nach Berlin fahren","to go to Berlin"],["zu","Dat","zur Arbeit fahren","to drive to work"]],"essen":[["zu","Dat","zu Mittag essen","to have lunch"]],"trinken":[["auf","Akk","auf deine Gesundheit trinken","to drink to your health"]],"lesen":[["über","Akk","über die Geschichte lesen","to read about history"],["in","Dat","in der Zeitung lesen","to read in the newspaper"]],"schreiben":[["an","Akk","eine E-Mail an den Chef schreiben","to write an email to the boss"],["über","Akk","über die Reise schreiben","to write about the trip"]],"sprechen":[["mit","Dat","mit der Lehrerin sprechen","to speak with the teacher"],["über","Akk","über das Problem sprechen","to talk about the problem"],["von","Dat","von der Arbeit sprechen","to talk of work"]],"sehen":[["aus","Dat","aus dem Fenster sehen","to look out of the window"]],"nehmen":[["für","Akk","sich Zeit für die Familie nehmen","to take time for the family"]],"geben":[["für","Akk","Geld für Kleidung geben","to give money for clothes"]],"schlafen":[["bei","Dat","bei einem Freund schlafen","to sleep at a friend's"]],"laufen":[["zu","Dat","zum Bahnhof laufen","to walk to the station"],["durch","Akk","durch den Park laufen","to walk through the park"]],"tragen":[["zu","Dat","den Koffer zum Auto tragen","to carry the case to the car"]],"wissen":[["von","Dat","von dem Problem wissen","to know about the problem"],["über","Akk","viel über Musik wissen","to know a lot about music"]],"kennen":[["aus","Dat","jemanden aus der Schule kennen","to know someone from school"]],"denken":[["an","Akk","an die Familie denken","to think of the family"],["über","Akk","Was denkst du über …?","What do you think about …?"]],"bringen":[["zu","Dat","zum Arzt bringen","to take to the doctor"]],"finden":[],"helfen":[["bei","Dat","bei den Hausaufgaben helfen","to help with the homework"]],"stehen":[["auf","Dat","Das steht auf dem Zettel.","That's (written) on the note."],["vor","Dat","vor der Tür stehen","to stand in front of the door"]],"liegen":[["auf","Dat","auf dem Tisch liegen","to lie on the table"],["an","Dat","Das liegt an dir.","That's because of you."]],"sitzen":[["auf","Dat","auf dem Sofa sitzen","to sit on the sofa"],["an","Dat","am Tisch sitzen","to sit at the table"]],"fliegen":[["nach","Dat","nach Spanien fliegen","to fly to Spain"],["mit","Dat","mit Lufthansa fliegen","to fly with Lufthansa"]],"fallen":[["auf","Akk","auf den Boden fallen","to fall onto the floor"],["von","Dat","vom Stuhl fallen","to fall off the chair"]],"halten":[["von","Dat","Was hältst du von der Idee?","What do you think of the idea?"],["für","Akk","jemanden für klug halten","to consider someone clever"]],"lassen":[],"rufen":[["nach","Dat","nach Hilfe rufen","to call for help"]],"waschen":[],"ziehen":[["an","Dat","an der Tür ziehen","to pull at the door"],["nach","Dat","nach Köln ziehen","to move to Cologne"]],"schneiden":[["in","Akk","in Stücke schneiden","to cut into pieces"]],"werfen":[["in","Akk","in den Müll werfen","to throw in the bin"]],"bieten":[],"bitten":[["um","Akk","um Hilfe bitten","to ask for help"]],"bleiben":[["bei","Dat","bei Freunden bleiben","to stay with friends"],["in","Dat","in Berlin bleiben","to stay in Berlin"]],"brechen":[],"schwimmen":[["in","Dat","im See schwimmen","to swim in the lake"]],"singen":[["von","Dat","von der Liebe singen","to sing about love"]],"springen":[["in","Akk","ins Wasser springen","to jump into the water"],["über","Akk","über den Bach springen","to jump over the stream"]],"treffen":[["sich mit","Dat","sich mit Freunden treffen","to meet up with friends"]],"sterben":[["an","Dat","an einer Krankheit sterben","to die of an illness"]],"laden":[],"schließen":[],"gelingen":[],"riechen":[["nach","Dat","nach Kaffee riechen","to smell of coffee"]],"tun":[["für","Akk","etwas für die Gesundheit tun","to do something for one's health"]],"mögen":[],"können":[],"müssen":[],"wollen":[],"sollen":[],"dürfen":[],"machen":[["aus","Dat","Was machst du aus …?","What do you make of …?"]],"arbeiten":[["bei","Dat","bei einer Firma arbeiten","to work for a company"],["als","Nom","als Lehrer arbeiten","to work as a teacher"],["an","Dat","an einem Projekt arbeiten","to work on a project"]],"wohnen":[["in","Dat","in Heidelberg wohnen","to live in Heidelberg"],["bei","Dat","bei den Eltern wohnen","to live with one's parents"]],"lernen":[["für","Akk","für die Prüfung lernen","to study for the exam"],["aus","Dat","aus Fehlern lernen","to learn from mistakes"]],"brauchen":[["für","Akk","Zeit für die Arbeit brauchen","to need time for work"]],"fragen":[["nach","Dat","nach dem Weg fragen","to ask the way"]],"antworten":[["auf","Akk","auf eine E-Mail antworten","to answer an email"]],"suchen":[["nach","Dat","nach dem Schlüssel suchen","to look for the key"]],"warten":[["auf","Akk","auf den Bus warten","to wait for the bus"]],"zeigen":[["auf","Akk","auf das Bild zeigen","to point at the picture"]],"kochen":[["für","Akk","für die Familie kochen","to cook for the family"]],"spielen":[["mit","Dat","mit den Kindern spielen","to play with the children"],["gegen","Akk","gegen Köln spielen","to play against Cologne"]],"kaufen":[["bei","Dat","beim Bäcker kaufen","to buy at the baker's"],["für","Akk","für die Party kaufen","to buy for the party"]],"öffnen":[],"glauben":[["an","Akk","an Gott glauben","to believe in God"]],"leben":[["in","Dat","in einer Stadt leben","to live in a city"],["von","Dat","von wenig Geld leben","to live on little money"]],"lieben":[],"hören":[["von","Dat","von einem Freund hören","to hear from a friend"],["auf","Akk","auf die Eltern hören","to listen to (obey) one's parents"]],"feiern":[],"fehlen":[],"reisen":[["nach","Dat","nach Italien reisen","to travel to Italy"],["mit","Dat","mit dem Zug reisen","to travel by train"]],"bauen":[["auf","Akk","auf jemanden bauen","to count on someone"]],"putzen":[],"tanzen":[["mit","Dat","mit der Partnerin tanzen","to dance with one's partner"]],"studieren":[["an","Dat","an der Universität studieren","to study at the university"]],"sich freuen":[["auf","Akk","sich auf das Wochenende freuen","to look forward to the weekend"],["über","Akk","sich über das Geschenk freuen","to be pleased about the present"]],"sich interessieren":[["für","Akk","sich für Musik interessieren","to be interested in music"]],"sich fühlen":[],"sich ausruhen":[["von","Dat","sich von der Arbeit ausruhen","to rest after work"]],"sich entspannen":[["bei","Dat","sich bei Musik entspannen","to relax with music"]],"sich beeilen":[["mit","Dat","sich mit der Arbeit beeilen","to hurry with the work"]],"sich ärgern":[["über","Akk","sich über den Lärm ärgern","to be annoyed about the noise"]],"sich vorstellen":[["bei","Dat","sich bei der Firma vorstellen","to have an interview at the company"]],"sich setzen":[["auf","Akk","sich auf das Sofa setzen","to sit down on the sofa"],["an","Akk","sich an den Tisch setzen","to sit down at the table"]],"sich legen":[["auf","Akk","sich auf das Bett legen","to lie down on the bed"],["in","Akk","sich ins Bett legen","to get into bed"]],"sich streiten":[["mit","Dat","sich mit dem Bruder streiten","to argue with one's brother"],["über","Akk","sich über Geld streiten","to argue about money"]],"sich verabreden":[["mit","Dat","sich mit Anna verabreden","to arrange to meet Anna"],["für","Akk","sich für Samstag verabreden","to arrange to meet on Saturday"]],"sich kümmern":[["um","Akk","sich um die Kinder kümmern","to take care of the children"]],"sich verlieben":[["in","Akk","sich in einen Mann verlieben","to fall in love with a man"]],"sich unterhalten":[["mit","Dat","sich mit den Gästen unterhalten","to talk with the guests"],["über","Akk","sich über die Reise unterhalten","to chat about the trip"]],"sich verspäten":[["um","Akk","sich um zehn Minuten verspäten","to be ten minutes late"]],"sich duschen":[],"sich rasieren":[],"sich beschweren":[["über","Akk","sich über den Lärm beschweren","to complain about the noise"],["bei","Dat","sich beim Vermieter beschweren","to complain to the landlord"]],"sich bedanken":[["für","Akk","sich für die Hilfe bedanken","to say thank you for the help"],["bei","Dat","sich bei der Gastgeberin bedanken","to thank the hostess"]]}/*PREP*/;   // usual prepositions per verb (satz/prepositions.json, filled by tools/build_satz.py)
+let on=new Set(MODES.full),filter=null,fsz=22,rate=0.7,sel=null;
 const $=id=>document.getElementById(id);
 function store(k,v){try{if(v===undefined)return localStorage.getItem('s1'+k);localStorage.setItem('s1'+k,v)}catch(e){return null}}
 function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
@@ -162,7 +174,7 @@ function render(){
   const show=!filter||s.verbs.includes(filter);if(show)n++;
   const b1=new Set();s.b1.forEach(p=>p.i.forEach(i=>b1.add(i)));
   const kinds=[...new Set(s.b1.map(p=>KIND[p.k]))];
-  return `<article class="s${show?'':' dim'}" ${show?'':'hidden'}><div class="no">${s.id}</div><div><div class="txt"${fsz!==19.5?` style="font-size:${fsz}px"`:''}>${s.tokens.map((t,i)=>wordHtml(s,t,i,b1)).join('')}</div><div class="vt">${s.verbs.join(' · ')}</div><div class="b1n">${kinds.join(' · ')}</div><div class="en">${esc(s.en)}</div></div><button class="play" data-p="${s.id}" aria-label="Play sentence ${s.id}">▶</button></article>`}).join('');
+  return `<article class="s${show?'':' dim'}" ${show?'':'hidden'}><div class="no">${s.id}</div><div><div class="txt"${fsz!==22?` style="font-size:${fsz}px"`:''}>${s.tokens.map((t,i)=>wordHtml(s,t,i,b1)).join('')}</div><div class="vt">${s.verbs.join(' · ')}</div><div class="b1n">${kinds.join(' · ')}</div><div class="en">${esc(s.en)}</div></div><button class="play" data-p="${s.id}" aria-label="Play sentence ${s.id}">▶</button></article>`}).join('');
  $('count').textContent=n+' of '+DATA.length+' sentences'}
 function buildVerbs(){
  const cnt={};DATA.forEach(s=>s.verbs.forEach(v=>cnt[v]=(cnt[v]||0)+1));
@@ -175,18 +187,22 @@ $('sets').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)lo
 async function loadSet(n){
  cur=n;filter=null;store('set',n);buildSets();
  $('h1').textContent='Satz Set '+n;$('ttl').textContent='Satz Set '+n+' · '+SETS[n].theme;$('sub').textContent='Loading...';
- $('sheet').classList.remove('on');
+ $('sheet').classList.remove('on');document.body.classList.remove('son');
  try{DATA=SATZDATA[n];if(!DATA)throw 0}catch(e){DATA=[];$('sub').textContent='Could not load this set. Reload the page.';$('list').innerHTML='';return}
  $('sub').textContent=SETS[n].theme+'. '+DATA.length+' sentences, '+SETS[n].verbs.length+' target verbs.';
  buildVerbs();render();window.scrollTo(0,0)}
 function speak(text){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='de-DE';u.rate=rate;
  const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.startsWith('de'));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+// usual prepositions of a verb (+ case), with an example; nothing if the verb has no typical one
+const CASEC={Akk:'var(--akk)',Dat:'var(--dat)',Gen:'var(--gen)',Nom:'var(--nom)'};
+function prepHtml(v){const L=PREP[v];if(!L||!L.length)return '';
+ return `<div class="pp"><small>Usual prepositions</small>${L.map(([p,c,ex,en])=>`<div style="--c:${CASEC[c]||'var(--line)'}"><b>${esc(p)}</b> + ${c} · <i>${esc(ex)}</i><span>${esc(en)}</span></div>`).join('')}</div>`}
 function showSheet(el){
  const s=DATA.find(x=>x.id==el.dataset.s),t=s.tokens[+el.dataset.i];
  document.querySelectorAll('.w.sel').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');
  let h='';const key=t.t.toLowerCase();
  if(t.tv){const v=VERBS[t.tv];
-  h+=`<h2>${t.tv}</h2><div>${v.en} <span class="pill">${v.grp}</span></div><div><b>er/sie/es:</b> ${v.er} &nbsp; <b>Perfekt:</b> ${v.perf}</div><div style="color:var(--mute)">${v.note}</div>`}
+  h+=`<h2>${t.tv}</h2><div>${v.en} <span class="pill">${v.grp}</span></div><div><b>er/sie/es:</b> ${v.er} &nbsp; <b>Perfekt:</b> ${v.perf}</div><div style="color:var(--muted)">${v.note}</div>`+prepHtml(t.tv)}
  else if(t.tvp){h+=`<h2>${esc(t.t)}</h2><div>Separable prefix. It belongs to <b>${esc(s.verbs.filter(v=>VERBS[v].grp==='separable'||v==='sich vorstellen').join(', '))}</b> and sits at the end of the clause.</div>`}
  else{
   const g=GLOSS[key]||GLOSS[(t.lem||'').toLowerCase()];
@@ -195,20 +211,20 @@ function showSheet(el){
   if(g)h+=`<div>${g}</div>`;
   const pills=[];if(t.g)pills.push(GEN[t.g]);if(t.c)pills.push(t.c);if(t.trig)pills.push('triggers '+t.trig);
   if(pills.length)h+=`<div>${pills.map(p=>`<span class="pill">${p}</span>`).join('')}</div>`;
-  if(!g&&!pills.length)h+=`<div style="color:var(--mute)">${esc(t.lem&&t.lem!=='--'?t.lem:'')}</div>`}
+  if(!g&&!pills.length)h+=`<div style="color:var(--muted)">${esc(t.lem&&t.lem!=='--'?t.lem:'')}</div>`}
  const pat=s.b1.filter(p=>p.i.includes(+el.dataset.i)).map(p=>KIND[p.k]);
- if(pat.length)h+=`<div style="color:var(--mute)">${pat.join(' · ')}</div>`;
+ if(pat.length)h+=`<div style="color:var(--muted)">${pat.join(' · ')}</div>`;
  h+=`<div><button type="button" class="chip" id="sayw">▶ Say word</button></div>`;
- $('sin').innerHTML=h;$('sheet').classList.add('on');
+ $('sin').innerHTML=h;$('sheet').classList.add('on');document.body.classList.add('son');
  $('sayw').onclick=()=>speak(t.t)}
 $('list').addEventListener('click',e=>{
  const p=e.target.closest('.play');if(p){const s=DATA.find(x=>x.id==p.dataset.p);speak(s.de);return}
  const w=e.target.closest('.w');if(w)showSheet(w)});
 $('list').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('w')){e.preventDefault();showSheet(e.target)}});
-$('close').onclick=()=>{$('sheet').classList.remove('on');document.querySelectorAll('.w.sel').forEach(x=>x.classList.remove('sel'))};
+$('close').onclick=()=>{$('sheet').classList.remove('on');document.body.classList.remove('son');document.querySelectorAll('.w.sel').forEach(x=>x.classList.remove('sel'))};
 $('speed').onclick=()=>{rate=rate===0.7?0.5:rate===0.5?0.9:0.7;$('speed').textContent='Speed: '+(rate===0.5?'very slow':rate===0.7?'slow':'normal')};
-$('fs').onclick=()=>{fsz=fsz>=27.5?17.5:fsz+2;$('fs').textContent='Text size: '+fsz+' px';render();store('fs2',fsz)};
-try{const o=store('on');if(o!==null&&o!==undefined)on=new Set(o.split(',').filter(Boolean));const f=+store('fs2');if(f)fsz=f}catch(e){}
+$('fs').onclick=()=>{fsz=fsz>=30?18:fsz+2;$('fs').textContent='Text size: '+fsz+' px';render();store('fs3',fsz)};
+try{const o=store('on');if(o!==null&&o!==undefined)on=new Set(o.split(',').filter(Boolean));const f=+store('fs3');if(f)fsz=f}catch(e){}
 buildToggles();applyCls();
 if(![...Object.values(MODES)].some(m=>m.length===on.size&&m.every(k=>on.has(k)))===false){}
 setModeBtn(Object.keys(MODES).find(k=>MODES[k].length===on.size&&MODES[k].every(x=>on.has(x)))||null);
