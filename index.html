@@ -519,6 +519,44 @@ body.story .page{padding:0;max-width:none}
 @media (max-width:759px){.ptext{font-size:17.5px}.popt{height:34px;padding:0 11px;font-size:14px}}
 .psec{font-size:14px;font-weight:700;margin:12px 0 0;display:flex;gap:8px;align-items:baseline}.psec small{color:var(--muted);font-weight:500}
 .pbox span.used{text-decoration:line-through;opacity:.5}
+/* ── Schreiben (app/write.js) ── */
+.wreg{margin:0}.wreg a{cursor:pointer}
+.wframe{padding:6px 18px}.wfr{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line2);align-items:baseline}.wfr:first-child{border-top:0}
+.wk{font-size:12px;font-weight:700;color:var(--brand-ink);background:var(--brand-soft);border-radius:6px;padding:3px 8px;justify-self:start}
+.wfr p,.kr p{margin:0;font-family:var(--serif);font-size:16px;line-height:1.55;color:var(--fg)}.wfr small,.kr small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.wkit{columns:2;column-gap:14px}.kcard{break-inside:avoid;margin-bottom:14px;padding:16px 18px}.kcard h3{font-size:15.5px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}.kcard h3 small{color:var(--faint);font-weight:500;font-size:12.5px}
+.kcard .wnote{margin:4px 0 6px}.kr{padding:8px 0;border-top:1px solid var(--line2)}.kcard h3+.kr,.kcard .wnote+.kr{border-top:0}
+.wh{font-size:13px;color:var(--muted);font-weight:600;margin:16px 0 8px}
+.wpts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.wpts span{display:flex;gap:9px;align-items:flex-start;font-size:14px;color:var(--fg2);background:var(--hover);border-radius:9px;padding:8px 10px}
+.pd{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;font-style:normal;color:#fff;background:var(--faint)}
+.pd.p1{background:var(--brand)}.pd.p2{background:var(--st)}.pd.p3{background:var(--b1)}.pd.p4{background:var(--ok)}
+.wred{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 22px}.wred h4{font-size:13px;color:var(--b1);margin:8px 0 2px;text-transform:uppercase;letter-spacing:.04em}.wred .kr:first-of-type{border-top:0}
+.wtask{background:var(--warn-soft);border-radius:10px;padding:12px 14px;font-size:14px;margin-bottom:14px}
+.mail{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:6px 0}
+.ml{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;padding:9px 16px 9px 12px;border-left:3px solid transparent;cursor:pointer}.ml:hover{background:var(--hover)}
+.ml.p1{border-left-color:var(--brand)}.ml.p2{border-left-color:var(--st)}.ml.p3{border-left-color:var(--b1)}.ml.p4{border-left-color:var(--ok)}
+.ml .mt{font-size:11.5px;font-weight:600;color:var(--faint);padding-top:4px}.ml p{margin:0;font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--fg)}
+.ml small{display:none;color:var(--muted);font-size:13px;margin-top:3px}.ml.sh small{display:block}
+.wg h3{font-size:15.5px;display:flex;align-items:center;gap:10px}.wg>small{display:block;color:var(--muted);font-size:12.5px;margin:4px 0 8px}
+.wex{margin:6px 0;font-family:var(--serif);font-size:15.5px;color:var(--fg)}.wex b{color:var(--b1)}.wtip{margin:10px 0 0;font-size:13px;color:var(--muted);border-top:1px solid var(--line2);padding-top:8px}
+.wrun{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px;align-items:start}.wleft{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}
+.inmail{font-family:var(--serif);font-size:15px;line-height:1.65;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--fg)}
+.wchk{display:grid;gap:6px}.wchk label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:9px;background:var(--hover);cursor:pointer;font-size:14px}.wchk label.on{background:var(--ok-soft)}.wchk label.on span{text-decoration:line-through;color:var(--muted)}
+.wfold{margin-top:14px;border-top:1px solid var(--line2);padding-top:10px}.wfold summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--brand-ink)}.wfold h4{font-size:12.5px;color:var(--b1);margin:12px 0 0;text-transform:uppercase;letter-spacing:.04em}.wfold .ins{margin-top:10px}
+.wbar{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.wtime{display:flex;align-items:center;gap:8px;height:38px;padding:0 12px;border-radius:9px;background:var(--panel);border:1px solid var(--line);font-variant-numeric:tabular-nums}.wtime b{font-size:16px;min-width:46px}
+.wtime.run{border-color:var(--brand);color:var(--brand-ink)}.wtime.late b{color:var(--red)}
+.wta{width:100%;min-height:440px;resize:vertical;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--fg);font-family:var(--serif);font-size:16.5px;line-height:1.75;padding:16px 18px;box-shadow:var(--sh1)}
+.wta:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.wh2{display:grid;grid-template-columns:22px auto minmax(0,1fr);gap:8px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line2);font-size:13.5px}.wh2:first-child{border-top:0}
+.wh2 i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:12px;align-self:center}
+.wh2.ok i{background:var(--ok-soft);color:var(--ok)}.wh2.warn i{background:var(--warn-soft);color:var(--cdk)}.wh2.bad i{background:var(--red-soft);color:var(--red)}.wh2 span{color:var(--muted)}
+@media (max-width:1099px){.wrun{grid-template-columns:minmax(0,1fr)}.wleft{position:static;max-height:none}}
+@media (max-width:759px){.wkit{columns:1}.wpts,.wred{grid-template-columns:minmax(0,1fr)}.wfr{grid-template-columns:minmax(0,1fr);gap:4px}.ml{grid-template-columns:minmax(0,1fr);gap:2px}.wta{min-height:340px}.wh2{grid-template-columns:22px minmax(0,1fr)}.wh2 span{grid-column:2}}
+.tstep p b{display:inline;margin:0;font-size:inherit;color:var(--fg2)}
+.wmore{border:1px solid var(--line);border-radius:12px;margin-top:10px;background:var(--panel)}.wmore>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px}.wmore>summary::-webkit-details-marker{display:none}
+.wmore>summary b{display:block;font-size:14.5px;color:var(--fg)}.wmore>summary small{color:var(--muted);font-size:12.5px}.wmore>summary svg{transition:transform .15s;color:var(--faint)}.wmore[open]>summary svg{transform:rotate(90deg)}.wmore[open]{padding-bottom:14px}.wmore>*:not(summary){margin-left:14px;margin-right:14px}
+.wadd{font-style:normal;color:var(--ok);font-weight:700}
 </style>
 </head>
 <body>
@@ -7298,6 +7336,371 @@ window.SB_POOL = [
 
 </script>
 <script>
+/* Schreiben (#schreiben): telc B1 Schriftlicher Ausdruck – one email (informal du / semi-formal Sie), 4 Leitpunkte, 30 min.
+   Method · phrase kit (du/Sie) · 6 scenarios with model emails · grammar & mistakes · 12 practice prompts.
+   Kit rows: [du, Sie, English] – Sie 0 = same as du, "" = only for du; du "" = only for Sie.
+   Model lines: {p, s, e} – p = "b" Betreff, "a" Anrede, "e" Einleitung, 1–4 Leitpunkt, "s" Schluss, "g" Gruß.
+   {N} = the learner's first name (from the profile). Model style: simple, correct B1 – safe to memorize. */
+window.SCHREIBEN = {
+  facts: [
+    ["Time","30 min","one email"],
+    ["Task","4 points","answer ALL four"],
+    ["Length","110–150","words – more = more mistakes"],
+    ["Points","45","of 225 written"]
+  ],
+  intro: "**Schreiben is the most predictable part of the exam.** The task is always an email with 4 points, du or Sie. With one learned frame and a few phrases per scenario you can write a safe text in 30 minutes – even at A2+.",
+  grading: [
+    "**1 · Task (Aufgabenbewältigung)** – all 4 points answered, each clearly. A missing point costs the most. A memorised text that doesn't fit the task can get 0 in total.",
+    "**2 · Communication (Kommunikative Gestaltung)** – right register (du/Sie) all the way, Betreff, Anrede, opening, closing, Gruß, and sentences linked with weil, deshalb, außerdem …",
+    "**3 · Accuracy (Formale Richtigkeit)** – mistakes count less if the reader still understands. Short correct sentences beat long broken ones."
+  ],
+  time: [
+    ["0–5 min","Read & plan","du or Sie? Number the 4 points in a good order. Note 2 ideas (keywords) per point."],
+    ["5–25 min","Write","Frame first (Betreff, Anrede, opening). Then 2–3 sentences per point. Then closing + Gruß."],
+    ["25–30 min","Check","Use the checklist: 4 points? du/Sie the same everywhere? Verb position after weil/dass? Nouns capital?"]
+  ],
+  frame: [
+    {k:"Betreff", du:"Betreff: Deine Einladung", sie:"Betreff: Ihre Nachricht vom 3. Mai", en:"Subject – 2–4 words, no sentence"},
+    {k:"Anrede", du:"Liebe Julia, / Lieber Tom,", sie:"Liebe Frau Weber, · Sehr geehrte Damen und Herren,", en:"Greeting – comma, then continue in lower case"},
+    {k:"Einleitung", du:"vielen Dank für deine E-Mail. Ich habe mich sehr gefreut.", sie:"vielen Dank für Ihre Nachricht. Ich schreibe Ihnen, weil …", en:"Opening – thank + why you write"},
+    {k:"Punkt 1–4", du:"Zuerst zu deiner Frage: … · Außerdem … · Übrigens …", sie:"Zuerst zu Ihrer Frage: … · Außerdem … · Noch eine Frage: …", en:"The 4 points – 2–3 sentences each, one paragraph per point"},
+    {k:"Schluss", du:"Ich freue mich auf deine Antwort!", sie:"Über eine baldige Antwort würde ich mich freuen.", en:"Closing sentence"},
+    {k:"Gruß", du:"Liebe Grüße\n{N}", sie:"Mit freundlichen Grüßen\nVorname Nachname", en:"Sign-off – no comma after it; Sie = full name"}
+  ],
+  plan: [
+    ["Day 1","Learn the **frame** (Method) and the Kit parts **Anrede · Einleitung · Schluss · Gruß** for du AND Sie – by heart."],
+    ["Day 2","Scenarios **1–3 (du)**: read each model email aloud. Write practice task 2 or 3 without a timer."],
+    ["Day 3","Scenarios **4–6 (Sie)** + the **du/Sie table** (Grammar). Write practice task 7 or 11."],
+    ["Day 4","**Exam mode:** one random task, 30-minute timer, then the checklist. Copy it for feedback."],
+    ["Day 5+","One timed task per day from a scenario you haven't written yet. Learn your own mistakes."]
+  ],
+  kit: [
+    {id:"betreff", t:"Betreff", en:"Subject line", note:"Short noun phrase, no verb. telc asks for it – don't forget it.", rows:[
+      ["Betreff: Deine Einladung","Betreff: Ihre Einladung","your invitation"],
+      ["Betreff: Absage für Samstag",0,"cancelling Saturday"],
+      ["Betreff: Neuigkeiten von mir","","news from me"],
+      ["","Betreff: Frage zum Deutschkurs","question about the German course"],
+      ["","Betreff: Problem mit der Heizung","problem with the heating"]]},
+    {id:"anrede", t:"Anrede", en:"Greeting", note:"Comma at the end. The next line starts with a small letter: „vielen Dank …“", rows:[
+      ["Liebe Julia, / Lieber Tom,","","Dear Julia / Tom (friend) – Liebe = woman, Lieber = man"],
+      ["Hallo Julia,","","Hi Julia (friend, also fine)"],
+      ["","Liebe Frau Weber, / Lieber Herr Klein,","Dear Ms Weber / Mr Klein – you know them (neighbour, teacher)"],
+      ["","Sehr geehrte Frau Weber, / Sehr geehrter Herr Klein,","Dear Ms / Mr … – formal (landlord, office)"],
+      ["","Sehr geehrte Damen und Herren,","Dear Sir or Madam – no name (company, school)"]]},
+    {id:"einleitung", t:"Einleitung", en:"Opening", note:"1–2 sentences. Thank them, or say sorry for the late answer, then say why you write.", rows:[
+      ["vielen Dank für deine E-Mail. Ich habe mich sehr darüber gefreut.","vielen Dank für Ihre Nachricht.","thank you for your email / message"],
+      ["es tut mir leid, dass ich erst heute schreibe. Ich hatte viel zu tun.","entschuldigen Sie bitte, dass ich mich erst jetzt melde.","sorry that I'm only writing now"],
+      ["wie geht es dir? Mir geht es gut.","ich hoffe, es geht Ihnen gut.","how are you? / I hope you are well"],
+      ["ich schreibe dir, weil ich eine Bitte habe.","ich schreibe Ihnen, weil ich eine Frage zu … habe.","I'm writing because I have a request / a question about …"]]},
+    {id:"ueber", t:"Überleitungen", en:"Linking the 4 points", note:"One small link word per point makes the text clear. After „Zum Thema …:“ a normal sentence follows – the safest way.", rows:[
+      ["Zuerst zu deiner Frage: …","Zuerst zu Ihrer Frage: …","first, about your question"],
+      ["Zum Thema Kleidung: Du brauchst …","Zum Thema Termin: Ich kann …","about clothes / the appointment: …"],
+      ["Außerdem möchte ich dir erzählen, dass …","Außerdem möchte ich Ihnen mitteilen, dass …","I'd also like to tell you that …"],
+      ["Übrigens: …","Noch eine Frage: …","by the way / one more question"],
+      ["Zum Schluss noch eine Frage: …",0,"finally, one more question"]]},
+    {id:"grund", t:"Grund & Ausrede", en:"Reasons & excuses", note:"Every task needs a reason somewhere. Learn 2 excuses – they fit everything.", rows:[
+      ["…, weil ich am Samstag arbeiten muss.",0,"because I have to work on Saturday (verb at the END)"],
+      ["Ich bin leider krank. Deshalb kann ich nicht kommen.",0,"I'm ill. That's why I can't come (verb in position 2)"],
+      ["…, obwohl ich wenig Zeit habe.",0,"although I have little time"],
+      ["Ausreden: weil meine Eltern mich besuchen · weil ich einen Arzttermin habe · weil ich eine Prüfung habe · weil ich länger arbeiten muss",0,"excuses: parents visiting · doctor's appointment · exam · working late"]]},
+    {id:"vorschlag", t:"Vorschlag", en:"Suggestions", rows:[
+      ["Wie wäre es, wenn wir uns am Samstag treffen?","Wäre es möglich, den Termin zu verschieben?","how about … / would it be possible to postpone"],
+      ["Hast du am Sonntag Zeit?","Hätten Sie am Montag Zeit?","do you have time on …"],
+      ["Ich schlage vor, dass wir zusammen kochen.","Ich schlage vor, dass wir einen neuen Termin machen.","I suggest that we …"],
+      ["Wollen wir …? / Lass uns … !","","shall we … / let's …"]]},
+    {id:"absage", t:"Zusage · Absage · Entschuldigung", en:"Accept · decline · apologise", rows:[
+      ["Ich komme sehr gern!","Ich komme sehr gern.","I'd love to come"],
+      ["Soll ich etwas mitbringen?","Kann ich etwas mitbringen?","shall / can I bring something?"],
+      ["Es tut mir wirklich leid, aber ich kann leider nicht kommen.","Leider muss ich den Termin absagen.","I'm sorry, I can't come / I have to cancel"],
+      ["Sei mir bitte nicht böse!","Ich bitte um Ihr Verständnis.","please don't be angry / I ask for your understanding"]]},
+    {id:"bitte", t:"Bitte & Frage", en:"Requests & questions", note:"Asking for information = a question word or „ob“, verb at the end.", rows:[
+      ["Könntest du mir bitte helfen?","Könnten Sie mir bitte helfen?","could you please help me?"],
+      ["Kannst du mir sagen, wann die Party beginnt?","Könnten Sie mir bitte mitteilen, wann der Kurs beginnt?","can you tell me when …"],
+      ["Ich möchte gern wissen, ob …",0,"I'd like to know whether …"],
+      ["","Ich möchte Sie bitten, einen Handwerker zu schicken.","I'd like to ask you to send a repair person"]]},
+    {id:"rat", t:"Rat & Meinung", en:"Advice & opinion", rows:[
+      ["An deiner Stelle würde ich den Zug nehmen.","An Ihrer Stelle würde ich …","if I were you, I would …"],
+      ["Du solltest unbedingt … besuchen.","Ich empfehle Ihnen, … zu …","you should definitely … / I recommend you …"],
+      ["Am besten nimmst du eine Jacke mit.","Am besten rufen Sie vorher an.","it's best to … (verb comes 2nd!)"],
+      ["Ich finde, dass … / Ich glaube, dass …",0,"I think that …"]]},
+    {id:"freude", t:"Dank & Freude", en:"Thanks & joy", note:"sich freuen AUF = future (I'm looking forward) · sich freuen ÜBER = something that already happened.", rows:[
+      ["Das ist wirklich nett von dir!","Das ist sehr nett von Ihnen.","that's really kind of you"],
+      ["Ich freue mich sehr, dass du kommst.","Ich freue mich sehr über Ihr Angebot.","I'm glad that you come / about your offer"],
+      ["Vielen Dank für deine Hilfe!","Vielen Dank für Ihre Hilfe.","thanks for your help"]]},
+    {id:"erzaehlen", t:"Erzählen", en:"Telling news (Perfekt)", rows:[
+      ["Letzten Monat bin ich umgezogen.",0,"last month I moved"],
+      ["Seit zwei Wochen arbeite ich als …",0,"for two weeks I've been working as …"],
+      ["Am Anfang war es schwer, aber jetzt gefällt es mir gut.",0,"at first it was hard, but now I like it"],
+      ["Das Beste war … / Nicht so gut war …",0,"the best thing was … / not so good was …"]]},
+    {id:"schluss", t:"Schluss", en:"Closing sentence", rows:[
+      ["Ich freue mich auf deine Antwort!","Ich freue mich auf Ihre Antwort.","I look forward to your reply"],
+      ["Schreib mir bitte bald!","Über eine baldige Antwort würde ich mich freuen.","write soon / I'd be glad about a quick reply"],
+      ["Gib mir bitte bis Freitag Bescheid.","Bitte geben Sie mir bis Freitag Bescheid.","please let me know by Friday"],
+      ["Bis bald!","Vielen Dank im Voraus für Ihre Hilfe.","see you soon / thanks in advance"]]},
+    {id:"gruss", t:"Gruß", en:"Sign-off", note:"NO comma after the Gruß. du = first name only · Sie = first + last name.", rows:[
+      ["Liebe Grüße / Viele Grüße\n{N}","","love / best wishes + first name"],
+      ["","Viele Grüße / Herzliche Grüße\nVorname Nachname","best wishes (Sie, you know them)"],
+      ["","Mit freundlichen Grüßen\nVorname Nachname","kind regards – always correct with Sie"]]}
+  ],
+  scen: [
+    {id:"einladung", n:1, reg:"du", t:"Einladung", en:"Invitation: accept, decline, help",
+     covers:"Geburtstag · Hochzeit · Einweihungsparty · Grillfest · Abschiedsfeier · Sommerfest",
+     points:["sich bedanken / gratulieren","zusagen oder absagen + Grund","etwas anbieten: Essen, Geschenk, Hilfe","Vorschlag: neues Treffen · Frage zu Zeit, Weg, Gästen"],
+     red:[
+      {t:"Danken & gratulieren", r:[["Vielen Dank für deine liebe Einladung!","thanks for your kind invitation"],["Herzlichen Glückwunsch zur Hochzeit / zum Geburtstag!","congratulations on …"]]},
+      {t:"Zusagen · absagen", r:[["Natürlich komme ich sehr gern!","of course I'd love to come"],["Leider kann ich am Samstag nicht kommen, weil …","unfortunately I can't come on Saturday because …"]]},
+      {t:"Anbieten", r:[["Soll ich einen Kuchen oder einen Salat mitbringen?","shall I bring a cake or a salad?"],["Wenn du Hilfe brauchst, helfe ich dir gern beim Aufbauen.","if you need help, I'll gladly help you set up"]]},
+      {t:"Vorschlag", r:[["Wie wäre es, wenn wir nächste Woche zusammen feiern?","how about celebrating together next week?"],["Wie komme ich am besten zu dir?","what's the best way to get to you?"]]}],
+     task:{from:"Julia lädt Sie zu ihrer Einweihungsparty am Samstag ein. Sie können nicht kommen.", pts:["Dank für die Einladung","warum Sie nicht kommen können","ein Geschenk oder Hilfe anbieten","einen neuen Termin vorschlagen"]},
+     model:[
+      {p:"b", s:"Betreff: Deine Einweihungsparty", e:"Subject: Your housewarming party"},
+      {p:"a", s:"Liebe Julia,", e:"Dear Julia,"},
+      {p:1, s:"vielen Dank für deine Einladung! Ich freue mich sehr, dass du jetzt eine schöne Wohnung hast.", e:"Thank you very much for your invitation! I'm really happy that you have a nice flat now."},
+      {p:2, s:"Leider kann ich am Samstag nicht kommen, weil meine Eltern mich besuchen. Sie kommen aus Spanien und bleiben nur drei Tage. Das tut mir wirklich leid.", e:"Unfortunately I can't come on Saturday because my parents are visiting me. They're coming from Spain and are only staying three days. I'm really sorry."},
+      {p:3, s:"Ich habe aber schon ein kleines Geschenk für dich: eine Pflanze für deinen Balkon. Und wenn du Hilfe brauchst, zum Beispiel beim Aufräumen, helfe ich dir gern.", e:"But I already have a small present for you: a plant for your balcony. And if you need help, for example with tidying up, I'll gladly help you."},
+      {p:4, s:"Wie wäre es, wenn wir uns nächste Woche treffen? Hast du am Freitagabend Zeit? Dann bringe ich die Pflanze mit und wir kochen zusammen.", e:"How about meeting next week? Do you have time on Friday evening? Then I'll bring the plant and we'll cook together."},
+      {p:"s", s:"Ich wünsche dir eine tolle Party! Schreib mir bitte bald.", e:"I wish you a great party! Please write to me soon."},
+      {p:"g", s:"Liebe Grüße\n{N}", e:"Love, {N}"}]},
+    {id:"neues", n:2, reg:"du", t:"Neuigkeiten", en:"Catching up: news about you",
+     covers:"neue Wohnung · neuer Job · Umzug · Urlaub · Deutschkurs · neue Stadt",
+     points:["was es Neues gibt / was Sie gerade machen","beschreiben: Wohnung, Arbeit, Kurs, Reise","was gut ist und was nicht so gut ist","Treffen oder Besuch vorschlagen"],
+     red:[
+      {t:"Einstieg", r:[["Bei mir gibt es viel Neues!","there's a lot of news from me"],["Entschuldige, dass ich erst heute antworte.","sorry that I'm only answering today"]]},
+      {t:"Erzählen", r:[["Seit letztem Monat wohne ich in … / arbeite ich als …","since last month I've lived in … / worked as …"],["Am Anfang war es nicht leicht, aber jetzt gefällt es mir gut.","at first it wasn't easy, but now I like it"]]},
+      {t:"Bewerten", r:[["Besonders gut gefällt mir, dass …","what I like most is that …"],["Nicht so schön ist …, denn …","not so nice is …, because …"]]},
+      {t:"Treffen", r:[["Hast du Lust, mich zu besuchen?","would you like to visit me?"],["Im Mai habe ich Urlaub. Dann können wir …","I'm on holiday in May. Then we can …"]]}],
+     task:{from:"Markus fragt, wie es Ihnen in Ihrer neuen Stadt geht.", pts:["was Sie im Moment machen","wie Ihre Wohnung ist","was Ihnen gefällt und was nicht","wann er Sie besuchen kann"]},
+     model:[
+      {p:"b", s:"Betreff: Neuigkeiten aus Heidelberg", e:"Subject: News from Heidelberg"},
+      {p:"a", s:"Lieber Markus,", e:"Dear Markus,"},
+      {p:"e", s:"vielen Dank für deine E-Mail! Entschuldige, dass ich erst heute antworte, aber ich hatte viel zu tun.", e:"Thanks a lot for your email! Sorry that I'm only answering today, but I had a lot to do."},
+      {p:1, s:"Seit zwei Monaten wohne ich jetzt in Heidelberg. Ich arbeite in einem Hotel an der Rezeption und am Abend mache ich einen Deutschkurs.", e:"I've been living in Heidelberg for two months now. I work at the reception of a hotel and in the evening I do a German course."},
+      {p:2, s:"Meine Wohnung ist klein, aber sehr hell. Sie hat zwei Zimmer und einen Balkon. Leider ist die Miete ziemlich hoch.", e:"My flat is small but very bright. It has two rooms and a balcony. Unfortunately the rent is quite high."},
+      {p:3, s:"Die Stadt gefällt mir sehr gut, weil sie alt und schön ist. Am Wochenende gehe ich oft am Fluss spazieren. Nicht so gut finde ich das Wetter, denn es regnet oft.", e:"I like the city a lot because it's old and beautiful. At the weekend I often go for a walk by the river. I don't like the weather so much, because it rains a lot."},
+      {p:4, s:"Hast du Lust, mich zu besuchen? Im Mai habe ich eine Woche Urlaub. Dann können wir zusammen die Stadt ansehen.", e:"Would you like to visit me? In May I have a week off. Then we can look at the city together."},
+      {p:"s", s:"Ich freue mich auf deine Antwort!", e:"I look forward to your reply!"},
+      {p:"g", s:"Viele Grüße\n{N}", e:"Best wishes, {N}"}]},
+    {id:"bitte", n:3, reg:"du", t:"Bitte & Rat", en:"Asking a favour · giving advice",
+     covers:"Katze / Pflanzen versorgen · Umzug helfen · etwas leihen · Rat: Besuch in deinem Land (Test 1) · Weiterbildung · Deutsch lernen · Job · Laptop kaufen",
+     points:["warum Sie schreiben / was los ist","was die Person tun soll · Ihr Rat","Details: wann, wo, wie","Dank · etwas zurückgeben · Frage"],
+     red:[
+      {t:"Bitten", r:[["Ich schreibe dir, weil ich eine große Bitte an dich habe.","I'm writing because I have a big favour to ask"],["Könntest du vielleicht meine Katze füttern?","could you maybe feed my cat?"]]},
+      {t:"Rat geben", r:[["An deiner Stelle würde ich …","if I were you, I would …"],["Du solltest unbedingt … / Am besten …","you should definitely … / it's best to …"]]},
+      {t:"Details", r:[["Vom 3. bis zum 17. August bin ich in …","from 3 to 17 August I'm in …"],["Den Schlüssel gebe ich dir am Freitag.","I'll give you the key on Friday"]]},
+      {t:"Danken", r:[["Das wäre wirklich super nett von dir!","that would be really kind of you"],["Natürlich helfe ich dir auch gern, wenn du mal Hilfe brauchst.","of course I'll help you too when you need help"]]}],
+     task:{from:"Sie fahren zwei Wochen in Urlaub. Sie schreiben Ihrer Freundin Lena.", pts:["warum Sie schreiben (Urlaub, wann)","was Lena machen soll","wo der Schlüssel ist","wie Sie sich bedanken"]},
+     link:{h:"#test-1-schreiben", t:"Real exam task: Test 1 – advice for a visit to your country (with model answer)"},
+     model:[
+      {p:"b", s:"Betreff: Eine große Bitte", e:"Subject: A big favour"},
+      {p:"a", s:"Liebe Lena,", e:"Dear Lena,"},
+      {p:"e", s:"wie geht es dir? Ich schreibe dir, weil ich eine große Bitte an dich habe.", e:"How are you? I'm writing to you because I have a big favour to ask."},
+      {p:1, s:"Vom 3. bis zum 17. August fahre ich in Urlaub nach Italien. Ich besuche dort meine Schwester.", e:"From 3 to 17 August I'm going on holiday to Italy. I'm visiting my sister there."},
+      {p:2, s:"Könntest du in dieser Zeit meine Katze füttern? Sie bekommt jeden Morgen und jeden Abend Futter. Außerdem brauchen meine Pflanzen zweimal pro Woche Wasser.", e:"Could you feed my cat during this time? She gets food every morning and every evening. My plants also need water twice a week."},
+      {p:3, s:"Den Schlüssel gebe ich dir am Freitag. Wenn du keine Zeit hast, lege ich ihn in deinen Briefkasten.", e:"I'll give you the key on Friday. If you don't have time, I'll put it in your letterbox."},
+      {p:4, s:"Das wäre wirklich super nett von dir! Natürlich bringe ich dir etwas aus Italien mit. Und wenn du in Urlaub fährst, helfe ich dir auch gern.", e:"That would be really kind of you! Of course I'll bring you something from Italy. And when you go on holiday, I'll gladly help you too."},
+      {p:"s", s:"Bitte gib mir bis Mittwoch Bescheid.", e:"Please let me know by Wednesday."},
+      {p:"g", s:"Liebe Grüße\n{N}", e:"Love, {N}"}]},
+    {id:"absage", n:4, reg:"Sie", t:"Absage & Entschuldigung", en:"Apologising · cancelling · postponing",
+     covers:"Fahrlehrer · Kursleiterin · Arzttermin · Nachbarin (Fest, Lärm) · Kita / Schule des Kindes · offene Rechnung",
+     points:["sich entschuldigen","Grund nennen","Lösung: neuer Termin · bezahlen · es wiedergutmachen","Frage oder Bitte um Verständnis"],
+     red:[
+      {t:"Entschuldigen", r:[["Es tut mir sehr leid, aber …","I'm very sorry, but …"],["Entschuldigen Sie bitte, dass ich mich erst jetzt melde.","sorry that I'm only getting in touch now"]]},
+      {t:"Absagen + Grund", r:[["Leider muss ich den Termin am Donnerstag absagen, weil …","unfortunately I have to cancel Thursday's appointment because …"],["Eine Kollegin ist krank, deshalb muss ich länger arbeiten.","a colleague is ill, so I have to work longer"]]},
+      {t:"Lösung", r:[["Hätten Sie vielleicht am Samstag Zeit?","would you maybe have time on Saturday?"],["Ich werde die Rechnung heute noch bezahlen.","I'll pay the bill today"]]},
+      {t:"Verständnis", r:[["Vielen Dank für Ihr Verständnis.","thank you for your understanding"],["Das kommt bestimmt nicht wieder vor.","it definitely won't happen again"]]}],
+     task:{from:"Sie haben am Donnerstag eine Fahrstunde bei Herrn Roth, aber Sie können nicht kommen.", pts:["sich entschuldigen","Grund","einen neuen Termin vorschlagen","fragen, ob Sie die Stunde bezahlen müssen"]},
+     model:[
+      {p:"b", s:"Betreff: Fahrstunde am Donnerstag", e:"Subject: Driving lesson on Thursday"},
+      {p:"a", s:"Lieber Herr Roth,", e:"Dear Mr Roth,"},
+      {p:1, s:"leider kann ich am Donnerstag nicht zur Fahrstunde kommen. Es tut mir sehr leid.", e:"unfortunately I can't come to the driving lesson on Thursday. I'm very sorry."},
+      {p:2, s:"Mein Chef hat mich gestern gefragt, ob ich am Donnerstag länger arbeiten kann. Eine Kollegin ist krank, deshalb muss ich bis 19 Uhr bleiben.", e:"Yesterday my boss asked me whether I can work longer on Thursday. A colleague is ill, so I have to stay until 7 pm."},
+      {p:3, s:"Hätten Sie vielleicht am Samstagvormittag Zeit? Der Montag nach 17 Uhr ist auch gut für mich. Dann kann ich die Stunde nachholen.", e:"Would you maybe have time on Saturday morning? Monday after 5 pm is also good for me. Then I can make up the lesson."},
+      {p:4, s:"Außerdem möchte ich fragen, ob ich die Stunde am Donnerstag bezahlen muss. Ich sage sie ja zwei Tage vorher ab. Wenn ich trotzdem bezahlen muss, ist das natürlich in Ordnung.", e:"I'd also like to ask whether I have to pay for Thursday's lesson. After all, I'm cancelling it two days in advance. If I still have to pay, that's of course fine."},
+      {p:"s", s:"Vielen Dank für Ihr Verständnis. Ich freue mich auf Ihre Antwort.", e:"Thank you for your understanding. I look forward to your reply."},
+      {p:"g", s:"Mit freundlichen Grüßen\nVorname Nachname", e:"Kind regards, first name + last name"}]},
+    {id:"anfrage", n:5, reg:"Sie", t:"Anfrage & Erlaubnis", en:"Asking for permission or information",
+     covers:"Vermieter: Fest im Hof, Haustier · Sprachschule: Kurs, Preis, Termine · Sportverein · Volkshochschule · Praktikum",
+     points:["warum Sie schreiben","Details: wann, wer, wie viele, welcher Kurs","Fragen: Preis, Beginn, Erlaubnis","versprechen / sich bedanken"],
+     red:[
+      {t:"Einstieg", r:[["Ich schreibe Ihnen, weil ich eine Bitte habe.","I'm writing because I have a request"],["Ich interessiere mich für Ihren Deutschkurs am Abend.","I'm interested in your evening German course"]]},
+      {t:"Erlaubnis", r:[["Dürfen wir im Hof ein kleines Fest feiern?","may we have a small party in the courtyard?"],["Wäre es möglich, dass …?","would it be possible that …?"]]},
+      {t:"Informationen", r:[["Könnten Sie mir bitte mitteilen, wann der nächste Kurs beginnt?","could you please tell me when the next course starts?"],["Wie viel kostet der Kurs und gibt es eine Prüfung am Ende?","how much is the course and is there an exam at the end?"]]},
+      {t:"Versprechen", r:[["Natürlich achten wir darauf, dass es ab 22 Uhr ruhig ist.","of course we'll make sure it's quiet from 10 pm"],["Über eine baldige Rückmeldung würde ich mich sehr freuen.","I'd be very glad about a quick reply"]]}],
+     task:{from:"Sie möchten im Hof Ihres Hauses Ihren Geburtstag feiern. Sie schreiben Ihrer Vermieterin Frau Schulz.", pts:["warum Sie schreiben","wann und wie viele Gäste","ob Sie Tische und Grill benutzen dürfen","was Sie für die Nachbarn tun (Ruhe, Aufräumen)"]},
+     model:[
+      {p:"b", s:"Betreff: Geburtstagsfeier im Hof", e:"Subject: Birthday party in the courtyard"},
+      {p:"a", s:"Sehr geehrte Frau Schulz,", e:"Dear Ms Schulz,"},
+      {p:1, s:"ich schreibe Ihnen, weil ich eine Bitte habe. Am 12. Juni werde ich 30 Jahre alt und ich möchte gern mit meinen Freunden im Hof feiern.", e:"I'm writing to you because I have a request. On 12 June I'll be 30 and I'd like to celebrate with my friends in the courtyard."},
+      {p:2, s:"Die Feier soll am Samstag von 16 bis 22 Uhr sein. Ich lade etwa 20 Gäste ein.", e:"The party is planned for Saturday from 4 to 10 pm. I'm inviting about 20 guests."},
+      {p:3, s:"Dürfen wir auch die Tische und den Grill im Hof benutzen? Das wäre sehr nett.", e:"May we also use the tables and the barbecue in the courtyard? That would be very kind."},
+      {p:4, s:"Natürlich achten wir darauf, dass die Musik nicht zu laut ist. Ab 22 Uhr feiern wir in meiner Wohnung weiter. Am Sonntag räume ich den Hof auf und die Nachbarn lade ich auch ein.", e:"Of course we'll make sure the music isn't too loud. From 10 pm we'll continue in my flat. On Sunday I'll tidy the courtyard, and I'm inviting the neighbours too."},
+      {p:"s", s:"Über eine baldige Antwort würde ich mich sehr freuen.", e:"I'd be very glad about a quick reply."},
+      {p:"g", s:"Mit freundlichen Grüßen\nVorname Nachname", e:"Kind regards, first name + last name"}]},
+    {id:"problem", n:6, reg:"Sie", t:"Problem & Beschwerde", en:"Reporting a problem · mild complaint",
+     covers:"Heizung · Waschmaschine · Internet · Lärm · falsche Lieferung · falsche Rechnung · Reparatur · Hotel-Beschwerde",
+     points:["was das Problem ist","seit wann · was genau passiert","warum es schlimm für Sie ist","was Sie möchten + wann Sie erreichbar sind"],
+     red:[
+      {t:"Problem", r:[["Leider gibt es ein Problem mit meiner Heizung / meiner Bestellung.","unfortunately there's a problem with my heating / order"],["Seit Montag funktioniert die Waschmaschine nicht mehr.","since Monday the washing machine hasn't worked"]]},
+      {t:"Folgen", r:[["Deshalb kann ich nicht …","that's why I can't …"],["Das ist ein großes Problem für mich, weil …","that's a big problem for me because …"]]},
+      {t:"Bitte", r:[["Ich möchte Sie bitten, so schnell wie möglich einen Handwerker zu schicken.","I'd like to ask you to send a repair person as soon as possible"],["Bitte schicken Sie mir eine neue Jacke oder das Geld zurück.","please send me a new jacket or the money back"]]},
+      {t:"Erreichbar", r:[["Ich bin jeden Tag ab 17 Uhr zu Hause.","I'm at home every day from 5 pm"],["Sie erreichen mich unter der Nummer …","you can reach me at the number …"]]}],
+     task:{from:"In Ihrer Wohnung funktioniert die Heizung nicht. Sie schreiben an die Hausverwaltung.", pts:["was das Problem ist","seit wann","warum das schlimm für Sie ist","wann ein Handwerker kommen kann"]},
+     model:[
+      {p:"b", s:"Betreff: Heizung in Wohnung 4 funktioniert nicht", e:"Subject: Heating in flat 4 not working"},
+      {p:"a", s:"Sehr geehrte Damen und Herren,", e:"Dear Sir or Madam,"},
+      {p:1, s:"ich wohne in der Bahnhofstraße 12, Wohnung 4. Leider gibt es ein Problem mit meiner Heizung.", e:"I live at Bahnhofstraße 12, flat 4. Unfortunately there's a problem with my heating."},
+      {p:2, s:"Seit Montag funktioniert die Heizung im Wohnzimmer nicht mehr. Sie bleibt kalt, obwohl sie auf Stufe 5 steht.", e:"Since Monday the heating in the living room hasn't worked. It stays cold although it's on level 5."},
+      {p:3, s:"Im Moment ist es draußen sehr kalt, deshalb sind es in der Wohnung nur 15 Grad. Weil ich oft von zu Hause arbeite, ist das ein großes Problem für mich.", e:"At the moment it's very cold outside, so it's only 15 degrees in the flat. Because I often work from home, this is a big problem for me."},
+      {p:4, s:"Ich möchte Sie bitten, so schnell wie möglich einen Handwerker zu schicken. Ich bin jeden Tag ab 17 Uhr zu Hause. Sie erreichen mich auch unter 0176 1234567.", e:"I'd like to ask you to send a repair person as soon as possible. I'm at home every day from 5 pm. You can also reach me at 0176 1234567."},
+      {p:"s", s:"Vielen Dank im Voraus für Ihre Hilfe.", e:"Thank you in advance for your help."},
+      {p:"g", s:"Mit freundlichen Grüßen\nVorname Nachname", e:"Kind regards, first name + last name"}]}
+  ],
+  gram: [
+    {t:"Verb at the END", en:"after weil · dass · wenn · ob · obwohl · damit · wann · wie viel", ex:["Ich kann nicht kommen, weil ich arbeiten **muss**.","Ich freue mich, dass du mich besuchen **möchtest**.","Könnten Sie mir sagen, wann der Kurs **beginnt**?"], tip:"Two verbs? The conjugated one goes last: … weil ich arbeiten **muss**. Comma before weil/dass."},
+    {t:"Verb in POSITION 2", en:"after deshalb · trotzdem · dann · leider · zuerst · am Samstag · im Mai …", ex:["Ich bin krank. Deshalb **kann** ich nicht kommen.","Am Samstag **habe** ich keine Zeit.","Leider **muss** ich den Termin absagen."], tip:"Whatever stands first, the verb comes second, the subject third. Starting some sentences like this = better points for communication."},
+    {t:"Polite forms", en:"Konjunktiv II – just learn these 6", ex:["**Könnten** Sie mir bitte helfen?","**Hätten** Sie am Montag Zeit?","**Wäre** es möglich, den Termin zu verschieben?","Ich **würde** gern wissen, ob …","Ich **hätte** gern mehr Informationen.","Das **wäre** sehr nett."], tip:"Könntest du / Hättest du = the same for du."},
+    {t:"Perfekt for news", en:"haben / sein + Partizip at the end", ex:["Ich **habe** eine neue Arbeit **gefunden**.","Letzten Monat **bin** ich **umgezogen**.","Wir **sind** nach Italien **gefahren**."], tip:"sein with movement or change: gehen, fahren, kommen, umziehen, fliegen, bleiben, passieren. Everything else: haben."},
+    {t:"Dates & times", en:"every task has them", ex:["**am** Samstag · **am** 12. Juni · **um** 15 Uhr","**vom** 3. **bis zum** 17. August","**seit** zwei Wochen (still true) · **in** zwei Wochen (future) · **nächste** Woche (no preposition)"], tip:"Days and dates = am · clock = um · months and seasons = im (im Mai, im Sommer)."},
+    {t:"Letter verbs with prepositions", en:"the ones that come up in emails", ex:["sich freuen **auf** + Akk. (future) · **über** + Akk. (already happened)","sich bedanken **für** · sich entschuldigen **für** · einladen **zu**","sich interessieren **für** · sich kümmern **um** · Bescheid geben"], tip:"Vielen Dank **für** deine Einladung – never „von“."}
+  ],
+  pron: {head:["","du (friend)","Sie (formal)"], rows:[
+    ["Nominativ","du","Sie"],["Akkusativ","dich","Sie"],["Dativ","dir","Ihnen"],["Possessiv","dein / deine / deinen","Ihr / Ihre / Ihren"],
+    ["Imperativ","Schreib mir bitte!","Schreiben Sie mir bitte!"],["Verb","du hast · du kannst · du kommst","Sie haben · Sie können · Sie kommen"]],
+    note:"Sie, Ihnen, Ihr are ALWAYS capital in a Sie letter – „sie“ small = she/they. Never mix du and Sie in one letter."},
+  check: [
+    "All **4 points** answered – 2–3 sentences each",
+    "**Betreff** · **Anrede** with comma · first word after it in small letters",
+    "Opening sentence + closing sentence",
+    "**du or Sie** the same everywhere (dir/dein ↔ Ihnen/Ihr, capital S)",
+    "Verb at the **end** after weil / dass / wenn / ob",
+    "Verb in **position 2** after deshalb / leider / am Samstag",
+    "All **nouns** start with a capital letter",
+    "**Gruß** without comma · name (Sie: full name)",
+    "Nothing copied from the task email – use your own words",
+    "110–150 words"
+  ],
+  mistakes: [
+    "**Forgetting a point** – tick the 4 points on the task while you write.",
+    "**Copying the task email** – sentences copied from the prompt don't count. Say it with your own words.",
+    "**du/Sie mix** – „Liebe Frau Weber, … wie geht es dir?“ costs points. Decide once, before you write.",
+    "**freuen auf / über** – auf = future (deine Antwort), über = already happened (dein Geschenk).",
+    "**Long sentences** – if a sentence feels hard, cut it into two. Short and correct wins.",
+    "**Dank von** – it's Danke **für** + Akk.: Danke für deine Hilfe."
+  ],
+  prompts: [
+    {id:"p1", sc:"einladung", reg:"du", who:"Sara", mail:"Liebe/r …,\nstell dir vor: Tim und ich heiraten! Die Feier ist am 14. Juni in einem Restaurant am See. Wir würden uns sehr freuen, wenn du kommst. Bitte sag mir bis Ende Mai Bescheid.\nLiebe Grüße\nSara",
+      pts:["sich bedanken und gratulieren","zusagen und sagen, mit wem Sie kommen","fragen, was sich das Paar wünscht","Hilfe bei der Vorbereitung anbieten"]},
+    {id:"p2", sc:"einladung", reg:"du", who:"Jonas", mail:"Hallo …,\nam Samstag, den 8. März, feiere ich meinen 30. Geburtstag – mit Grillen im Garten! Kommst du? Du kannst gern auch jemanden mitbringen.\nViele Grüße\nJonas",
+      pts:["sich für die Einladung bedanken","absagen und den Grund nennen","sagen, was Sie ihm schenken","ein anderes Treffen vorschlagen"]},
+    {id:"p3", sc:"neues", reg:"du", who:"Nina", mail:"Liebe/r …,\nlange nichts von dir gehört! Wie geht es dir? Hast du jetzt eigentlich eine neue Arbeit gefunden? Erzähl mal, ich bin neugierig!\nViele Grüße\nNina",
+      pts:["was Sie jetzt beruflich machen","wie Ihre Kollegen sind","was Ihnen gefällt und was nicht","ein Treffen vorschlagen"]},
+    {id:"p4", sc:"neues", reg:"du", who:"Paul", mail:"Hallo …,\ndu warst doch im Urlaub! Wie war es? Wo warst du genau? Ich möchte im Sommer auch wegfahren und suche noch Ideen.\nLiebe Grüße\nPaul",
+      pts:["wo Sie waren und mit wem","was Sie dort gemacht haben","was besonders schön und was nicht so gut war","ob Sie Paul den Ort empfehlen und warum"]},
+    {id:"p5", sc:"bitte", reg:"du", who:"Marianne", real:"Test 1", mail:"Liebe/r …,\ndanke für deine nette Einladung! Ich komme dich sehr gerne besuchen, um dein Land kennenzulernen – wie du weißt, war ich ja noch nie da. Wann wäre die beste Zeit, dich zu besuchen? Ich weiß noch nicht einmal, ob es bei euch im Sommer sehr heiß wird – allzu große Hitze mag ich nämlich nicht so sehr. Und gibt es sonst noch irgendwelche Dinge, die ich wissen sollte, bevor ich diese Reise mache?\nBitte schreib mir möglichst bald, damit ich mich gut auf die Reise vorbereiten kann.\nHerzliche Grüße\nMarianne",
+      pts:["welche Ausflüge Sie mit Marianne machen wollen","was die beste Jahreszeit für die Reise ist","welche Kleidung sie mitnehmen soll","wie sie sich am besten auf die Reise vorbereiten kann"]},
+    {id:"p6", sc:"bitte", reg:"du", who:"Ben", mail:"Hi …,\nich habe gehört, dass du bald umziehst! Brauchst du Hilfe? Ich habe am Wochenende Zeit und mein Bruder hat ein großes Auto.\nViele Grüße\nBen",
+      pts:["sich bedanken","wann und wohin Sie umziehen","wobei Ben helfen kann","wie Sie sich bei ihm bedanken"]},
+    {id:"p7", sc:"absage", reg:"Sie", who:"Frau Keller (Nachbarin)", mail:"Liebe Nachbarinnen und Nachbarn,\nam Samstag, den 21. Juni, feiern wir im Hof unser Sommerfest. Bitte sagen Sie mir bis Mittwoch, ob Sie kommen und ob Sie etwas für das Buffet mitbringen.\nViele Grüße\nMaria Keller",
+      pts:["sich für die Einladung bedanken","sagen, dass Sie nicht kommen können, und warum","anbieten, am Vormittag beim Aufbau zu helfen","vorschlagen, dass Sie sich bald zum Kaffee treffen"]},
+    {id:"p8", sc:"absage", reg:"Sie", who:"Herr Brandt (Kursleiter)", mail:"Liebe Kursteilnehmende,\nam nächsten Montag schreiben wir den Modelltest für die B1-Prüfung. Bitte kommen Sie pünktlich um 9 Uhr.\nMit freundlichen Grüßen\nThomas Brandt",
+      pts:["sich entschuldigen, dass Sie nicht kommen können","den Grund nennen","fragen, ob Sie den Test später schreiben können","fragen, was Sie zu Hause üben sollen"]},
+    {id:"p9", sc:"anfrage", reg:"Sie", who:"Sprachschule Lingua", mail:"Sehr geehrte/r …,\nvielen Dank für Ihr Interesse an unseren Deutschkursen. Im Herbst bieten wir Kurse am Vormittag und am Abend an. Für Ihre Anmeldung brauchen wir noch einige Informationen von Ihnen.\nMit freundlichen Grüßen\nSprachschule Lingua",
+      pts:["welchen Kurs Sie möchten (Niveau, Uhrzeit)","warum Sie Deutsch lernen","nach Preis und Kursbeginn fragen","fragen, ob es am Ende eine Prüfung gibt"]},
+    {id:"p10", sc:"anfrage", reg:"Sie", who:"Herr Wagner (Vermieter)", mail:"Sehr geehrte/r …,\nSie haben mich im Treppenhaus gefragt, ob Sie in Ihrer Wohnung einen Hund haben dürfen. Bitte schreiben Sie mir genauer, was Sie planen. Dann kann ich entscheiden.\nMit freundlichen Grüßen\nKlaus Wagner",
+      pts:["was für einen Hund Sie möchten (Größe, Alter)","warum Sie einen Hund möchten","wer sich um den Hund kümmert, wenn Sie arbeiten","versprechen, dass es keine Probleme gibt (Ruhe, Sauberkeit)"]},
+    {id:"p11", sc:"problem", reg:"Sie", who:"Moda24 (Online-Shop)", mail:"Sehr geehrte Kundin, sehr geehrter Kunde,\nvielen Dank für Ihre Bestellung bei Moda24. Wir hoffen, Sie sind mit Ihrer neuen Jacke zufrieden. Schreiben Sie uns gern Ihre Meinung.\nIhr Moda24-Team",
+      pts:["was Sie bestellt haben und wann es gekommen ist","was das Problem ist (Größe, Farbe …)","was Sie jetzt möchten (Umtausch oder Geld zurück)","fragen, wie Sie die Jacke zurückschicken"]},
+    {id:"p12", sc:"problem", reg:"Sie", who:"Hausverwaltung Meier", mail:"Sehr geehrte Mieterinnen und Mieter,\nwir möchten wissen, ob in Ihrem Haus alles in Ordnung ist. Gibt es Probleme oder Wünsche? Schreiben Sie uns bitte.\nMit freundlichen Grüßen\nHausverwaltung Meier",
+      pts:["welches Gerät kaputt ist (Waschmaschine im Keller)","seit wann und was genau passiert","warum das ein Problem für Sie ist","wann ein Techniker kommen kann"]}
+  ]
+};
+
+/* Extra model letters from the learner's PDF „telc B1 Sprechen + Schreiben“ (3 formal, 3 informal), shown under the
+   matching scenario. Text kept as in the PDF; signature → {N} / Vorname Nachname; the informal ones got a Betreff
+   (telc asks for one – marked add:true). pts = the 4 points the letter covers, taken from the PDF's „Situation“. */
+window.SCHREIBEN.more = {
+  problem: [
+    {t:"Falsche Rechnung der Sprachschule", src:"PDF · Formell 1", sit:"Sie haben eine Rechnung über 200 Euro bekommen, aber Sie waren weder angemeldet noch im Kurs.",
+     pts:["warum Sie schreiben (Rechnung über 200 €)","dass Sie sich nicht angemeldet haben","dass Sie nicht teilgenommen haben","um Prüfung und Stornierung bitten"],
+     merk:"Ich habe mich nicht angemeldet und auch nicht teilgenommen.",
+     model:[
+      {p:"b", s:"Betreff: Bitte um Prüfung einer Rechnung", e:"Subject: Request to check an invoice"},
+      {p:"a", s:"Sehr geehrte Damen und Herren,", e:"Dear Sir or Madam,"},
+      {p:1, s:"ich schreibe Ihnen, weil ich eine Rechnung über 200 Euro für einen Grammatikkurs bekommen habe.", e:"I'm writing to you because I received an invoice for 200 euros for a grammar course."},
+      {p:2, s:"Darüber war ich sehr überrascht, denn ich habe mich für diesen Kurs nicht angemeldet.", e:"I was very surprised about that, because I did not register for this course."},
+      {p:3, s:"Außerdem habe ich an keinem Grammatikkurs in Ihrer Sprachschule teilgenommen. Ich habe deshalb gedacht, dass es sich vielleicht um einen Fehler handelt.", e:"Also, I haven't taken part in any grammar course at your language school. So I thought that it might be a mistake."},
+      {p:4, s:"Könnten Sie die Rechnung bitte überprüfen und stornieren? Ich möchte auch eine schriftliche Bestätigung bekommen, dass ich nichts bezahlen muss.", e:"Could you please check and cancel the invoice? I would also like to receive written confirmation that I don't have to pay anything."},
+      {p:"s", s:"Ich hoffe, dass Sie das Problem schnell klären können. Vielen Dank im Voraus.", e:"I hope that you can sort out the problem quickly. Thank you in advance."},
+      {p:"g", s:"Mit freundlichen Grüßen\nVorname Nachname", e:"Kind regards, first name + last name"}]},
+    {t:"Undichte Fenster in der Wohnung", src:"PDF · Formell 2", sit:"Die Fenster im Wohnzimmer sind seit zwei Wochen undicht. Es ist kalt und die Heizkosten steigen. Sie schreiben Ihrem Vermieter Herrn Müller.",
+     pts:["was das Problem ist und seit wann","was genau passiert","welche Folgen es hat","um eine Reparatur bitten"],
+     merk:"Könnten Sie bitte einen Termin vereinbaren und das Problem beheben?",
+     model:[
+      {p:"b", s:"Betreff: Problem mit den Fenstern im Wohnzimmer", e:"Subject: Problem with the windows in the living room"},
+      {p:"a", s:"Sehr geehrter Herr Müller,", e:"Dear Mr Müller,"},
+      {p:1, s:"ich schreibe Ihnen, weil ich seit zwei Wochen ein Problem mit den Fenstern in meinem Wohnzimmer habe.", e:"I'm writing to you because I've had a problem with the windows in my living room for two weeks."},
+      {p:2, s:"Die Fenster sind undicht, deshalb kommt kalte Luft in die Wohnung.", e:"The windows aren't sealed properly, so cold air comes into the flat."},
+      {p:3, s:"Besonders abends ist es sehr kalt, und ich kann nicht gut schlafen. Außerdem muss ich mehr heizen, sodass die Heizkosten wahrscheinlich steigen.", e:"Especially in the evening it's very cold and I can't sleep well. Also, I have to heat more, so the heating costs will probably go up."},
+      {p:4, s:"Könnten Sie bitte einen Termin vereinbaren und die Fenster reparieren lassen? Am besten wäre es, wenn jemand noch diese Woche vorbeikommen könnte.", e:"Could you please arrange an appointment and have the windows repaired? It would be best if someone could come by this week."},
+      {p:"s", s:"Ich freue mich auf Ihre Rückmeldung und danke Ihnen im Voraus.", e:"I look forward to hearing from you and thank you in advance."},
+      {p:"g", s:"Mit freundlichen Grüßen\nVorname Nachname", e:"Kind regards, first name + last name"}]},
+    {t:"Beschwerde über ein Hotelzimmer", src:"PDF · Formell 3", sit:"Das Hotelzimmer war nicht sauber, die Klimaanlage war kaputt und das Frühstück war schlecht. Sie möchten Geld zurück.",
+     pts:["warum Sie schreiben","was mit dem Zimmer nicht in Ordnung war","was mit dem Frühstück war","was Sie jetzt möchten"],
+     merk:"Aus diesen Gründen möchte ich Sie um eine teilweise Rückerstattung bitten.",
+     model:[
+      {p:"b", s:"Betreff: Beschwerde über meinen Hotelaufenthalt", e:"Subject: Complaint about my hotel stay"},
+      {p:"a", s:"Sehr geehrte Damen und Herren,", e:"Dear Sir or Madam,"},
+      {p:1, s:"letzte Woche habe ich ein Zimmer in Ihrem Hotel gebucht. Leider war ich mit meinem Aufenthalt nicht zufrieden, deshalb möchte ich mich bei Ihnen beschweren.", e:"Last week I booked a room in your hotel. Unfortunately I wasn't happy with my stay, so I would like to complain to you."},
+      {p:2, s:"Zuerst war das Zimmer nicht sauber. Außerdem war die Klimaanlage kaputt, sodass wir nachts nicht gut schlafen konnten.", e:"First, the room wasn't clean. Also, the air conditioning was broken, so we couldn't sleep well at night."},
+      {p:3, s:"Auch das Frühstück war enttäuschend, weil das Essen kalt und nicht frisch war.", e:"The breakfast was also disappointing because the food was cold and not fresh."},
+      {p:4, s:"Ich habe für das Zimmer bezahlt und hatte einen besseren Service erwartet. Deshalb möchte ich Sie um eine teilweise Rückerstattung bitten.", e:"I paid for the room and had expected better service. So I would like to ask you for a partial refund."},
+      {p:"s", s:"Bitte teilen Sie mir mit, wie Sie das Problem lösen können. Vielen Dank im Voraus.", e:"Please let me know how you can solve the problem. Thank you in advance."},
+      {p:"g", s:"Mit freundlichen Grüßen\nVorname Nachname", e:"Kind regards, first name + last name"}]}
+  ],
+  bitte: [
+    {t:"Freundin sucht eine Weiterbildung", src:"PDF · Informell 1", sit:"Die Abteilung Ihrer Freundin Yasemin wird geschlossen. Sie sucht eine Weiterbildung, möchte Arbeit und Kurs verbinden und fragt nach den Kosten.",
+     pts:["auf die Sorgen reagieren","Ihre Meinung zur Weiterbildung","wie man Arbeit und Kurs verbindet","Tipp zu den Kosten + Treffen vorschlagen"],
+     merk:"Ich kann gut verstehen, dass du dir Sorgen machst.",
+     model:[
+      {p:"b", add:true, s:"Betreff: Deine Weiterbildung", e:"Subject: Your further training"},
+      {p:"a", s:"Liebe Yasemin,", e:"Dear Yasemin,"},
+      {p:1, s:"vielen Dank für deine Nachricht. Es tut mir sehr leid, dass eure Abteilung geschlossen wird. Ich kann gut verstehen, dass du dir Sorgen machst.", e:"Thank you for your message. I'm very sorry that your department is being closed. I can understand well that you're worried."},
+      {p:2, s:"Meiner Meinung nach ist eine Weiterbildung eine gute Idee, weil du dadurch neue berufliche Möglichkeiten bekommen kannst.", e:"In my opinion further training is a good idea, because it can give you new career opportunities."},
+      {p:3, s:"Ich mache gerade auch einen Kurs. Der Unterricht findet abends statt, deshalb kann ich weiterhin arbeiten.", e:"I'm doing a course right now too. The lessons are in the evening, so I can keep working."},
+      {p:4, s:"Du könntest zuerst die Preise von verschiedenen Kursen vergleichen. Vielleicht gibt es auch finanzielle Unterstützung. Ich würde mich gern mit dir treffen und gemeinsam nach einem passenden Kurs suchen.", e:"You could first compare the prices of different courses. Maybe there is financial support too. I'd like to meet you and look for a suitable course together."},
+      {p:"s", s:"Hast du am Wochenende Zeit? Schreib mir bald!", e:"Do you have time at the weekend? Write to me soon!"},
+      {p:"g", s:"Liebe Grüße\n{N}", e:"Love, {N}"}]}
+  ],
+  einladung: [
+    {t:"Zum Geburtstag einladen", src:"PDF · Informell 2", sit:"Sie laden Ihre Freundin Anna zu Ihrem Geburtstag ein: Datum, Ort, Programm, Rückmeldung.",
+     pts:["warum Sie schreiben (Anlass)","wann und wo","was Sie machen (Programm)","um Antwort bitten"],
+     merk:"Ich würde mich sehr freuen, wenn du kommen könntest.",
+     model:[
+      {p:"b", add:true, s:"Betreff: Einladung zu meinem Geburtstag", e:"Subject: Invitation to my birthday"},
+      {p:"a", s:"Liebe Anna,", e:"Dear Anna,"},
+      {p:"e", s:"wie geht es dir? Ich hoffe, dir geht es gut.", e:"How are you? I hope you're well."},
+      {p:1, s:"Nächsten Samstag habe ich Geburtstag, und deshalb möchte ich dich herzlich zu meiner kleinen Feier einladen.", e:"Next Saturday is my birthday, so I'd like to warmly invite you to my little party."},
+      {p:2, s:"Wir treffen uns um 18 Uhr bei mir zu Hause.", e:"We're meeting at 6 pm at my place."},
+      {p:3, s:"Ich möchte mit ein paar Freunden zusammen essen, Musik hören und einen schönen Abend verbringen. Du musst nichts mitbringen, aber wenn du möchtest, kannst du einen kleinen Nachtisch mitbringen.", e:"I'd like to eat together with a few friends, listen to music and have a nice evening. You don't have to bring anything, but if you like, you can bring a small dessert."},
+      {p:4, s:"Ich würde mich sehr freuen, wenn du kommen könntest. Kannst du mir bitte bis Donnerstag Bescheid geben?", e:"I'd be very happy if you could come. Can you please let me know by Thursday?"},
+      {p:"s", s:"Ich freue mich auf deine Antwort!", e:"I look forward to your reply!"},
+      {p:"g", s:"Liebe Grüße\n{N}", e:"Love, {N}"}]},
+    {t:"Einladung absagen, neuen Termin vorschlagen", src:"PDF · Informell 3", sit:"Johannes lädt Sie ein. Sie sagen freundlich ab, erklären den Grund, schlagen eine Alternative vor und bitten um Antwort.",
+     pts:["sich bedanken","absagen + Grund","eine Alternative vorschlagen","um Antwort bitten"],
+     merk:"Leider kann ich nicht kommen, weil … / Wie wäre es stattdessen mit …?",
+     model:[
+      {p:"b", add:true, s:"Betreff: Samstag – leider keine Zeit", e:"Subject: Saturday – no time, unfortunately"},
+      {p:"a", s:"Lieber Johannes,", e:"Dear Johannes,"},
+      {p:1, s:"vielen Dank für deine Einladung. Ich habe mich sehr darüber gefreut.", e:"Thank you for your invitation. I was very happy about it."},
+      {p:2, s:"Leider kann ich am Samstag nicht kommen, weil ich an diesem Tag arbeiten muss. Es tut mir wirklich leid, denn ich hätte dich gern gesehen.", e:"Unfortunately I can't come on Saturday because I have to work that day. I'm really sorry, because I would have liked to see you."},
+      {p:3, s:"Wie wäre es, wenn wir uns stattdessen nächste Woche treffen? Am Sonntag habe ich frei, deshalb könnten wir zusammen einen Kaffee trinken oder spazieren gehen.", e:"How about meeting next week instead? I'm free on Sunday, so we could have a coffee together or go for a walk."},
+      {p:4, s:"Ich hoffe, du bist nicht enttäuscht. Sag mir bitte, ob du am Sonntag Zeit hast.", e:"I hope you're not disappointed. Please tell me whether you have time on Sunday."},
+      {p:"g", s:"Viele Grüße\n{N}", e:"Best wishes, {N}"}]}
+  ]
+};
+
+</script>
+<script>
 /* GENERATED by tools/build_app.py from story.html (PLAN): the chapter list. */
 window.STORYPLAN = [{"n":1,"de":"Ankunft in Heidelberg","en":"Arrival in Heidelberg","phaseName":"Ankunft","season":"September","built":true},{"n":2,"de":"Das neue Zimmer","en":"The new room","phaseName":"Ankunft","season":"September","built":true},{"n":3,"de":"Supermarkt und Café Brücke","en":"Supermarket and Café Brücke","phaseName":"Ankunft","season":"September","built":true},{"n":4,"de":"Der erste Tag im Büro","en":"The first day at the office","phaseName":"Alltag","season":"Oktober","built":true},{"n":5,"de":"Wo ist die Post?","en":"Where is the post office?","phaseName":"Alltag","season":"Oktober","built":true},{"n":6,"de":"Ein Abend im Restaurant","en":"An evening at the restaurant","phaseName":"Alltag","season":"Oktober","built":true},{"n":7,"de":"Familie am Telefon","en":"Family on the phone","phaseName":"Alltag","season":"November","built":true},{"n":8,"de":"Kleidung kaufen","en":"Buying clothes","phaseName":"Alltag","season":"November","built":true},{"n":9,"de":"Mia ist krank","en":"Mia is ill","phaseName":"Alltag","season":"November","built":true},{"n":10,"de":"Jonas' Geburtstag","en":"Jonas' birthday","phaseName":"Alltag","season":"Dezember","built":true},{"n":11,"de":"Weihnachten","en":"Christmas","phaseName":"Erzählen","season":"Dezember","built":true},{"n":12,"de":"Silvester","en":"New Year's Eve","phaseName":"Erzählen","season":"Dezember","built":true},{"n":13,"de":"Schnee und Ski","en":"Snow and skiing","phaseName":"Erzählen","season":"Januar","built":true},{"n":14,"de":"Ärger mit Frau Becker","en":"Trouble with Frau Becker","phaseName":"Erzählen","season":"Februar","built":true},{"n":15,"de":"Karneval","en":"Carnival","phaseName":"Erzählen","season":"Februar","built":true},{"n":16,"de":"Jonas ist verliebt","en":"Jonas is in love","phaseName":"Erzählen","season":"März","built":true},{"n":17,"de":"Ostern im Grünen","en":"Easter in the countryside","phaseName":"Ausbauen","season":"April","built":true},{"n":18,"de":"Auf dem Amt","en":"At the town hall","phaseName":"Ausbauen","season":"April","built":true},{"n":19,"de":"Das Vorstellungsgespräch","en":"The job interview","phaseName":"Ausbauen","season":"April","built":true},{"n":20,"de":"Wohnungssuche","en":"Flat hunting","phaseName":"Ausbauen","season":"Mai","built":true},{"n":21,"de":"Wir planen eine Reise","en":"We plan a trip","phaseName":"Ausbauen","season":"Mai","built":true},{"n":22,"de":"Am Meer","en":"By the sea","phaseName":"Ausbauen","season":"Juni","built":true},{"n":23,"de":"Auf dem Flohmarkt","en":"At the flea market","phaseName":"Ausbauen","season":"Juni","built":true},{"n":24,"de":"Die Prüfung","en":"The exam","phaseName":"Finale","season":"Juli","built":true},{"n":25,"de":"Der große Streit","en":"The big argument","phaseName":"Finale","season":"Juli","built":true},{"n":26,"de":"Ein Unfall","en":"An accident","phaseName":"Finale","season":"August","built":true},{"n":27,"de":"Die Hochzeit","en":"The wedding","phaseName":"Finale","season":"August","built":true},{"n":28,"de":"Wiedersehen am Bahnhof","en":"Reunion at the station","phaseName":"Finale","season":"September","built":true}];
 
@@ -7348,6 +7751,7 @@ const IP = {
   search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>', play:'<path d="m6 3 14 9-14 9z"/>',
   head:'<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',
   pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>', moon:'<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/>',
+  mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>',
   eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', menu:'<path d="M4 6h16M4 12h16M4 18h16"/>'};
 const I = (n, st="") => `<svg class="i" viewBox="0 0 24 24" style="${st}">${IP[n]||""}</svg>`;
 const ring = (p,c="var(--brand)") => `<span class="ring" style="--p:${p};--c:${c}"><span>${Math.round(p)}%</span></span>`;
@@ -7360,6 +7764,7 @@ const NAV = () => [
   {k:"tipps",l:L("Tips","Tipps"),i:"bulb",h:"#tipps"},
   {k:"tests",l:L("Tests","Tests"),i:"clip",h:"#tests",n:T.length},
   {k:"sbp",l:L("Practice","Übung"),i:"pen",h:"#sb-practice",n:(window.SB_POOL||[]).length},
+  {k:"write",l:L("Writing","Schreiben"),i:"mail",h:"#schreiben",n:(window.SCHREIBEN||{prompts:[]}).prompts.length||""},
   {k:"goethe",l:L("Goethe words","Goethe-Wörter"),i:"cards",h:"#goethe",n:goetheCount()},
   {g:L("A2 story","A2 Geschichte"),c:"var(--st)"},
   {k:"story",l:L("Chapters","Kapitel"),i:"book",h:"#story",n:(window.STORYPLAN||[]).length||""},
@@ -7374,7 +7779,7 @@ function shell(on, crumbs, acts=""){
   $("#crumbs").innerHTML = crumbs.map((c,i)=>i<crumbs.length-1?(c[1]?`<a href="${c[1]}">${esc(c[0])}</a>`:`<span>${esc(c[0])}</span>`)+I("chev"):`<span class="cur">${esc(c[0])}</span>`).join("");
   $("#tact").innerHTML = acts;
   const bt = [["start",L("Today","Heute"),"home","#start"],["plan",L("Plan","Plan"),"target","#plan"],["tests",L("Tests","Tests"),"clip","#tests"],["goethe",L("Words","Wörter"),"cards","#goethe"],["story",L("Story","Geschichte"),"book","#story"]];
-  const area = on==="tipps"||on==="sbp" ? "tests" : ["sfc","comic","chunks","verben"].includes(on) ? "story" : on;
+  const area = on==="tipps"||on==="sbp"||on==="write" ? "tests" : ["sfc","comic","chunks","verben"].includes(on) ? "story" : on;
   $("#btabs").innerHTML = bt.map(([k,l,i,h])=>`<a href="${h}" class="${k===area?"on":""}">${I(i,"width:21px;height:21px")}${esc(l)}</a>`).join("");
   $("#cd").setAttribute("href", hasPlan() ? "#plan" : "#welcome");
   if(PROF && !hasPlan()) $("#cd").innerHTML = `<small>telc B1</small><b>${L("No plan yet","Noch kein Plan")}</b><div class="row"><span>${L("Create your study plan","Lernplan erstellen")}</span><span class="badge">→</span></div>`;
@@ -7894,7 +8299,7 @@ function tipps(g="ueber"){
   const body = {
     ueber:`<div class="hero">${I("target","width:22px;height:22px")}<p>${md(P.intro)}</p></div>
       <div class="sect-h"><div><h2>${L("Where the points are","Wo die Punkte sind")}</h2><p>${L("Spend your time accordingly","Verteile deine Zeit danach")}</p></div></div>
-      <div class="ptiles">${P.points.rows.map(r=>`<div class="ptile${/Schreiben/.test(r[0])?" muted":""}"><small>${esc(r[0])}</small><b>${esc(r[2])}</b><span>${esc(r[1])}</span></div>`).join("")}</div>
+      <div class="ptiles">${P.points.rows.map(r=>`<div class="ptile"><small>${esc(r[0])}</small><b>${esc(r[2])}</b><span>${esc(r[1])}</span></div>`).join("")}</div>
       ${ins(P.points.notes)}
       <div class="sect-h" style="margin-top:30px"><div><h2>${L("Words: the 7-day idea","Wörter: der 7-Tage-Plan")}</h2><p>${L(`Your personal plan is under <a href="#plan" style="color:var(--brand);font-weight:600">My plan</a> – here is the idea behind it`,`Dein persönlicher Plan steht unter <a href="#plan" style="color:var(--brand);font-weight:600">Mein Plan</a> – hier die Idee dahinter`)}</p></div></div>
       <div class="tline">${P.vocab.plan.map(([d,x],i)=>`<div class="tstep"><span class="tdot">${i+1}</span><b>${esc(d)}</b><p>${md(x)}</p></div>`).join("")}</div>
@@ -8034,7 +8439,7 @@ function storyTool(kind){
   const lab = {cards:L("Flashcards","Flashcards"), comic:"Comic", chunks:"Chunks", verben:L("Verbs · Satz Sets","Verben · Satz Sets")}[kind];
   shell({cards:"sfc",comic:"comic",chunks:"chunks",verben:"verben"}[kind], [[L("A2 story","A2 Geschichte"),""],[lab]]);
   if(kind==="verben"){ showStory("satz"); return; }
-  showStory();
+  showStory(); scmd({cmd:"close"});      // a comic or flashcard window may still be open from before
   if(kind==="cards") scmd({cmd:"fc", type:"words"});
   if(kind==="chunks") scmd({cmd:"fc", type:"chunks"});
   if(kind==="comic"){ const n = COMICS.includes(lastCh()) ? lastCh() : COMICS[0]||1; scmd({cmd:"route", hash:chHash(n)}); scmd({cmd:"comic", n}); }
@@ -8154,6 +8559,228 @@ document.addEventListener("click", e=>{
 
 </script>
 <script>
+/* Klartext · Schreiben (#schreiben…): method · phrase kit (du/Sie switch) · 6 scenarios with model emails ·
+   grammar & mistakes · practice pad (30-min timer, word count, automatic hints, copy for feedback).
+   Content: tests/schreiben.js. Drafts: localStorage kt-write {promptId:{t, pts, done, at, sec}}; register switch: kt-reg. */
+const SW = window.SCHREIBEN || {kit:[],scen:[],prompts:[],gram:[],frame:[],facts:[],plan:[],time:[],grading:[],check:[],mistakes:[]};
+let REG = store.get("kt-reg","du"), WDR = store.get("kt-write",{}), WTIM = {id:null, left:1800, end:0};
+const wName = () => (PROF && PROF.name) || "Alex";
+const nm = s => String(s).replace(/\{N\}/g, wName());
+const nl = s => esc(nm(s)).replace(/\n/g,"<br>");
+const saveW = () => store.set("kt-write", WDR);
+const WT = () => [["m",L("Method","Methode"),"target","#schreiben"],["kit",L("Phrase kit","Redemittel"),"list","#schreiben-kit"],
+  ["s",L("Scenarios","Szenarien"),"msg","#schreiben-s-"+(SW.scen[0]||{}).id],["gram",L("Grammar & mistakes","Grammatik & Fehler"),"type","#schreiben-gram"],["p",L("Practice","Übung"),"pen","#schreiben-practice"]];
+const wTabs = on => `<div class="utabs">${WT().map(([k,l,ic,h])=>`<a href="${h}" class="${k===on?"on":""}">${I(ic,"width:16px;height:16px")}${esc(l)}${k==="s"?`<span class="badge">${SW.scen.length}</span>`:k==="p"?`<span class="badge">${SW.prompts.length}</span>`:""}</a>`).join("")}</div>`;
+const wHdr = () => hdr(L("B1 EXAM · WRITING","B1 PRÜFUNG · SCHREIBEN"),"mail","Schreiben",L("One email · 4 points · 30 minutes","Eine E-Mail · 4 Punkte · 30 Minuten"));
+const wShell = (crumb) => shell("write", [[L("B1 exam","B1 Prüfung"),""],[L("Writing","Schreiben"),"#schreiben"],[crumb]]);
+const regSeg = () => `<div class="seg wreg">${[["du",L("du · friends","du · Freunde")],["Sie",L("Sie · formal","Sie · formell")]].map(([k,l])=>`<a data-reg="${k}" class="${REG===k?"on":""}">${esc(l)}</a>`).join("")}</div>`;
+const regBadge = r => `<span class="badge ${r==="du"?"st":"b1"}">${r==="du"?L("du · informal","du · informell"):L("Sie · semi-formal","Sie · halbformell")}</span>`;
+
+/* ── Method ── */
+function wMethod(){
+  wShell(L("Method","Methode"));
+  const f = SW.frame;
+  page(wHdr() + wTabs("m") + `<div style="max-width:980px">
+    <div class="hero">${I("target","width:22px;height:22px")}<p>${md(SW.intro)}</p></div>
+    <div class="ptiles">${SW.facts.map(([a,b,c])=>`<div class="ptile"><small>${esc(a)}</small><b>${esc(b)}</b><span>${esc(c)}</span></div>`).join("")}</div>
+    <div class="callout tip">${I("info")}<span>${L("You need <b>135 of 225</b> in the written exam. If Lesen + Sprachbausteine + Hören give you 105, Schreiben needs 30 of 45 – a learned frame makes that realistic.","Du brauchst <b>135 von 225</b> in der schriftlichen Prüfung. Bringen Lesen + Sprachbausteine + Hören 105, braucht Schreiben 30 von 45 – mit einem gelernten Gerüst ist das realistisch.")}</span></div>
+    <div class="sect-h" style="margin-top:8px"><div><h2>${L("The frame – learn it by heart","Das Gerüst – auswendig lernen")}</h2><p>${L("Every email has these 6 parts. Only the 4 points change.","Jede E-Mail hat diese 6 Teile. Nur die 4 Punkte ändern sich.")}</p></div>${regSeg()}</div>
+    <div class="card wframe">${f.map(x=>`<div class="wfr"><span class="wk">${esc(x.k)}</span><div><p>${nl(REG==="du"?x.du:x.sie)}</p><small>${esc(x.en)}</small></div></div>`).join("")}</div>
+    <div class="sect-h" style="margin-top:28px"><div><h2>${L("The 30 minutes","Die 30 Minuten")}</h2></div></div>
+    <div class="tline" style="grid-template-columns:repeat(3,minmax(0,1fr))">${SW.time.map(([t,h,x],i)=>`<div class="tstep"><span class="tdot">${i+1}</span><b>${esc(t)} · ${esc(h)}</b><p>${md(x)}</p></div>`).join("")}</div>
+    <div class="sect-h" style="margin-top:28px"><div><h2>${L("How it is graded","So wird bewertet")}</h2><p>${L("3 criteria, each A–D","3 Kriterien, jeweils A–D")}</p></div></div>
+    ${ins(SW.grading)}
+    <div class="sect-h" style="margin-top:28px"><div><h2>${L("Your writing week","Deine Schreib-Woche")}</h2><p>${L("15–20 minutes a day is enough","15–20 Minuten am Tag reichen")}</p></div></div>
+    <div class="tline">${SW.plan.map(([d,x],i)=>`<div class="tstep"><span class="tdot">${i+1}</span><b>${esc(d)}</b><p>${md(x)}</p></div>`).join("")}</div>
+    <div class="pager"><a class="nx" href="#schreiben-kit"><small>${L("Next","Weiter")}</small>${L("Phrase kit","Redemittel")} →</a></div></div>`);
+}
+
+/* ── Phrase kit ── */
+function wKit(){
+  wShell(L("Phrase kit","Redemittel"));
+  const rows = s => s.rows.map(([du,sie,en])=>{ const v = REG==="du" ? du : (sie===0 ? du : sie); return v ? `<div class="kr"><p>${nl(v)}</p><small>${esc(en)}</small></div>` : ""; }).join("");
+  page(wHdr() + wTabs("kit") + `<div style="max-width:1080px">
+    <div class="sect-h"><div><h2>${L("Phrase kit","Redemittel")}</h2><p>${L("Pick 1–2 phrases per box and learn only those. Switch du / Sie:","Nimm 1–2 Sätze pro Kasten und lerne nur diese. Wechsle du / Sie:")}</p></div>${regSeg()}</div>
+    <div class="chips">${SW.kit.map(s=>`<a href="#schreiben-kit" data-jump="k-${s.id}">${esc(s.t)}</a>`).join("")}</div>
+    <div class="wkit">${SW.kit.map(s=>{ const r = rows(s); return r ? `<div class="card kcard" id="k-${s.id}"><h3>${esc(s.t)}<small>${esc(s.en)}</small></h3>${s.note?`<p class="wnote">${I("info","width:14px;height:14px")} ${md(s.note)}</p>`:""}${r}</div>` : ""; }).join("")}</div>
+    <div class="pager"><a href="#schreiben"><small>${L("Back","Zurück")}</small>← ${L("Method","Methode")}</a><a class="nx" href="#schreiben-s-${SW.scen[0].id}"><small>${L("Next","Weiter")}</small>${L("Scenarios","Szenarien")} →</a></div></div>`);
+}
+
+/* ── Scenarios ── */
+const mailHtml = model => `<div class="mail">${model.map(x=>`<div class="ml${typeof x.p==="number"?" p"+x.p:""}" data-ml><span class="mt">${typeof x.p==="number"?`<i class="pd p${x.p}">${x.p}</i>`:esc(PTAG()[x.p]||"")}${x.add?` <em class="wadd">+</em>`:""}</span><div><p>${nl(x.s)}</p><small>${esc(nm(x.e))}</small></div></div>`).join("")}</div>`;
+const PTAG = () => ({b:"Betreff", a:"Anrede", e:L("Opening","Einleitung"), s:L("Closing","Schluss"), g:L("Sign-off","Gruß")});
+function wScen(id){
+  const i = Math.max(0, SW.scen.findIndex(s=>s.id===id)), s = SW.scen[i], pv = SW.scen[i-1], nx = SW.scen[i+1];
+  wShell(`${s.n} · ${s.t}`);
+  const pr = SW.prompts.filter(p=>p.sc===s.id), more = (SW.more||{})[s.id] || [];
+  page(wHdr() + wTabs("s") + `<div class="md">
+    <div class="card mlist">${SW.scen.map(x=>`<a href="#schreiben-s-${x.id}" class="${x===s?"on":""}"><span class="num">${x.n}</span><span>${esc(x.t)}<small>${esc(x.en)}</small></span><span class="badge ${x.reg==="du"?"st":"b1"}" style="height:20px">${x.reg}</span></a>`).join("")}</div>
+    <div><div class="seg only-s" style="display:flex">${SW.scen.map(x=>`<a href="#schreiben-s-${x.id}" class="${x===s?"on":""}">${x.n}. ${esc(x.t)}</a>`).join("")}</div>
+      <div class="card block prose">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><span class="badge">${L("Scenario","Szenario")} ${s.n} ${L("of","von")} ${SW.scen.length}</span>${regBadge(s.reg)}</div>
+        <h2>${esc(s.t)}</h2><p class="sub">${esc(s.en)}</p>
+        <h4 class="wh">${L("Also covers","Passt auch für")}</h4>${chips(s.covers)}
+        <h4 class="wh">${L("The 4 points usually ask for …","Die 4 Punkte fragen meistens nach …")}</h4>
+        <div class="wpts">${s.points.map((x,j)=>`<span><i class="pd p${j+1}">${j+1}</i>${esc(x)}</span>`).join("")}</div></div>
+      <div class="card block prose"><h2 style="font-size:17px">Redemittel</h2><p class="sub">${L("One line per box is enough","Ein Satz pro Kasten reicht")}</p>
+        <div class="wred">${s.red.map(g=>`<div><h4>${esc(g.t)}</h4>${g.r.map(([de,en])=>`<div class="kr"><p>${esc(de)}</p><small>${esc(en)}</small></div>`).join("")}</div>`).join("")}</div></div>
+      <div class="card block prose"><div class="sect-h" style="margin-bottom:6px"><div><h2 style="font-size:17px">${L("Model email","Muster-E-Mail")}</h2><p>${L("Tap a line for English","Tippe auf eine Zeile für Englisch")}</p></div><button class="btn sm" data-wen>${L("All English","Alles Englisch")}</button></div>
+        <div class="wtask"><b>${L("Task","Aufgabe")}:</b> ${esc(s.task.from)}<div class="wpts" style="margin-top:8px">${s.task.pts.map((x,j)=>`<span><i class="pd p${j+1}">${j+1}</i>${esc(x)}</span>`).join("")}</div></div>
+        ${mailHtml(s.model)}
+        <p class="note" style="margin:10px 0 0">${wWords(s.model.filter(x=>!["b","a","g"].includes(x.p)).map(x=>x.s).join(" "))} ${L("words without Betreff / Anrede / Gruß","Wörter ohne Betreff / Anrede / Gruß")}</p></div>
+      ${more.length?`<div class="card block prose"><div class="sect-h" style="margin-bottom:10px"><div><h2 style="font-size:17px">${L("More model letters","Weitere Musterbriefe")} <span class="badge">${more.length}</span></h2><p>${L("From your PDF – same scenario, other situations","Aus deinem PDF – gleiches Szenario, andere Situationen")}</p></div></div>
+        ${more.map((m,j)=>`<details class="wmore"${j===0&&false?" open":""}><summary><span><b>${esc(m.t)}</b><small>${esc(m.src)}</small></span>${I("chev","width:16px;height:16px")}</summary>
+          <div class="wtask"><b>${L("Situation","Situation")}:</b> ${esc(m.sit)}<div class="wpts" style="margin-top:8px">${m.pts.map((x,k)=>`<span><i class="pd p${k+1}">${k+1}</i>${esc(x)}</span>`).join("")}</div></div>
+          ${mailHtml(m.model)}
+          <div class="callout tip" style="margin:12px 0 0">${I("bulb")}<span><b>Merksatz:</b> <span style="font-family:var(--serif)">${esc(m.merk)}</span></span></div>
+          ${m.model.some(x=>x.add)?`<p class="note" style="margin:8px 0 0">${L("Betreff added – telc asks for one, the PDF letter has none.","Betreff ergänzt – telc verlangt einen, der Brief im PDF hat keinen.")}</p>`:""}</details>`).join("")}</div>`:""}
+      ${s.link?`<a class="callout tip" href="${s.link.h}">${I("clip")}<span>${esc(s.link.t)} →</span></a>`:""}
+      ${pr.length?`<div class="callout">${I("pen")}<span><b>${L("Practise this scenario","Dieses Szenario üben")}:</b> ${pr.map(p=>`<a href="#schreiben-p-${p.id}" style="color:var(--brand);font-weight:600">${L("Task","Aufgabe")} ${p.id.slice(1)} · ${esc(p.who)}</a>`).join(" · ")}</span></div>`:""}
+      <div class="pager">${pv?`<a href="#schreiben-s-${pv.id}"><small>${L("Previous","Zurück")}</small>← ${esc(pv.t)}</a>`:""}${nx?`<a class="nx" href="#schreiben-s-${nx.id}"><small>${L("Next","Weiter")}</small>${esc(nx.t)} →</a>`:`<a class="nx" href="#schreiben-gram"><small>${L("Next","Weiter")}</small>${L("Grammar & mistakes","Grammatik & Fehler")} →</a>`}</div>
+    </div></div>`);
+}
+
+/* ── Grammar & mistakes ── */
+function wGram(){
+  wShell(L("Grammar & mistakes","Grammatik & Fehler"));
+  const P = SW.pron;
+  page(wHdr() + wTabs("gram") + `<div style="max-width:1080px">
+    <div class="sect-h"><div><h2>${L("6 grammar points that give you points","6 Grammatik-Punkte, die Punkte bringen")}</h2><p>${L("Only what a B1 email needs","Nur was eine B1-E-Mail braucht")}</p></div></div>
+    <div class="g g2">${SW.gram.map((g,i)=>`<div class="card cpad wg"><h3><span class="inum">${i+1}</span>${esc(g.t)}</h3><small>${esc(g.en)}</small>${g.ex.map(x=>`<p class="wex">${md(x)}</p>`).join("")}<p class="wtip">${md(g.tip)}</p></div>`).join("")}</div>
+    <div class="card block prose" style="margin-top:18px"><h2 style="font-size:17px">du ↔ Sie</h2><p class="sub">${L("The words that change with the register","Die Wörter, die sich mit der Anrede ändern")}</p>
+      <table class="gt"><thead><tr>${P.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${P.rows.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td style="font-family:var(--serif)">${esc(r[1])}</td><td style="font-family:var(--serif)">${esc(r[2])}</td></tr>`).join("")}</tbody></table>
+      <div class="callout warn" style="margin:0">${I("alert")}<span>${md(P.note)}</span></div></div>
+    <div class="sect-h" style="margin-top:8px"><div><h2>${L("Mistakes that cost the most","Fehler, die am meisten kosten")}</h2></div></div>${ins(SW.mistakes)}
+    <div class="sect-h" style="margin-top:28px"><div><h2>${L("5-minute checklist","5-Minuten-Checkliste")}</h2><p>${L("Go through it at the end of every text – also in the exam","Am Ende jedes Textes durchgehen – auch in der Prüfung")}</p></div></div>${ins(SW.check,"check")}
+    <div class="pager"><a href="#schreiben-s-${SW.scen[SW.scen.length-1].id}"><small>${L("Back","Zurück")}</small>← ${L("Scenarios","Szenarien")}</a><a class="nx" href="#schreiben-practice"><small>${L("Next","Weiter")}</small>${L("Practice","Übung")} →</a></div></div>`);
+}
+
+/* ── Practice ── */
+const wWords = t => (String(t).match(/[A-Za-zÄÖÜäöüß0-9][\wÄÖÜäöüß'’-]*/g) || []).length;
+function wPracticeHome(){
+  wShell(L("Practice","Übung"));
+  const sc = id => SW.scen.find(s=>s.id===id) || {};
+  const open = SW.prompts.filter(p=>!(WDR[p.id]||{}).done), rnd = (open.length ? open : SW.prompts)[Math.floor(Math.random()*(open.length||SW.prompts.length))];
+  page(wHdr() + wTabs("p") + `<div style="max-width:980px">
+    <div class="card rc" style="flex-direction:row;align-items:center;gap:16px;margin-bottom:18px"><div class="ico b1">${I("clock")}</div><div style="flex:1"><h3>${L("Exam mode","Prüfungsmodus")}</h3><p>${L("A random task you haven't finished yet, with the 30-minute timer.","Eine zufällige Aufgabe, die du noch nicht fertig hast, mit 30-Minuten-Timer.")}</p></div><a class="btn pri" href="#schreiben-p-${rnd.id}" data-wstart>${I("play","width:14px;height:14px")} ${L("Start","Start")}</a></div>
+    ${SW.scen.map(s=>`<div class="sect-h" style="margin:18px 0 10px"><div><h2 style="font-size:15.5px">${s.n} · ${esc(s.t)} ${regBadge(s.reg)}</h2></div><a href="#schreiben-s-${s.id}">${L("Model email","Muster-E-Mail")} →</a></div>
+      <div class="g g2">${SW.prompts.filter(p=>p.sc===s.id).map(p=>{ const d = WDR[p.id]||{}, w = wWords(d.t||"");
+        return `<a class="card rc" href="#schreiben-p-${p.id}"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="badge">${L("Task","Aufgabe")} ${p.id.slice(1)}</span>${p.real?`<span class="badge ok">${L("real exam task","echte Prüfungsaufgabe")} · ${esc(p.real)}</span>`:""}${d.done?`<span class="badge ok">${I("check","width:12px;height:12px")} ${w} ${L("words","Wörter")}</span>`:w?`<span class="badge br">${L("draft","Entwurf")} · ${w}</span>`:""}</div>
+          <h3>${L("Email from","E-Mail von")} ${esc(p.who)}</h3><p>${p.pts.map(esc).join(" · ")}</p></a>`; }).join("")}</div>`).join("")}</div>`);
+}
+const fmtT = s => `${Math.floor(Math.max(0,s)/60)}:${String(Math.max(0,Math.round(s))%60).padStart(2,"0")}`;
+const tLeft = () => WTIM.end ? (WTIM.end - Date.now())/1000 : WTIM.left;
+function drawTimer(){ const el = $("#wtime"); if(!el) return; const s = tLeft();
+  el.querySelector("b").textContent = s<=0 ? L("Time's up","Zeit um") : fmtT(s);
+  el.classList.toggle("run", !!WTIM.end); el.classList.toggle("late", s<=300);
+  $("#wtgo").innerHTML = WTIM.end ? I("clock","width:14px;height:14px")+" "+L("Pause","Pause") : I("play","width:14px;height:14px")+" "+(WTIM.left<1800?L("Resume","Weiter"):L("Start 30 min","30 Min. starten")); }
+setInterval(()=>{ if(WTIM.end) drawTimer(); }, 1000);
+
+/* automatic hints – not a grade, just the things a machine can see */
+function wHints(p, t){
+  const H = [], lines = t.split("\n").map(x=>x.trim()), nonEmpty = lines.filter(Boolean), n = wWords(t), low = t.toLowerCase();
+  if(!n) return [];
+  H.push([n>=110&&n<=165?"ok":n<100?"bad":"warn", `${n} ${L("words","Wörter")}`, n<110?L("aim for 110–150","Ziel: 110–150"):n>165?L("shorter = fewer mistakes","kürzer = weniger Fehler"):""]);
+  H.push([/^\s*betreff\s*:/im.test(t)?"ok":"bad", "Betreff", /^\s*betreff\s*:/im.test(t)?"":L("add „Betreff: …“ as the first line","„Betreff: …“ als erste Zeile")]);
+  const ai = lines.findIndex(x=>/^(liebe|lieber|hallo|hi|sehr geehrte)/i.test(x));
+  if(ai<0) H.push(["bad","Anrede",L("start with Liebe … , / Sehr geehrte … ,","beginne mit Liebe … , / Sehr geehrte … ,")]);
+  else { const nx = lines.slice(ai+1).find(Boolean)||"", c = lines[ai].endsWith(","), lc = /^[a-zäöüß]/.test(nx);
+    const bad = !c ? L("comma after the greeting","Komma nach der Anrede") : nx && !lc && !/^(Sie|Ihr|Ihnen)\b/.test(nx) ? L("next line starts with a small letter","nächste Zeile klein beginnen") : "";
+    H.push([bad?"warn":"ok","Anrede", bad]); }
+  const gl = lines.findIndex(x=>/(grüße|grüßen|gruß)\s*,?\s*$/i.test(x));
+  H.push([gl<0?"bad":lines[gl].endsWith(",")?"warn":"ok", L("Sign-off","Gruß"), gl<0?L("end with Viele Grüße / Mit freundlichen Grüßen","ende mit Viele Grüße / Mit freundlichen Grüßen"):lines[gl].endsWith(",")?L("no comma after the Gruß","kein Komma nach dem Gruß"):""]);
+  const du = t.match(/\b(du|dich|dir|dein|deine|deinen|deinem|deiner|euch)\b/gi)||[], sie = t.match(/\b(Ihnen|Ihr|Ihre|Ihren|Ihrem|Ihrer)\b/g)||[], small = t.match(/\b(ihnen)\b/g)||[];
+  if(p.reg==="du") H.push([sie.length?"warn":"ok", L("Register: du","Anrede: du"), sie.length?L(`found ${[...new Set(sie)].join(", ")} – in a du letter: dir, dein …`,`gefunden: ${[...new Set(sie)].join(", ")} – im du-Brief: dir, dein …`):""]);
+  else H.push([du.length||small.length?"warn":"ok", L("Register: Sie","Anrede: Sie"), du.length?L(`found ${[...new Set(du.map(x=>x.toLowerCase()))].join(", ")} – use Sie, Ihnen, Ihr`,`gefunden: ${[...new Set(du.map(x=>x.toLowerCase()))].join(", ")} – nimm Sie, Ihnen, Ihr`):small.length?L("write Ihnen with a capital I","Ihnen groß schreiben"):""]);
+  const K = ["weil","dass","wenn","ob","obwohl","deshalb","trotzdem","außerdem","aber","denn","dann","zuerst","leider","übrigens","damit"], found = K.filter(k=>new RegExp(`\\b${k}\\b`,"i").test(t));
+  H.push([found.length>=4?"ok":"warn", L("Linking words","Verbindungswörter"), found.length ? found.join(" · ") + (found.length<4?" – "+L("use a few more","nimm noch ein paar"):"") : L("try weil, deshalb, außerdem, aber","versuch weil, deshalb, außerdem, aber")]);
+  const sent = t.split(/[.!?]\s+|\n+/).map(x=>x.trim()).filter(x=>wWords(x)>=3), ich = sent.filter(x=>/^ich\b/i.test(x)).length;
+  if(sent.length>=6 && ich/sent.length>.5) H.push(["warn", L("Sentence starts","Satzanfänge"), L(`${ich} of ${sent.length} sentences start with „Ich“ – start some with Leider / Am Samstag / Deshalb (verb 2nd!)`,`${ich} von ${sent.length} Sätzen beginnen mit „Ich“ – beginne manche mit Leider / Am Samstag / Deshalb (Verb an 2. Stelle!)`)]);
+  if(/\bdank(e)?\s+von\b/i.test(t)) H.push(["warn","Danke für",L("it's „Danke für …“, not „von“","es heißt „Danke für …“, nicht „von“")]);
+  const src = p.mail.toLowerCase().replace(/[^a-zäöüß ]+/g," ").split(/\s+/).filter(Boolean), me = low.replace(/[^a-zäöüß ]+/g," ").split(/\s+/).filter(Boolean), sh = new Set();
+  for(let i=0;i+6<=src.length;i++) sh.add(src.slice(i,i+6).join(" "));
+  let cp = 0; for(let i=0;i+6<=me.length;i++) if(sh.has(me.slice(i,i+6).join(" "))) cp++;
+  if(cp) H.push(["warn", L("Copied?","Abgeschrieben?"), L("a part looks copied from the task email – copied text doesn't count","ein Teil sieht aus wie aus der Aufgabe kopiert – das zählt nicht")]);
+  return H;
+}
+function drawHints(p){ const el = $("#whints"); if(!el) return; const t = $("#wtxt").value, H = wHints(p, t);
+  $("#wcount").textContent = `${wWords(t)} ${L("words","Wörter")}`;
+  el.innerHTML = H.length ? H.map(([s,h,x])=>`<div class="wh2 ${s}"><i>${s==="ok"?I("check","width:13px;height:13px"):s==="bad"?"!":"~"}</i><b>${esc(h)}</b>${x?`<span>${esc(x)}</span>`:""}</div>`).join("") : `<p class="note" style="margin:0">${L("Start writing – the checks appear here.","Fang an zu schreiben – die Prüfungen erscheinen hier.")}</p>`; }
+function wPrompt(id){
+  const p = SW.prompts.find(x=>x.id===id); if(!p) return wPracticeHome();
+  const s = SW.scen.find(x=>x.id===p.sc), d = WDR[p.id] = WDR[p.id] || {t:"", pts:[false,false,false,false]};
+  if(WTIM.id!==p.id) WTIM = {id:p.id, left:1800, end:0};
+  shell("write", [[L("B1 exam","B1 Prüfung"),""],[L("Writing","Schreiben"),"#schreiben"],[L("Practice","Übung"),"#schreiben-practice"],[`${L("Task","Aufgabe")} ${p.id.slice(1)}`]],
+    `<a class="btn sm" href="#schreiben-s-${s.id}">${I("msg","width:15px;height:15px")}<span class="hide-s">${L("Model email","Muster-E-Mail")}</span></a><a class="btn sm" href="#schreiben-practice">${I("chevl","width:15px;height:15px")}<span class="hide-s">${L("All tasks","Alle Aufgaben")}</span></a>`);
+  const i = SW.prompts.indexOf(p), nx = SW.prompts[i+1];
+  page(`<div class="hdr"><div><div class="eyebrow">${I("mail","width:14px;height:14px")} ${L("WRITING · TASK","SCHREIBEN · AUFGABE")} ${p.id.slice(1)} · ${esc(s.t.toUpperCase())}</div><h1>${L("Email from","E-Mail von")} ${esc(p.who)}</h1></div>${regBadge(p.reg)}</div>
+  <div class="wrun">
+    <div class="card cpad wleft">
+      <p class="note" style="margin:0 0 8px">${L("You received this email:","Sie haben diese E-Mail bekommen:")}</p>
+      <div class="inmail">${nl(p.mail)}</div>
+      <p style="margin:16px 0 8px;font-weight:600">${L("Answer the email. Write something about all four points:","Antworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten:")}</p>
+      <div class="wchk">${p.pts.map((x,j)=>`<label class="${d.pts[j]?"on":""}" data-wpt="${j}"><i class="pd p${j+1}">${d.pts[j]?"✓":j+1}</i><span>${esc(x)}</span></label>`).join("")}</div>
+      <p class="note" style="margin:12px 0 0">${L("Think of: a good order of the points, Betreff, Anrede, opening and closing.","Denken Sie an: eine passende Reihenfolge der Punkte, Betreff, Anrede, Einleitung und Schluss.")}</p>
+      <details class="wfold"><summary>${L("Phrases for this scenario","Redemittel für dieses Szenario")}</summary>${s.red.map(g=>`<div><h4>${esc(g.t)}</h4>${g.r.map(([de,en])=>`<div class="kr"><p>${esc(de)}</p><small>${esc(en)}</small></div>`).join("")}</div>`).join("")}</details>
+    </div>
+    <div class="wright">
+      <div class="wbar"><div class="wtime" id="wtime">${I("clock","width:16px;height:16px")}<b>${fmtT(tLeft())}</b></div><button class="btn sm" id="wtgo"></button><button class="btn sm ghost" id="wtre" title="${L("Reset timer","Timer zurücksetzen")}">↺</button><span class="badge" id="wcount" style="margin-left:auto"></span></div>
+      <textarea id="wtxt" class="wta" spellcheck="false" autocomplete="off" placeholder="${esc(`Betreff: …\n\n${p.reg==="du"?"Liebe/r …,":"Sehr geehrte/r …,"}\n\n…`)}">${esc(d.t)}</textarea>
+      <div class="card cpad" style="margin-top:12px"><div class="sect-h" style="margin-bottom:8px"><div><h2 style="font-size:15px">${L("Automatic checks","Automatische Prüfung")}</h2><p>${L("Not a grade – only what a machine can see","Keine Note – nur was eine Maschine sehen kann")}</p></div></div><div id="whints"></div></div>
+      <div class="dbtn" style="justify-content:flex-start">
+        <button class="btn pri" id="wdone">${d.done?L("Finished ✓","Fertig ✓"):L("I'm finished","Ich bin fertig")}</button>
+        <button class="btn" id="wcopy">${I("file","width:14px;height:14px")} ${L("Copy for feedback","Für Feedback kopieren")}</button>
+        ${nx?`<a class="btn ghost" href="#schreiben-p-${nx.id}">${L("Next task","Nächste Aufgabe")} →</a>`:""}
+      </div>
+      <p class="note" id="wmsg" style="margin:8px 0 0">${L("Paste the copied text into a chat with Claude: you get a grade for the 3 telc criteria and every mistake corrected.","Füge den kopierten Text in einen Chat mit Claude ein: du bekommst eine Bewertung nach den 3 telc-Kriterien und jeden Fehler korrigiert.")}</p>
+      <details class="wfold" ${d.done?"open":""}><summary>${L("5-minute checklist","5-Minuten-Checkliste")}</summary>${ins(SW.check,"check")}</details>
+    </div></div>`);
+  drawTimer(); drawHints(p);
+}
+function wCopy(p){
+  const t = $("#wtxt").value, used = Math.round((1800 - Math.max(0,tLeft()))/60);
+  const txt = `Bitte korrigiere meinen Text für telc Deutsch B1, Schreiben. Ich bin A2+. Erkläre auf einfachem Englisch.\n\nAufgabe – E-Mail von ${p.who}:\n${nm(p.mail)}\n\nAntworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten:\n${p.pts.map(x=>"• "+x).join("\n")}\n\nMein Text (${wWords(t)} Wörter${used>0?`, ${used} Minuten`:""}):\n${t}\n\nBitte:\n1) Bewertung nach den 3 telc-Kriterien (Aufgabenbewältigung, Kommunikative Gestaltung, Formale Richtigkeit), jeweils A–D, und ungefähre Punkte von 45\n2) jeder Fehler: falsch → richtig + kurze Regel\n3) eine korrigierte Version auf einfachem B1-Niveau (so nah wie möglich an meinem Text)\n4) die 3 wichtigsten Dinge, die ich beim nächsten Text besser machen soll`;
+  let ok = false; try{ navigator.clipboard.writeText(txt).then(()=>{ $("#wmsg").textContent = L("Copied ✓ – paste it into a chat with Claude.","Kopiert ✓ – füge es in einen Chat mit Claude ein."); },()=>{}); ok = true; }catch(_){}
+  if(!ok){ const ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select(); try{ ok = document.execCommand("copy"); }catch(_){} ta.remove(); }
+  $("#wmsg").textContent = ok ? L("Copied ✓ – paste it into a chat with Claude.","Kopiert ✓ – füge es in einen Chat mit Claude ein.") : L("Copy failed – select your text and copy it by hand.","Kopieren ging nicht – markiere den Text und kopiere ihn selbst.");
+}
+function writing(sub){
+  if(!sub) return wMethod();
+  if(sub==="kit") return wKit();
+  if(sub==="gram") return wGram();
+  if(sub==="practice") return wPracticeHome();
+  if(sub.startsWith("s-")) return wScen(sub.slice(2));
+  if(sub.startsWith("p-")) return wPrompt(sub.slice(2));
+  wMethod();
+}
+
+/* events (own listeners, so main.js stays small) */
+document.addEventListener("click", e=>{
+  const el = e.target, id = location.hash.slice(1);
+  if(!id.startsWith("schreiben")) return;
+  const rg = el.closest("[data-reg]"); if(rg){ e.preventDefault(); REG = rg.dataset.reg; store.set("kt-reg", REG); const y = scrollY; route(); scrollTo(0,y); return; }
+  const jp = el.closest("[data-jump]"); if(jp){ e.preventDefault(); const t = document.getElementById(jp.dataset.jump); if(t) t.scrollIntoView({behavior:"smooth", block:"start"}); return; }
+  const ml = el.closest("[data-ml]"); if(ml){ ml.classList.toggle("sh"); return; }
+  if(el.closest("[data-wen]")){ const b = el.closest("[data-wen]"), on = !b.classList.contains("on"); b.classList.toggle("on", on); document.querySelectorAll(".mail .ml").forEach(x=>x.classList.toggle("sh", on)); return; }
+  if(el.closest("[data-wstart]")){ WTIM = {id:null, left:1800, end:0}; setTimeout(()=>{ if(!WTIM.end){ WTIM.end = Date.now() + WTIM.left*1000; drawTimer(); } }, 60); return; }
+  const p = SW.prompts.find(x=>"schreiben-p-"+x.id===id); if(!p) return;
+  const d = WDR[p.id];
+  const pt = el.closest("[data-wpt]"); if(pt){ const j = +pt.dataset.wpt; d.pts[j] = !d.pts[j]; saveW(); pt.classList.toggle("on", d.pts[j]); pt.querySelector("i").textContent = d.pts[j] ? "✓" : j+1; return; }
+  if(el.closest("#wtgo")){ if(WTIM.end){ WTIM.left = tLeft(); WTIM.end = 0; } else WTIM.end = Date.now() + Math.max(1,WTIM.left)*1000; drawTimer(); return; }
+  if(el.closest("#wtre")){ WTIM = {id:p.id, left:1800, end:0}; drawTimer(); return; }
+  if(el.closest("#wcopy")){ wCopy(p); return; }
+  if(el.closest("#wdone")){ d.done = !d.done; if(d.done){ d.sec = Math.round(1800 - Math.max(0,tLeft())); if(WTIM.end){ WTIM.left = tLeft(); WTIM.end = 0; } touch(); } saveW(); wPrompt(p.id); return; }
+});
+let wSaveT = 0;
+document.addEventListener("input", e=>{
+  if(e.target.id!=="wtxt") return;
+  const p = SW.prompts.find(x=>"schreiben-p-"+x.id===location.hash.slice(1)); if(!p) return;
+  WDR[p.id].t = e.target.value; WDR[p.id].at = Date.now();
+  clearTimeout(wSaveT); wSaveT = setTimeout(saveW, 400); drawHints(p);
+});
+
+</script>
+<script>
 /* Klartext · router and events. Routes are plain #name hashes (no #/path, no query strings). */
 function route(){
   close();
@@ -8170,6 +8797,8 @@ function route(){
   if(id==="sb-rules") return sbRule(RULES[0].id);
   if(id.startsWith("sb-rule-")) return sbRule(id.slice(8));
   if(id==="sb-konn" || id==="sb-tricks") return sbList(id.slice(3));
+  if(id==="schreiben") return writing();
+  if(id.startsWith("schreiben-")) return writing(id.slice(10));
   if(id==="sb-practice") return practiceHome();
   const pq = id.match(/^sb-practice-(quick|test)(?:-(\d+))?$/);
   if(pq){ if(!SPS || SPS.key!==id){ const n = pq[1]==="test" ? (TEST_SIZES.includes(+pq[2]) ? +pq[2] : 12) : 6, lvl = pq[1]==="quick" && pq[2] ? +pq[2] : null;

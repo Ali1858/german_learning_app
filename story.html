@@ -4394,6 +4394,7 @@ css.textContent = ":root.kt-embed header.top,:root.kt-embed #drawer,:root.kt-emb
   + ":root.kt-embed[data-theme=dark]{--bg:#0b0f17;--card:#121826;--line:#232b3b;--soft:#182033}"
   + ":root.kt-embed body{background:var(--bg)}";
 document.head.appendChild(css);
+var quiet = false;   /* true while the app itself closes a window */
 function post(o){ o.kt = "story"; parent.postMessage(o, "*"); }
 function layers(){ var on = {}; document.querySelectorAll("#toggles [data-k]").forEach(function(b){ on[b.dataset.k] = b.getAttribute("aria-pressed") === "true"; }); return on; }
 function comics(){ var a = []; try { for (var i = 1; i <= PLAN.length; i++) if (cmFor(i)) a.push(i); } catch (e) {} return a; }
@@ -4403,7 +4404,7 @@ addEventListener("message", function(e){
     if (m.cmd === "route") { if (location.hash !== m.hash) location.hash = m.hash; else window.scrollTo(0, 0); }
     else if (m.cmd === "fc") fcOpen(m.type);
     else if (m.cmd === "comic") cmOpen(m.n);
-    else if (m.cmd === "close") { try { if (FC.el && !FC.el.hidden) fcClose(); } catch (_) {} try { if (CM.el && !CM.el.hidden) cmClose(); } catch (_) {} }
+    else if (m.cmd === "close") { quiet = true; try { if (FC.el && !FC.el.hidden) fcClose(); } catch (_) {} try { if (CM.el && !CM.el.hidden) cmClose(); } catch (_) {} setTimeout(function(){ quiet = false; }, 0); }
     else if (m.cmd === "preset") { var b = document.querySelectorAll("#presets button")[{full:0, "case":1, plain:2}[m.k]]; if (b) b.click(); post({ev:"layers", on:layers()}); }
     else if (m.cmd === "layer") { var t = document.querySelector('#toggles [data-k="' + m.k + '"]'); if (t) t.click(); post({ev:"layers", on:layers()}); }
     else if (m.cmd === "theme") de.setAttribute("data-theme", m.dark ? "dark" : "light");
@@ -4413,7 +4414,7 @@ addEventListener("hashchange", function(){ post({ev:"hash", hash:location.hash})
 /* the flashcard and comic windows are plain divs that get hidden on close: tell the app */
 new MutationObserver(function(list){
   list.forEach(function(r){
-    if (r.attributeName !== "hidden" || !r.target.hidden) return;
+    if (quiet || r.attributeName !== "hidden" || !r.target.hidden) return;
     try { if (r.target === FC.el) post({ev:"closed", what:"fc"}); if (r.target === CM.el) post({ev:"closed", what:"comic"}); } catch (_) {}
   });
 }).observe(document.body, {attributes:true, subtree:true, attributeFilter:["hidden"]});
