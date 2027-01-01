@@ -601,6 +601,19 @@ body.story .page{padding:0;max-width:none}
 .corr.v-high s{text-decoration-thickness:3px}.corr.v-high{box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--red) 45%,transparent)}
 .cnote .cost{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}.cnote .cost span{color:var(--fg2)}
 @media (max-width:759px){.costs{grid-template-columns:minmax(0,1fr)}}
+/* ideas */
+.recipe{display:grid;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);gap:8px;align-items:center}.rarrow{text-align:center;font-size:22px;color:var(--faint)}
+.rstep small{display:block;margin-top:10px;color:var(--b1);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.05em}.rstep h3{font-size:16px;margin:2px 0 6px}.rstep p{margin:0;color:var(--muted);font-size:13.5px}
+.plt{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--pc);color:#fff;font:700 12px var(--ui);vertical-align:middle}
+.pluses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.plc{border-top:3px solid var(--pc)}.plc h3{font-size:15px;margin:8px 0 4px}.plc .pat{margin:0;font-family:var(--serif);color:var(--fg);font-size:15px}.plc .pex{margin:6px 0;font-family:var(--serif);color:var(--muted);font-size:14px;font-style:italic}.plc small{color:var(--faint);font-size:12px}
+.keyline{margin-top:12px;font-family:var(--serif);font-size:15px;background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:10px 12px;color:var(--fg)}
+.ibank{columns:2;column-gap:14px}.ibc{break-inside:avoid;margin-bottom:14px;padding:16px 18px}.ibc h3{font-size:15.5px;margin-bottom:6px}.ibc h3 small{display:block;color:var(--faint);font-weight:500;font-size:12.5px;margin-top:2px}.ibc .kr:first-of-type{border-top:0}
+.ibank.cmp{columns:1;margin-top:8px}.ibank.cmp .ibc{padding:10px 0;border:0;box-shadow:none;background:none;margin:0;border-top:1px solid var(--line2);border-radius:0}.ibank.cmp .ibc h3{font-size:13px}.ibank.cmp .ibc h3 small{display:inline;margin-left:6px}
+.wex2{margin-bottom:14px}.wexh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.wexh h3{font-size:15.5px}
+.wxr{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line2)}.wxr:first-of-type{margin-top:12px}.wxr .mt{display:flex;gap:8px;align-items:flex-start}.wxr .mt small{color:var(--muted);font-size:12.5px;padding-top:2px}
+.wxr p{margin:0;font-family:var(--serif);font-size:16px;line-height:1.7}.wxr .s1{color:var(--fg)}.wxr .s2{color:var(--fg2);background:var(--hover);border-radius:5px;padding:1px 5px}
+@media (max-width:1099px){.pluses{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:759px){.recipe{grid-template-columns:minmax(0,1fr)}.rarrow{transform:rotate(90deg)}.pluses{grid-template-columns:minmax(0,1fr)}.ibank{columns:1}.wxr{grid-template-columns:minmax(0,1fr);gap:4px}}
 </style>
 </head>
 <body>
@@ -7752,6 +7765,84 @@ window.SCHREIBEN.more = {
 /* du → Sie rule (top of the phrase kit) */
 window.SCHREIBEN.rule = [["du","Sie"],["dich","Sie"],["dir","Ihnen"],["dein / deine / deinen","Ihr / Ihre / Ihren"],["du hast · du kannst · du könntest","Sie haben · Sie können · Sie könnten"],["Schreib mir!","Schreiben Sie mir!"]];
 
+/* Ideas (#schreiben-ideas): the 2-sentence recipe + idea bank – for „I can't think of anything to say“. */
+window.SCHREIBEN.ideas = {
+  intro:"**You don't need creativity – you need a recipe.** telc points always ask the same few things: why · when/where · what · a suggestion or request. So every point gets the same 2 sentences, and the ideas come from a small bank that fits almost any task.",
+  steps:[
+    ["Sentence 1","Turn the point into an answer","The point already gives you the words. Change „Sie / sie“ to „ich / du“ and answer it."],
+    ["Sentence 2","Add ONE plus","Reason (weil) · Example or detail · Result (deshalb) · Feeling (Das finde ich …). Pick the one that fits."]
+  ],
+  turn:[
+    ["warum …","…, weil …","Ich kann leider nicht kommen, weil ich arbeiten muss."],
+    ["wann / wo …","Am … um … · Bei …","Am besten treffen wir uns am Samstag um 15 Uhr bei mir."],
+    ["was / welche … (soll)","Am besten … · Du solltest …","Am besten nimmst du eine warme Jacke mit."],
+    ["wie … (kann)","Am besten … · Du kannst …","Am besten fährst du mit dem Zug."],
+    ["ob …","Ja, … · Leider …","Ja, ich komme sehr gern!"],
+    ["sich bedanken","Vielen Dank für …","Vielen Dank für deine Einladung!"],
+    ["sich entschuldigen","Es tut mir leid, dass …","Es tut mir leid, dass ich nicht kommen kann."],
+    ["vorschlagen · einen Vorschlag machen","Wie wäre es, wenn wir …?","Wie wäre es, wenn wir nächste Woche zusammen kochen?"],
+    ["fragen, ob / wann / wie viel …","Kannst du mir sagen, …? · Könnten Sie mir bitte sagen, …?","Könnten Sie mir bitte sagen, wann der Kurs beginnt?"],
+    ["um … bitten","Könntest du bitte …? · Ich möchte Sie bitten, … zu …","Könnten Sie bitte einen Techniker schicken?"],
+    ["erzählen · beschreiben","Seit … · Letzte Woche habe ich …","Seit einem Monat arbeite ich in einem Hotel."],
+    ["Hilfe anbieten","Soll ich …? · Ich kann gern …","Ich kann gern einen Kuchen mitbringen."],
+    ["Rat geben · Meinung","An deiner Stelle würde ich … · Ich finde, dass …","An deiner Stelle würde ich zuerst die Preise vergleichen."]
+  ],
+  plus:[
+    ["W","Reason","…, weil …","…, weil es dann nicht so heiß ist.","verb at the end"],
+    ["B","Example / detail","Zum Beispiel … · a number, colour, price","Zum Beispiel wandern wir im Himalaya.","verb 2nd after „Zum Beispiel“"],
+    ["D","Result","Deshalb …","Deshalb brauchst du einen Pullover.","verb 2nd after „Deshalb“"],
+    ["F","Feeling / opinion","Das finde ich … · Das ist …","Das finde ich super.","the easiest – always possible"]
+  ],
+  bank:[
+    {t:"Gründe", en:"Reasons – for „warum“, absagen, sich entschuldigen", items:[
+      ["ich muss arbeiten","I have to work"],["meine Eltern besuchen mich","my parents are visiting"],["ich bin krank · ich habe einen Arzttermin","I'm ill · I have a doctor's appointment"],
+      ["mein Kind ist krank","my child is ill"],["ich habe eine Prüfung","I have an exam"],["es ist billiger · es ist zu teuer","it's cheaper · too expensive"],
+      ["ich habe kein Auto","I don't have a car"],["das Wetter ist dann schön · nicht so heiß","the weather is nice · not so hot then"]]},
+    {t:"Aktivitäten & Ausflüge", en:"Activities & trips – for visits, invitations, free time", items:[
+      ["die Altstadt zeigen","show the old town"],["ins Museum gehen","go to the museum"],["am Fluss / am See spazieren gehen","walk by the river / lake"],
+      ["in den Bergen wandern","hike in the mountains"],["zusammen kochen","cook together"],["im Restaurant typisches Essen probieren","try typical food in a restaurant"],
+      ["auf den Markt gehen","go to the market"],["ins Kino / ins Konzert gehen","go to the cinema / a concert"]]},
+    {t:"Vorbereitung & Rat", en:"Preparation & advice – for „wie … vorbereiten“, „was … soll“, giving advice", items:[
+      ["früh buchen (Zug, Flug, Hotel)","book early (train, flight, hotel)"],["im Internet Informationen suchen","look for information online"],["einen Reiseführer lesen","read a travel guide"],
+      ["ein paar Wörter lernen","learn a few words"],["bequeme Schuhe · eine warme Jacke mitnehmen","bring comfortable shoes · a warm jacket"],["den Pass / das Visum prüfen","check the passport / visa"],
+      ["die Preise vergleichen","compare prices"],["vorher anrufen","call beforehand"]]},
+    {t:"Hilfe & Angebote", en:"Help & offers – for parties, moving, favours", items:[
+      ["einen Kuchen / einen Salat mitbringen","bring a cake / a salad"],["beim Aufbauen / Aufräumen helfen","help setting up / tidying up"],["dich mit dem Auto abholen","pick you up by car"],
+      ["die Pflanzen gießen · die Katze füttern","water the plants · feed the cat"],["Getränke kaufen","buy drinks"],["Kisten tragen","carry boxes"]]},
+    {t:"Zeit & Ort", en:"Time & place – for „wann / wo“ and suggestions", items:[
+      ["am Wochenende","at the weekend"],["nächste Woche · nächsten Monat","next week · next month"],["am Samstag um 15 Uhr","on Saturday at 3 pm"],
+      ["vom 3. bis zum 10. Mai","from 3 to 10 May"],["bei mir zu Hause","at my place"],["in einem Café in der Stadt","in a café in town"],["am Bahnhof","at the station"]]},
+    {t:"Probleme", en:"Problems – for Sie complaints (flat, shop, hotel)", items:[
+      ["… funktioniert nicht mehr","… doesn't work any more"],["… ist kaputt","… is broken"],["… ist zu laut","… is too loud"],
+      ["… ist zu klein · hat die falsche Farbe","… is too small · the wrong colour"],["… ist zu spät gekommen","… came too late"],["… ist nicht sauber","… isn't clean"],["die Rechnung ist falsch","the bill is wrong"]]},
+    {t:"Was Sie möchten", en:"What you want – the last point of a Sie letter", items:[
+      ["das Geld zurück","the money back"],["einen Umtausch","an exchange"],["eine Reparatur · einen Techniker","a repair · a technician"],
+      ["einen neuen Termin","a new appointment"],["mehr Informationen (Preis, Beginn, Dauer)","more information (price, start, length)"],["eine schriftliche Bestätigung","written confirmation"]]},
+    {t:"Gefühle & Meinung", en:"Feelings & opinion – the plus that always works", items:[
+      ["Das finde ich super.","I think that's great."],["Das macht Spaß.","That's fun."],["Das ist sehr praktisch.","That's very practical."],
+      ["Das ist leider schade.","That's a pity."],["Darüber habe ich mich sehr gefreut.","I was very happy about it."],["Das ist für mich sehr wichtig.","That's very important to me."],["Ich bin (nicht) zufrieden.","I'm (not) satisfied."]]}
+  ],
+  plan:{how:"In the 5 planning minutes, write only keywords next to each point: **one idea + the letter of your plus** (W · B · D · F). Keywords in German if you can – in English is fine too. Then you only write it out.",
+    tip:"**Don't know a German word? Change the idea, not the grammar.** No word for „Visum“? Take „früh buchen“ from the bank instead. The rater checks that you answered the point – not which idea you chose."},
+  examples:[
+    {prompt:"p5", title:"Marianne – Besuch in deinem Land (du)", keys:"1 Himalaya + B · 2 November + W · 3 Pullover + D · 4 Reiseführer + W", rows:[
+      [1,"welche Ausflüge","Wenn du hier bist, machen wir viele Ausflüge.","B","Zum Beispiel wandern wir im Himalaya."],
+      [2,"beste Jahreszeit","Die beste Jahreszeit für die Reise ist der November.","W","Das ist gut, weil es dann nicht so heiß ist."],
+      [3,"welche Kleidung","Am besten nimmst du T-Shirts und einen Pullover mit.","D","Am Abend ist es manchmal kalt, deshalb brauchst du den Pullover."],
+      [4,"wie vorbereiten","Am besten liest du einen Reiseführer und lernst ein paar Wörter Hindi.","W","Das ist schön, weil sich die Leute dann sehr freuen."]]},
+    {prompt:"p11", title:"Online-Shop – falsche Jacke (Sie)", keys:"1 Jacke 12. März + B · 2 zu klein + D · 3 Umtausch + W · 4 zurückschicken + F", rows:[
+      [1,"was bestellt, wann","Am 12. März habe ich bei Ihnen eine Winterjacke bestellt.","B","Sie ist blau und hat 89 Euro gekostet."],
+      [2,"das Problem","Leider ist die Jacke zu klein. Sie haben Größe S geschickt, aber ich habe M bestellt.","D","Deshalb kann ich sie nicht tragen."],
+      [3,"was Sie möchten","Ich möchte die Jacke gern umtauschen.","W","Ich brauche sie bald, weil es jetzt sehr kalt ist."],
+      [4,"wie zurückschicken","Könnten Sie mir bitte sagen, wie ich die Jacke zurückschicken kann?","F","Ein Paketschein per E-Mail wäre sehr praktisch."]]}
+  ],
+  stuck:[
+    "**Use the point's own words.** „welche Kleidung sie mitnehmen soll“ → „Du sollst … mitnehmen.“ Half the sentence is already on the paper.",
+    "**Take the first idea in the bank** for that type – don't search for the best one. Any idea that answers the point gets the points.",
+    "**Add a feeling.** „Das finde ich super.“ / „Das ist leider schade.“ – the plus that fits every point."
+  ]
+};
+
 </script>
 <script>
 /* The learner's own Schreiben attempts, reviewed (#schreiben-a-ID, app/write.js).
@@ -8666,7 +8757,7 @@ const wName = () => (PROF && PROF.name) || "Alex";
 const nm = s => String(s).replace(/\{N\}/g, wName());
 const nl = s => esc(nm(s)).replace(/\n/g,"<br>");
 const saveW = () => store.set("kt-write", WDR);
-const WT = () => [["m",L("Method","Methode"),"target","#schreiben"],["kit",L("Phrase kit","Redemittel"),"list","#schreiben-kit"],
+const WT = () => [["m",L("Method","Methode"),"target","#schreiben"],["kit",L("Phrase kit","Redemittel"),"list","#schreiben-kit"],["ideas",L("Ideas","Ideen"),"bulb","#schreiben-ideas"],
   ["s",L("Scenarios","Szenarien"),"msg","#schreiben-s-"+(SW.scen[0]||{}).id],["gram",L("Grammar & mistakes","Grammatik & Fehler"),"type","#schreiben-gram"],["p",L("Practice","Übung"),"pen","#schreiben-practice"]];
 const wTabs = on => `<div class="utabs">${WT().map(([k,l,ic,h])=>`<a href="${h}" class="${k===on?"on":""}">${I(ic,"width:16px;height:16px")}${esc(l)}${k==="s"?`<span class="badge">${SW.scen.length}</span>`:k==="p"?`<span class="badge">${SW.prompts.length}</span>`:""}</a>`).join("")}</div>`;
 const wHdr = () => hdr(L("B1 EXAM · WRITING","B1 PRÜFUNG · SCHREIBEN"),"mail","Schreiben",L("One email · 4 points · 30 minutes","Eine E-Mail · 4 Punkte · 30 Minuten"));
@@ -8691,7 +8782,7 @@ function wMethod(){
     <div class="callout tip">${I("info")}<span>${L("You need <b>135 of 225</b> in the written exam. If Lesen + Sprachbausteine + Hören give you 105, Schreiben needs 30 of 45 – a learned frame makes that realistic.","Du brauchst <b>135 von 225</b> in der schriftlichen Prüfung. Bringen Lesen + Sprachbausteine + Hören 105, braucht Schreiben 30 von 45 – mit einem gelernten Gerüst ist das realistisch.")}</span></div>
     <div class="card cpad wlegend"><h3>${L("How to use this section","So nutzt du diesen Bereich")}</h3>
       <div><span>${wtag("mem")}</span><p>${L("<b>Only 3 things:</b> the frame below, the <a href=\"#schreiben-kit\">Core 20</a> (marked in the phrase kit, du version) and the du → Sie rule. About 2–3 hours in total.","<b>Nur 3 Dinge:</b> das Gerüst unten, die <a href=\"#schreiben-kit\">Core 20</a> (du-Version) und die du → Sie-Regel. Insgesamt etwa 2–3 Stunden.")}</p></div>
-      <div><span>${wtag("und")}</span><p>${L("Read once, then use: the 30 minutes, grading, grammar, mistakes, checklist.","Einmal lesen, dann anwenden: die 30 Minuten, Bewertung, Grammatik, Fehler, Checkliste.")}</p></div>
+      <div><span>${wtag("und")}</span><p>${L("Read once, then use: the 30 minutes, grading, the ideas recipe, grammar, mistakes, checklist.","Einmal lesen, dann anwenden: die 30 Minuten, Bewertung, das Ideen-Rezept, Grammatik, Fehler, Checkliste.")}</p></div>
       <div><span>${wtag("ref")}</span><p>${L("Don't learn: the other phrase boxes, scenario phrases and model letters. Read them to see the patterns in use.","Nicht lernen: die anderen Redemittel-Kästen, Szenario-Sätze und Musterbriefe. Lies sie, um die Muster in Aktion zu sehen.")}</p></div></div>
     <div class="sect-h" style="margin-top:22px"><div><h2>${L("The frame – learn it by heart","Das Gerüst – auswendig lernen")} ${wtag("mem")}</h2><p>${L("Every email has these 6 parts. Only the 4 points change.","Jede E-Mail hat diese 6 Teile. Nur die 4 Punkte ändern sich.")}</p></div>${regSeg()}</div>
     <div class="card wframe">${f.map(x=>`<div class="wfr"><span class="wk">${esc(x.k)}</span><div><p>${nl(REG==="du"?x.du:x.sie)}</p><small>${esc(x.en)}</small></div></div>`).join("")}</div>
@@ -8719,7 +8810,35 @@ function wKit(){
     <div class="kbar"><div class="seg" style="margin:0">${[["core",L("Core 20 only","Nur Core 20")],["all",L("All phrases","Alle Redemittel")]].map(([k,l])=>`<a data-kitf="${k}" class="${KITF===k?"on":""}">${esc(l)}</a>`).join("")}</div>${regSeg()}<button class="btn sm" data-corehide>${L("Hide German","Deutsch verstecken")}</button></div>
     ${core?`<p class="note" style="margin:0 0 12px">${L("Test yourself: Hide German, read the English, say or write the sentence, then tap it to check.","Teste dich: Deutsch verstecken, Englisch lesen, den Satz sagen oder schreiben, dann antippen zum Prüfen.")}</p>`:`<div class="chips">${boxes.map(({s})=>`<a href="#schreiben-kit" data-jump="k-${s.id}">${esc(s.t)}</a>`).join("")}</div>`}
     <div class="wkit" id="kitbox">${boxes.map(({s,r})=>`<div class="card kcard" id="k-${s.id}"><h3>${esc(s.t)}<small>${esc(s.en)}</small></h3>${s.note&&!core?`<p class="wnote">${I("info","width:14px;height:14px")} ${md(s.note)}</p>`:""}${r}</div>`).join("")}</div>
-    <div class="pager"><a href="#schreiben"><small>${L("Back","Zurück")}</small>← ${L("Method","Methode")}</a><a class="nx" href="#schreiben-s-${SW.scen[0].id}"><small>${L("Next","Weiter")}</small>${L("Scenarios","Szenarien")} →</a></div></div>`);
+    <div class="pager"><a href="#schreiben"><small>${L("Back","Zurück")}</small>← ${L("Method","Methode")}</a><a class="nx" href="#schreiben-ideas"><small>${L("Next","Weiter")}</small>${L("Ideas","Ideen")} →</a></div></div>`);
+}
+
+/* ── Ideas: 2-sentence recipe + idea bank ── */
+const PLUSC = {W:"var(--brand)", B:"var(--st)", D:"var(--b1)", F:"var(--ok)"};
+const plusTag = k => `<span class="plt" style="--pc:${PLUSC[k]}">${k}</span>`;
+const bankHtml = (compact) => `<div class="ibank${compact?" cmp":""}">${SW.ideas.bank.map(b=>`<div class="card ibc"><h3>${esc(b.t)}<small>${esc(b.en)}</small></h3>${compact?`<div class="wchips">${b.items.map(([de,en])=>`<span class="wc"><b>${esc(de)}</b><small>${esc(en)}</small></span>`).join("")}</div>`:b.items.map(([de,en])=>`<div class="kr"><div><p>${esc(de)}</p><small>${esc(en)}</small></div></div>`).join("")}</div>`).join("")}</div>`;
+function wIdeas(){
+  wShell(L("Ideas","Ideen"));
+  const X = SW.ideas;
+  page(wHdr() + wTabs("ideas") + `<div style="max-width:1080px">
+    <div class="hero">${I("bulb","width:22px;height:22px")}<p>${md(X.intro)}</p></div>
+    <div class="sect-h"><div><h2>${L("The recipe: 2 sentences per point","Das Rezept: 2 Sätze pro Punkt")} ${wtag("und")}</h2><p>${L("Same for every point, every task","Gleich für jeden Punkt, jede Aufgabe")}</p></div></div>
+    <div class="recipe">${X.steps.map(([a,b,c],i)=>`<div class="card cpad rstep"><span class="tdot">${i+1}</span><small>${esc(a)}</small><h3>${esc(b)}</h3><p>${esc(c)}</p></div>`).join(`<div class="rarrow">→</div>`)}</div>
+    <div class="sect-h" style="margin-top:26px"><div><h2>${L("Sentence 1: turn the point into an answer","Satz 1: den Punkt in eine Antwort drehen")} ${wtag("und")}</h2><p>${L("Find the type of point – the start of your sentence is already there","Finde die Art des Punktes – der Satzanfang steht schon da")}</p></div></div>
+    <div class="card cpad" style="overflow-x:auto"><table class="gt" style="margin:0"><thead><tr><th>${L("The point says …","Der Punkt sagt …")}</th><th>${L("You start with …","Du beginnst mit …")}</th><th>${L("Example","Beispiel")}</th></tr></thead>
+      <tbody>${X.turn.map(([a,b,c])=>`<tr><td><b>${esc(a)}</b></td><td style="font-family:var(--serif);color:var(--b1)">${esc(b)}</td><td style="font-family:var(--serif)">${esc(c)}</td></tr>`).join("")}</tbody></table></div>
+    <div class="sect-h" style="margin-top:26px"><div><h2>${L("Sentence 2: add ONE plus","Satz 2: EIN Plus dazu")} ${wtag("und")}</h2><p>${L("Only four options – ask: which one fits here?","Nur vier Möglichkeiten – frag dich: welche passt hier?")}</p></div></div>
+    <div class="pluses">${X.plus.map(([k,t,pat,ex,g])=>`<div class="card cpad plc" style="--pc:${PLUSC[k]}">${plusTag(k)}<h3>${esc(t)}</h3><p class="pat">${esc(pat)}</p><p class="pex">${esc(ex)}</p><small>${esc(g)}</small></div>`).join("")}</div>
+    <div class="sect-h" style="margin-top:26px"><div><h2>${L("The 5-minute plan: keywords only","Der 5-Minuten-Plan: nur Stichwörter")} ${wtag("und")}</h2></div></div>
+    <div class="g g2"><div class="card cpad prose"><p style="margin:0">${md(X.plan.how)}</p><div class="keyline">${esc(X.examples[0].keys)}</div></div>
+      <div class="callout tip" style="margin:0">${I("bulb")}<span>${md(X.plan.tip)}</span></div></div>
+    <div class="sect-h" style="margin-top:26px"><div><h2>${L("Idea bank","Ideen-Bank")} ${wtag("ref")}</h2><p>${L("Pick the FIRST idea that fits – not the best one","Nimm die ERSTE Idee, die passt – nicht die beste")}</p></div></div>
+    ${bankHtml()}
+    <div class="sect-h" style="margin-top:26px"><div><h2>${L("Worked examples","Beispiele Schritt für Schritt")} ${wtag("und")}</h2><p>${L("Keywords → sentence 1 → plus","Stichwörter → Satz 1 → Plus")}</p></div></div>
+    ${X.examples.map(e=>`<div class="card cpad wex2"><div class="wexh"><h3>${esc(e.title)}</h3><a class="btn sm" href="#schreiben-p-${e.prompt}">${L("Write this task","Diese Aufgabe schreiben")} →</a></div><div class="keyline">${esc(e.keys)}</div>
+      ${e.rows.map(([n,pt,s1,k,s2])=>`<div class="wxr"><span class="mt"><i class="pd p${n}">${n}</i><small>${esc(pt)}</small></span><div><p><span class="s1">${esc(s1)}</span> ${plusTag(k)} <span class="s2">${esc(s2)}</span></p></div></div>`).join("")}</div>`).join("")}
+    <div class="sect-h" style="margin-top:26px"><div><h2>${L("Stuck in the exam? 3 emergency moves","Blockiert in der Prüfung? 3 Notfall-Tricks")}</h2></div></div>${ins(X.stuck)}
+    <div class="pager"><a href="#schreiben-kit"><small>${L("Back","Zurück")}</small>← ${L("Phrase kit","Redemittel")}</a><a class="nx" href="#schreiben-s-${SW.scen[0].id}"><small>${L("Next","Weiter")}</small>${L("Scenarios","Szenarien")} →</a></div></div>`);
 }
 
 /* ── Scenarios ── */
@@ -8842,6 +8961,9 @@ function wPrompt(id){
       <div class="wchk">${p.pts.map((x,j)=>`<label class="${d.pts[j]?"on":""}" data-wpt="${j}"><i class="pd p${j+1}">${d.pts[j]?"✓":j+1}</i><span>${esc(x)}</span></label>`).join("")}</div>
       <p class="note" style="margin:12px 0 0">${L("Think of: a good order of the points, Betreff, Anrede, opening and closing.","Denken Sie an: eine passende Reihenfolge der Punkte, Betreff, Anrede, Einleitung und Schluss.")}</p>
       <details class="wfold"><summary>Core 20 ${wtag("mem")} <small>${L("try from memory first","erst aus dem Kopf versuchen")}</small></summary>${coreFold()}</details>
+      <details class="wfold"><summary>${L("Ideas: recipe + idea bank","Ideen: Rezept + Ideen-Bank")} ${wtag("ref")}</summary>
+        <p class="note" style="margin:8px 0">${L("Each point: <b>sentence 1</b> = turn the point into an answer · <b>sentence 2</b> = one plus:","Jeder Punkt: <b>Satz 1</b> = Punkt in eine Antwort drehen · <b>Satz 2</b> = ein Plus:")} ${SW.ideas.plus.map(([k,t,pat])=>`${plusTag(k)} ${esc(pat)}`).join(" · ")}</p>${bankHtml(true)}
+        <p class="note" style="margin:8px 0 0"><a href="#schreiben-ideas" style="color:var(--brand);font-weight:600">${L("Full recipe with examples →","Ganzes Rezept mit Beispielen →")}</a></p></details>
       <details class="wfold"><summary>${L("Phrases for this scenario","Redemittel für dieses Szenario")} ${wtag("ref")}</summary>${s.red.map(g=>`<div><h4>${esc(g.t)}</h4>${g.r.map(([de,en])=>`<div class="kr"><p>${esc(de)}</p><small>${esc(en)}</small></div>`).join("")}</div>`).join("")}</details>
     </div>
     <div class="wright">
@@ -8915,6 +9037,7 @@ function writing(sub){
   if(sub && sub.startsWith("a-")) return wAttempt(sub.slice(2));
   if(!sub) return wMethod();
   if(sub==="kit") return wKit();
+  if(sub==="ideas") return wIdeas();
   if(sub==="gram") return wGram();
   if(sub==="practice") return wPracticeHome();
   if(sub.startsWith("s-")) return wScen(sub.slice(2));
