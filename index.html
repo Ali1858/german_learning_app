@@ -557,6 +557,22 @@ body.story .page{padding:0;max-width:none}
 .wmore{border:1px solid var(--line);border-radius:12px;margin-top:10px;background:var(--panel)}.wmore>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px}.wmore>summary::-webkit-details-marker{display:none}
 .wmore>summary b{display:block;font-size:14.5px;color:var(--fg)}.wmore>summary small{color:var(--muted);font-size:12.5px}.wmore>summary svg{transition:transform .15s;color:var(--faint)}.wmore[open]>summary svg{transform:rotate(90deg)}.wmore[open]{padding-bottom:14px}.wmore>*:not(summary){margin-left:14px;margin-right:14px}
 .wadd{font-style:normal;color:var(--ok);font-weight:700}
+.wtg{height:20px;font-size:11.5px;vertical-align:middle;margin-left:6px}.wfold summary .wtg{margin-left:4px}.wfold summary small{color:var(--muted);font-weight:500;font-size:12px}
+.wlegend{margin-bottom:6px}.wlegend h3{font-size:15px;margin-bottom:8px}.wlegend>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line2)}.wlegend p{margin:0;font-size:13.5px;color:var(--fg2)}.wlegend a{color:var(--brand);font-weight:600}.wlegend .wtg{margin:0}
+.wrule{border-color:color-mix(in srgb,var(--brand) 40%,var(--line));background:linear-gradient(120deg,var(--brand-soft),var(--panel) 70%)}.wrule-h{display:flex;gap:12px;align-items:flex-start}.wrule-h svg{color:var(--brand);margin-top:2px}.wrule-h h3{font-size:15.5px}.wrule-h p{margin:3px 0 0;font-size:13.5px;color:var(--muted)}
+.wrule-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}.wrule-g div{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:8px 10px;font-family:var(--serif);font-size:15px}.wrule-g i{font-style:normal;color:var(--faint)}.wrule-g b{color:var(--b1)}
+.core{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}.cr{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line2);cursor:pointer}
+.cr p{margin:0;font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--fg)}.cr small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.crs{font-family:var(--serif);font-size:14px;color:var(--muted);margin-top:3px}.crs>span:first-child{font-family:var(--ui);font-size:10.5px;font-weight:700;color:var(--b1);background:var(--b1-soft);border-radius:5px;padding:1px 5px;margin-right:6px}.crs b{color:var(--b1)}.crs em{font-style:normal;font-size:12.5px}
+#corebox.hideDe .cr:not(.peek) p,#corebox.hideDe .cr:not(.peek) .crs{filter:blur(6px);user-select:none}
+.wfold .core{grid-template-columns:minmax(0,1fr);margin-top:8px}.wfold .cr{cursor:default}
+@media (max-width:759px){.core,.wrule-g{grid-template-columns:minmax(0,1fr)}.wlegend>div{grid-template-columns:minmax(0,1fr);gap:4px}}
+.kbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.kbar .wreg{margin:0}
+.cnum{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 5px;border-radius:6px;background:var(--b1);color:#fff;font-size:11.5px;font-weight:700;font-family:var(--ui);vertical-align:middle}
+.kr{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.kr.kcore{grid-template-columns:22px minmax(0,1fr);background:var(--b1-soft);border-radius:8px;padding:8px 10px;margin:6px -4px;border-top:0}.kr.kcore .cnum{margin-top:2px}
+#kitbox .kr{cursor:pointer}#kitbox.hideDe .kr:not(.peek) p{filter:blur(6px);user-select:none}
+.core .cr{grid-template-columns:22px minmax(0,1fr)}.cr .cnum{margin-top:2px}
+.kbar .seg a{cursor:pointer}
 </style>
 </head>
 <body>
@@ -7338,7 +7354,7 @@ window.SB_POOL = [
 <script>
 /* Schreiben (#schreiben): telc B1 Schriftlicher Ausdruck – one email (informal du / semi-formal Sie), 4 Leitpunkte, 30 min.
    Method · phrase kit (du/Sie) · 6 scenarios with model emails · grammar & mistakes · 12 practice prompts.
-   Kit rows: [du, Sie, English] – Sie 0 = same as du, "" = only for du; du "" = only for Sie.
+   Kit rows: [du, Sie, English, core?] – Sie 0 = same as du, "" = only for du; du "" = only for Sie; core = Core-20 number.
    Model lines: {p, s, e} – p = "b" Betreff, "a" Anrede, "e" Einleitung, 1–4 Leitpunkt, "s" Schluss, "g" Gruß.
    {N} = the learner's first name (from the profile). Model style: simple, correct B1 – safe to memorize. */
 window.SCHREIBEN = {
@@ -7376,36 +7392,39 @@ window.SCHREIBEN = {
   ],
   kit: [
     {id:"betreff", t:"Betreff", en:"Subject line", note:"Short noun phrase, no verb. telc asks for it – don't forget it.", rows:[
-      ["Betreff: Deine Einladung","Betreff: Ihre Einladung","your invitation"],
+      ["Betreff: Deine Einladung","Betreff: Ihre Einladung","your invitation",1],
       ["Betreff: Absage für Samstag",0,"cancelling Saturday"],
       ["Betreff: Neuigkeiten von mir","","news from me"],
       ["","Betreff: Frage zum Deutschkurs","question about the German course"],
       ["","Betreff: Problem mit der Heizung","problem with the heating"]]},
     {id:"anrede", t:"Anrede", en:"Greeting", note:"Comma at the end. The next line starts with a small letter: „vielen Dank …“", rows:[
-      ["Liebe Julia, / Lieber Tom,","","Dear Julia / Tom (friend) – Liebe = woman, Lieber = man"],
+      ["Liebe Julia, / Lieber Tom,","","Dear Julia / Tom (friend) – Liebe = woman, Lieber = man",2],
       ["Hallo Julia,","","Hi Julia (friend, also fine)"],
-      ["","Liebe Frau Weber, / Lieber Herr Klein,","Dear Ms Weber / Mr Klein – you know them (neighbour, teacher)"],
+      ["","Liebe Frau Weber, / Lieber Herr Klein,","Dear Ms Weber / Mr Klein – you know them (neighbour, teacher)",2],
       ["","Sehr geehrte Frau Weber, / Sehr geehrter Herr Klein,","Dear Ms / Mr … – formal (landlord, office)"],
-      ["","Sehr geehrte Damen und Herren,","Dear Sir or Madam – no name (company, school)"]]},
+      ["","Sehr geehrte Damen und Herren,","Dear Sir or Madam – no name (company, school)",2]]},
     {id:"einleitung", t:"Einleitung", en:"Opening", note:"1–2 sentences. Thank them, or say sorry for the late answer, then say why you write.", rows:[
-      ["vielen Dank für deine E-Mail. Ich habe mich sehr darüber gefreut.","vielen Dank für Ihre Nachricht.","thank you for your email / message"],
-      ["es tut mir leid, dass ich erst heute schreibe. Ich hatte viel zu tun.","entschuldigen Sie bitte, dass ich mich erst jetzt melde.","sorry that I'm only writing now"],
+      ["vielen Dank für deine E-Mail. Ich habe mich sehr gefreut.","vielen Dank für Ihre E-Mail. Ich habe mich sehr gefreut.","thank you for your email – I was very happy",3],
+      ["es tut mir leid, dass ich erst heute schreibe.",0,"I'm sorry that I'm only writing today",4],
+      ["","entschuldigen Sie bitte, dass ich mich erst jetzt melde.","sorry that I'm only getting in touch now"],
       ["wie geht es dir? Mir geht es gut.","ich hoffe, es geht Ihnen gut.","how are you? / I hope you are well"],
-      ["ich schreibe dir, weil ich eine Bitte habe.","ich schreibe Ihnen, weil ich eine Frage zu … habe.","I'm writing because I have a request / a question about …"]]},
+      ["ich schreibe dir, weil ich eine Bitte habe.","ich schreibe Ihnen, weil ich eine Bitte habe.","I'm writing to you because I have a request (verb at the end)",5]]},
     {id:"ueber", t:"Überleitungen", en:"Linking the 4 points", note:"One small link word per point makes the text clear. After „Zum Thema …:“ a normal sentence follows – the safest way.", rows:[
-      ["Zuerst zu deiner Frage: …","Zuerst zu Ihrer Frage: …","first, about your question"],
+      ["Zuerst zu deiner Frage: … · Außerdem …","Zuerst zu Ihrer Frage: … · Außerdem …","first, about your question … · also …",6],
       ["Zum Thema Kleidung: Du brauchst …","Zum Thema Termin: Ich kann …","about clothes / the appointment: …"],
       ["Außerdem möchte ich dir erzählen, dass …","Außerdem möchte ich Ihnen mitteilen, dass …","I'd also like to tell you that …"],
       ["Übrigens: …","Noch eine Frage: …","by the way / one more question"],
       ["Zum Schluss noch eine Frage: …",0,"finally, one more question"]]},
     {id:"grund", t:"Grund & Ausrede", en:"Reasons & excuses", note:"Every task needs a reason somewhere. Learn 2 excuses – they fit everything.", rows:[
-      ["…, weil ich am Samstag arbeiten muss.",0,"because I have to work on Saturday (verb at the END)"],
-      ["Ich bin leider krank. Deshalb kann ich nicht kommen.",0,"I'm ill. That's why I can't come (verb in position 2)"],
+      ["Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss.",0,"unfortunately I can't come on Saturday because I have to work (verb at the END)",7],
+      ["Ich bin leider krank. Deshalb kann ich nicht kommen.",0,"I'm ill. That's why I can't come (verb in position 2)",8],
+      ["Seit Montag funktioniert mein Handy nicht mehr.",0,"since Monday my phone hasn't worked",9],
       ["…, obwohl ich wenig Zeit habe.",0,"although I have little time"],
       ["Ausreden: weil meine Eltern mich besuchen · weil ich einen Arzttermin habe · weil ich eine Prüfung habe · weil ich länger arbeiten muss",0,"excuses: parents visiting · doctor's appointment · exam · working late"]]},
     {id:"vorschlag", t:"Vorschlag", en:"Suggestions", rows:[
-      ["Wie wäre es, wenn wir uns am Samstag treffen?","Wäre es möglich, den Termin zu verschieben?","how about … / would it be possible to postpone"],
-      ["Hast du am Sonntag Zeit?","Hätten Sie am Montag Zeit?","do you have time on …"],
+      ["Wie wäre es, wenn wir uns am Samstag treffen?",0,"how about meeting on Saturday?",10],
+      ["Hast du am Sonntag Zeit?","Haben Sie am Sonntag Zeit?","do you have time on Sunday?",11],
+      ["","Wäre es möglich, den Termin zu verschieben?","would it be possible to postpone the appointment?"],
       ["Ich schlage vor, dass wir zusammen kochen.","Ich schlage vor, dass wir einen neuen Termin machen.","I suggest that we …"],
       ["Wollen wir …? / Lass uns … !","","shall we … / let's …"]]},
     {id:"absage", t:"Zusage · Absage · Entschuldigung", en:"Accept · decline · apologise", rows:[
@@ -7414,17 +7433,18 @@ window.SCHREIBEN = {
       ["Es tut mir wirklich leid, aber ich kann leider nicht kommen.","Leider muss ich den Termin absagen.","I'm sorry, I can't come / I have to cancel"],
       ["Sei mir bitte nicht böse!","Ich bitte um Ihr Verständnis.","please don't be angry / I ask for your understanding"]]},
     {id:"bitte", t:"Bitte & Frage", en:"Requests & questions", note:"Asking for information = a question word or „ob“, verb at the end.", rows:[
-      ["Könntest du mir bitte helfen?","Könnten Sie mir bitte helfen?","could you please help me?"],
-      ["Kannst du mir sagen, wann die Party beginnt?","Könnten Sie mir bitte mitteilen, wann der Kurs beginnt?","can you tell me when …"],
+      ["Könntest du mir bitte helfen?","Könnten Sie mir bitte helfen?","could you please help me?",12],
+      ["Kannst du mir sagen, wann die Party beginnt?","Können Sie mir sagen, wann der Kurs beginnt?","can you tell me when … starts? (verb at the end)",13],
+      ["","Könnten Sie mir bitte mitteilen, wie viel der Kurs kostet?","could you please let me know how much the course costs?"],
       ["Ich möchte gern wissen, ob …",0,"I'd like to know whether …"],
-      ["","Ich möchte Sie bitten, einen Handwerker zu schicken.","I'd like to ask you to send a repair person"]]},
+      ["Ich möchte dich bitten, mir zu helfen.","Ich möchte Sie bitten, einen Handwerker zu schicken.","I'd like to ask you to help me / to send a repair person",14]]},
     {id:"rat", t:"Rat & Meinung", en:"Advice & opinion", rows:[
-      ["An deiner Stelle würde ich den Zug nehmen.","An Ihrer Stelle würde ich …","if I were you, I would …"],
+      ["An deiner Stelle würde ich den Zug nehmen.","An Ihrer Stelle würde ich den Zug nehmen.","if I were you, I would take the train",15],
+      ["Am besten nimmst du eine Jacke mit.","Am besten nehmen Sie eine Jacke mit.","it's best to take a jacket (verb comes 2nd!)",15],
       ["Du solltest unbedingt … besuchen.","Ich empfehle Ihnen, … zu …","you should definitely … / I recommend you …"],
-      ["Am besten nimmst du eine Jacke mit.","Am besten rufen Sie vorher an.","it's best to … (verb comes 2nd!)"],
-      ["Ich finde, dass … / Ich glaube, dass …",0,"I think that …"]]},
+      ["Ich finde, dass … / Ich glaube, dass …",0,"I think that …",16]]},
     {id:"freude", t:"Dank & Freude", en:"Thanks & joy", note:"sich freuen AUF = future (I'm looking forward) · sich freuen ÜBER = something that already happened.", rows:[
-      ["Das ist wirklich nett von dir!","Das ist sehr nett von Ihnen.","that's really kind of you"],
+      ["Das ist sehr nett von dir!","Das ist sehr nett von Ihnen!","that's very kind of you",17],
       ["Ich freue mich sehr, dass du kommst.","Ich freue mich sehr über Ihr Angebot.","I'm glad that you come / about your offer"],
       ["Vielen Dank für deine Hilfe!","Vielen Dank für Ihre Hilfe.","thanks for your help"]]},
     {id:"erzaehlen", t:"Erzählen", en:"Telling news (Perfekt)", rows:[
@@ -7433,14 +7453,15 @@ window.SCHREIBEN = {
       ["Am Anfang war es schwer, aber jetzt gefällt es mir gut.",0,"at first it was hard, but now I like it"],
       ["Das Beste war … / Nicht so gut war …",0,"the best thing was … / not so good was …"]]},
     {id:"schluss", t:"Schluss", en:"Closing sentence", rows:[
-      ["Ich freue mich auf deine Antwort!","Ich freue mich auf Ihre Antwort.","I look forward to your reply"],
+      ["Ich freue mich auf deine Antwort!","Ich freue mich auf Ihre Antwort.","I look forward to your reply",18],
+      ["Vielen Dank im Voraus!","Vielen Dank im Voraus für Ihre Hilfe.","thanks in advance",19],
       ["Schreib mir bitte bald!","Über eine baldige Antwort würde ich mich freuen.","write soon / I'd be glad about a quick reply"],
       ["Gib mir bitte bis Freitag Bescheid.","Bitte geben Sie mir bis Freitag Bescheid.","please let me know by Friday"],
-      ["Bis bald!","Vielen Dank im Voraus für Ihre Hilfe.","see you soon / thanks in advance"]]},
+      ["Bis bald!","","see you soon"]]},
     {id:"gruss", t:"Gruß", en:"Sign-off", note:"NO comma after the Gruß. du = first name only · Sie = first + last name.", rows:[
-      ["Liebe Grüße / Viele Grüße\n{N}","","love / best wishes + first name"],
+      ["Liebe Grüße / Viele Grüße\n{N}","","love / best wishes + first name",20],
       ["","Viele Grüße / Herzliche Grüße\nVorname Nachname","best wishes (Sie, you know them)"],
-      ["","Mit freundlichen Grüßen\nVorname Nachname","kind regards – always correct with Sie"]]}
+      ["","Mit freundlichen Grüßen\nVorname Nachname","kind regards – always correct with Sie",20]]}
   ],
   scen: [
     {id:"einladung", n:1, reg:"du", t:"Einladung", en:"Invitation: accept, decline, help",
@@ -7698,6 +7719,10 @@ window.SCHREIBEN.more = {
       {p:"g", s:"Viele Grüße\n{N}", e:"Best wishes, {N}"}]}
   ]
 };
+
+/* Core 20 = the kit rows with a 4th element (1–20, in kit order; 2 and 20 have a du row and Sie rows). */
+/* du → Sie rule (top of the phrase kit) */
+window.SCHREIBEN.rule = [["du","Sie"],["dich","Sie"],["dir","Ihnen"],["dein / deine / deinen","Ihr / Ihre / Ihren"],["du hast · du kannst · du könntest","Sie haben · Sie können · Sie könnten"],["Schreib mir!","Schreiben Sie mir!"]];
 
 </script>
 <script>
@@ -8574,6 +8599,13 @@ const wTabs = on => `<div class="utabs">${WT().map(([k,l,ic,h])=>`<a href="${h}"
 const wHdr = () => hdr(L("B1 EXAM · WRITING","B1 PRÜFUNG · SCHREIBEN"),"mail","Schreiben",L("One email · 4 points · 30 minutes","Eine E-Mail · 4 Punkte · 30 Minuten"));
 const wShell = (crumb) => shell("write", [[L("B1 exam","B1 Prüfung"),""],[L("Writing","Schreiben"),"#schreiben"],[crumb]]);
 const regSeg = () => `<div class="seg wreg">${[["du",L("du · friends","du · Freunde")],["Sie",L("Sie · formal","Sie · formell")]].map(([k,l])=>`<a data-reg="${k}" class="${REG===k?"on":""}">${esc(l)}</a>`).join("")}</div>`;
+/* what to do with a section: memorize · understand · look up */
+const TAGS = () => ({mem:["b1","star",L("Memorize","Auswendig lernen")], und:["st","bulb",L("Understand","Verstehen")], ref:["","search",L("Look up only","Nur nachschlagen")]});
+const wtag = k => { const [c,ic,l] = TAGS()[k]; return `<span class="badge ${c} wtg">${I(ic,"width:12px;height:12px")} ${esc(l)}</span>`; };
+let KITF = store.get("kt-kitf","core");   // phrase kit filter: "core" = Core 20 only · "all"
+const coreRows = () => { const o = {}; SW.kit.forEach(b=>b.rows.forEach(([du,sie,en,c])=>{ if(!c) return; o[c] = o[c] || {n:c, du:"", sie:[], en};
+  if(du) o[c].du = o[c].du || du; const v = sie===0 ? du : sie; if(v) o[c].sie.push(v); })); return Object.values(o).sort((a,b)=>a.n-b.n); };
+const coreFold = () => `<div class="core">${coreRows().map(r=>`<div class="cr"><span class="cnum">${r.n}</span><div><p>${nl(r.du)}</p><small>${esc(r.en)}</small></div></div>`).join("")}</div>`;
 const regBadge = r => `<span class="badge ${r==="du"?"st":"b1"}">${r==="du"?L("du · informal","du · informell"):L("Sie · semi-formal","Sie · halbformell")}</span>`;
 
 /* ── Method ── */
@@ -8584,11 +8616,15 @@ function wMethod(){
     <div class="hero">${I("target","width:22px;height:22px")}<p>${md(SW.intro)}</p></div>
     <div class="ptiles">${SW.facts.map(([a,b,c])=>`<div class="ptile"><small>${esc(a)}</small><b>${esc(b)}</b><span>${esc(c)}</span></div>`).join("")}</div>
     <div class="callout tip">${I("info")}<span>${L("You need <b>135 of 225</b> in the written exam. If Lesen + Sprachbausteine + Hören give you 105, Schreiben needs 30 of 45 – a learned frame makes that realistic.","Du brauchst <b>135 von 225</b> in der schriftlichen Prüfung. Bringen Lesen + Sprachbausteine + Hören 105, braucht Schreiben 30 von 45 – mit einem gelernten Gerüst ist das realistisch.")}</span></div>
-    <div class="sect-h" style="margin-top:8px"><div><h2>${L("The frame – learn it by heart","Das Gerüst – auswendig lernen")}</h2><p>${L("Every email has these 6 parts. Only the 4 points change.","Jede E-Mail hat diese 6 Teile. Nur die 4 Punkte ändern sich.")}</p></div>${regSeg()}</div>
+    <div class="card cpad wlegend"><h3>${L("How to use this section","So nutzt du diesen Bereich")}</h3>
+      <div><span>${wtag("mem")}</span><p>${L("<b>Only 3 things:</b> the frame below, the <a href=\"#schreiben-kit\">Core 20</a> (marked in the phrase kit, du version) and the du → Sie rule. About 2–3 hours in total.","<b>Nur 3 Dinge:</b> das Gerüst unten, die <a href=\"#schreiben-kit\">Core 20</a> (du-Version) und die du → Sie-Regel. Insgesamt etwa 2–3 Stunden.")}</p></div>
+      <div><span>${wtag("und")}</span><p>${L("Read once, then use: the 30 minutes, grading, grammar, mistakes, checklist.","Einmal lesen, dann anwenden: die 30 Minuten, Bewertung, Grammatik, Fehler, Checkliste.")}</p></div>
+      <div><span>${wtag("ref")}</span><p>${L("Don't learn: the other phrase boxes, scenario phrases and model letters. Read them to see the patterns in use.","Nicht lernen: die anderen Redemittel-Kästen, Szenario-Sätze und Musterbriefe. Lies sie, um die Muster in Aktion zu sehen.")}</p></div></div>
+    <div class="sect-h" style="margin-top:22px"><div><h2>${L("The frame – learn it by heart","Das Gerüst – auswendig lernen")} ${wtag("mem")}</h2><p>${L("Every email has these 6 parts. Only the 4 points change.","Jede E-Mail hat diese 6 Teile. Nur die 4 Punkte ändern sich.")}</p></div>${regSeg()}</div>
     <div class="card wframe">${f.map(x=>`<div class="wfr"><span class="wk">${esc(x.k)}</span><div><p>${nl(REG==="du"?x.du:x.sie)}</p><small>${esc(x.en)}</small></div></div>`).join("")}</div>
-    <div class="sect-h" style="margin-top:28px"><div><h2>${L("The 30 minutes","Die 30 Minuten")}</h2></div></div>
+    <div class="sect-h" style="margin-top:28px"><div><h2>${L("The 30 minutes","Die 30 Minuten")} ${wtag("und")}</h2></div></div>
     <div class="tline" style="grid-template-columns:repeat(3,minmax(0,1fr))">${SW.time.map(([t,h,x],i)=>`<div class="tstep"><span class="tdot">${i+1}</span><b>${esc(t)} · ${esc(h)}</b><p>${md(x)}</p></div>`).join("")}</div>
-    <div class="sect-h" style="margin-top:28px"><div><h2>${L("How it is graded","So wird bewertet")}</h2><p>${L("3 criteria, each A–D","3 Kriterien, jeweils A–D")}</p></div></div>
+    <div class="sect-h" style="margin-top:28px"><div><h2>${L("How it is graded","So wird bewertet")} ${wtag("und")}</h2><p>${L("3 criteria, each A–D","3 Kriterien, jeweils A–D")}</p></div></div>
     ${ins(SW.grading)}
     <div class="sect-h" style="margin-top:28px"><div><h2>${L("Your writing week","Deine Schreib-Woche")}</h2><p>${L("15–20 minutes a day is enough","15–20 Minuten am Tag reichen")}</p></div></div>
     <div class="tline">${SW.plan.map(([d,x],i)=>`<div class="tstep"><span class="tdot">${i+1}</span><b>${esc(d)}</b><p>${md(x)}</p></div>`).join("")}</div>
@@ -8598,11 +8634,18 @@ function wMethod(){
 /* ── Phrase kit ── */
 function wKit(){
   wShell(L("Phrase kit","Redemittel"));
-  const rows = s => s.rows.map(([du,sie,en])=>{ const v = REG==="du" ? du : (sie===0 ? du : sie); return v ? `<div class="kr"><p>${nl(v)}</p><small>${esc(en)}</small></div>` : ""; }).join("");
+  const core = KITF==="core";
+  const rows = s => s.rows.map(([du,sie,en,c])=>{ const v = REG==="du" ? du : (sie===0 ? du : sie); if(!v || (core && !c)) return "";
+    return `<div class="kr${c?" kcore":""}"${c?" data-kr":""}>${c?`<span class="cnum" title="Core 20">${c}</span>`:""}<div><p>${nl(v)}</p><small>${esc(en)}</small></div></div>`; }).join("");
+  const boxes = SW.kit.map(s=>({s, r:rows(s)})).filter(x=>x.r);
   page(wHdr() + wTabs("kit") + `<div style="max-width:1080px">
-    <div class="sect-h"><div><h2>${L("Phrase kit","Redemittel")}</h2><p>${L("Pick 1–2 phrases per box and learn only those. Switch du / Sie:","Nimm 1–2 Sätze pro Kasten und lerne nur diese. Wechsle du / Sie:")}</p></div>${regSeg()}</div>
-    <div class="chips">${SW.kit.map(s=>`<a href="#schreiben-kit" data-jump="k-${s.id}">${esc(s.t)}</a>`).join("")}</div>
-    <div class="wkit">${SW.kit.map(s=>{ const r = rows(s); return r ? `<div class="card kcard" id="k-${s.id}"><h3>${esc(s.t)}<small>${esc(s.en)}</small></h3>${s.note?`<p class="wnote">${I("info","width:14px;height:14px")} ${md(s.note)}</p>`:""}${r}</div>` : ""; }).join("")}</div>
+    <div class="card cpad wrule"><div class="wrule-h">${I("repeat","width:18px;height:18px")}<div><h3>${L("Learn the du version only – the Sie version follows a rule","Lerne nur die du-Version – die Sie-Version folgt einer Regel")}</h3><p>${L("Only the greeting (Anrede) and the sign-off (Gruß) are different words – learn both of those.","Nur Anrede und Gruß sind andere Wörter – die lernst du beide.")}</p></div></div>
+      <div class="wrule-g">${(SW.rule||[]).map(([a,b])=>`<div><span>${esc(a)}</span><i>→</i><b>${esc(b)}</b></div>`).join("")}</div>
+      <p class="note" style="margin:10px 0 0">${L("Sie, Ihnen, Ihr always with a capital letter. Never mix du and Sie in one email.","Sie, Ihnen, Ihr immer groß. Nie du und Sie in einer E-Mail mischen.")}</p></div>
+    <div class="sect-h" style="margin-top:22px"><div><h2>${L("Phrase kit","Redemittel")}</h2><p>${L(`<span class="cnum">1</span> = Core 20 ${wtag("mem")} – the only phrases to learn by heart. Everything else: ${wtag("ref")}`,`<span class="cnum">1</span> = Core 20 ${wtag("mem")} – die einzigen Sätze zum Auswendiglernen. Alles andere: ${wtag("ref")}`)}</p></div></div>
+    <div class="kbar"><div class="seg" style="margin:0">${[["core",L("Core 20 only","Nur Core 20")],["all",L("All phrases","Alle Redemittel")]].map(([k,l])=>`<a data-kitf="${k}" class="${KITF===k?"on":""}">${esc(l)}</a>`).join("")}</div>${regSeg()}<button class="btn sm" data-corehide>${L("Hide German","Deutsch verstecken")}</button></div>
+    ${core?`<p class="note" style="margin:0 0 12px">${L("Test yourself: Hide German, read the English, say or write the sentence, then tap it to check.","Teste dich: Deutsch verstecken, Englisch lesen, den Satz sagen oder schreiben, dann antippen zum Prüfen.")}</p>`:`<div class="chips">${boxes.map(({s})=>`<a href="#schreiben-kit" data-jump="k-${s.id}">${esc(s.t)}</a>`).join("")}</div>`}
+    <div class="wkit" id="kitbox">${boxes.map(({s,r})=>`<div class="card kcard" id="k-${s.id}"><h3>${esc(s.t)}<small>${esc(s.en)}</small></h3>${s.note&&!core?`<p class="wnote">${I("info","width:14px;height:14px")} ${md(s.note)}</p>`:""}${r}</div>`).join("")}</div>
     <div class="pager"><a href="#schreiben"><small>${L("Back","Zurück")}</small>← ${L("Method","Methode")}</a><a class="nx" href="#schreiben-s-${SW.scen[0].id}"><small>${L("Next","Weiter")}</small>${L("Scenarios","Szenarien")} →</a></div></div>`);
 }
 
@@ -8622,13 +8665,13 @@ function wScen(id){
         <h4 class="wh">${L("Also covers","Passt auch für")}</h4>${chips(s.covers)}
         <h4 class="wh">${L("The 4 points usually ask for …","Die 4 Punkte fragen meistens nach …")}</h4>
         <div class="wpts">${s.points.map((x,j)=>`<span><i class="pd p${j+1}">${j+1}</i>${esc(x)}</span>`).join("")}</div></div>
-      <div class="card block prose"><h2 style="font-size:17px">Redemittel</h2><p class="sub">${L("One line per box is enough","Ein Satz pro Kasten reicht")}</p>
+      <div class="card block prose"><h2 style="font-size:17px">Redemittel ${wtag("ref")}</h2><p class="sub">${L("One line per box is enough","Ein Satz pro Kasten reicht")}</p>
         <div class="wred">${s.red.map(g=>`<div><h4>${esc(g.t)}</h4>${g.r.map(([de,en])=>`<div class="kr"><p>${esc(de)}</p><small>${esc(en)}</small></div>`).join("")}</div>`).join("")}</div></div>
-      <div class="card block prose"><div class="sect-h" style="margin-bottom:6px"><div><h2 style="font-size:17px">${L("Model email","Muster-E-Mail")}</h2><p>${L("Tap a line for English","Tippe auf eine Zeile für Englisch")}</p></div><button class="btn sm" data-wen>${L("All English","Alles Englisch")}</button></div>
+      <div class="card block prose"><div class="sect-h" style="margin-bottom:6px"><div><h2 style="font-size:17px">${L("Model email","Muster-E-Mail")} ${wtag("und")}</h2><p>${L("Tap a line for English","Tippe auf eine Zeile für Englisch")}</p></div><button class="btn sm" data-wen>${L("All English","Alles Englisch")}</button></div>
         <div class="wtask"><b>${L("Task","Aufgabe")}:</b> ${esc(s.task.from)}<div class="wpts" style="margin-top:8px">${s.task.pts.map((x,j)=>`<span><i class="pd p${j+1}">${j+1}</i>${esc(x)}</span>`).join("")}</div></div>
         ${mailHtml(s.model)}
         <p class="note" style="margin:10px 0 0">${wWords(s.model.filter(x=>!["b","a","g"].includes(x.p)).map(x=>x.s).join(" "))} ${L("words without Betreff / Anrede / Gruß","Wörter ohne Betreff / Anrede / Gruß")}</p></div>
-      ${more.length?`<div class="card block prose"><div class="sect-h" style="margin-bottom:10px"><div><h2 style="font-size:17px">${L("More model letters","Weitere Musterbriefe")} <span class="badge">${more.length}</span></h2><p>${L("From your PDF – same scenario, other situations","Aus deinem PDF – gleiches Szenario, andere Situationen")}</p></div></div>
+      ${more.length?`<div class="card block prose"><div class="sect-h" style="margin-bottom:10px"><div><h2 style="font-size:17px">${L("More model letters","Weitere Musterbriefe")} <span class="badge">${more.length}</span> ${wtag("ref")}</h2><p>${L("From your PDF – same scenario, other situations","Aus deinem PDF – gleiches Szenario, andere Situationen")}</p></div></div>
         ${more.map((m,j)=>`<details class="wmore"${j===0&&false?" open":""}><summary><span><b>${esc(m.t)}</b><small>${esc(m.src)}</small></span>${I("chev","width:16px;height:16px")}</summary>
           <div class="wtask"><b>${L("Situation","Situation")}:</b> ${esc(m.sit)}<div class="wpts" style="margin-top:8px">${m.pts.map((x,k)=>`<span><i class="pd p${k+1}">${k+1}</i>${esc(x)}</span>`).join("")}</div></div>
           ${mailHtml(m.model)}
@@ -8645,13 +8688,13 @@ function wGram(){
   wShell(L("Grammar & mistakes","Grammatik & Fehler"));
   const P = SW.pron;
   page(wHdr() + wTabs("gram") + `<div style="max-width:1080px">
-    <div class="sect-h"><div><h2>${L("6 grammar points that give you points","6 Grammatik-Punkte, die Punkte bringen")}</h2><p>${L("Only what a B1 email needs","Nur was eine B1-E-Mail braucht")}</p></div></div>
+    <div class="sect-h"><div><h2>${L("6 grammar points that give you points","6 Grammatik-Punkte, die Punkte bringen")} ${wtag("und")}</h2><p>${L("Only what a B1 email needs","Nur was eine B1-E-Mail braucht")}</p></div></div>
     <div class="g g2">${SW.gram.map((g,i)=>`<div class="card cpad wg"><h3><span class="inum">${i+1}</span>${esc(g.t)}</h3><small>${esc(g.en)}</small>${g.ex.map(x=>`<p class="wex">${md(x)}</p>`).join("")}<p class="wtip">${md(g.tip)}</p></div>`).join("")}</div>
-    <div class="card block prose" style="margin-top:18px"><h2 style="font-size:17px">du ↔ Sie</h2><p class="sub">${L("The words that change with the register","Die Wörter, die sich mit der Anrede ändern")}</p>
+    <div class="card block prose" style="margin-top:18px"><h2 style="font-size:17px">du ↔ Sie ${wtag("mem")}</h2><p class="sub">${L("The words that change with the register","Die Wörter, die sich mit der Anrede ändern")}</p>
       <table class="gt"><thead><tr>${P.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${P.rows.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td style="font-family:var(--serif)">${esc(r[1])}</td><td style="font-family:var(--serif)">${esc(r[2])}</td></tr>`).join("")}</tbody></table>
       <div class="callout warn" style="margin:0">${I("alert")}<span>${md(P.note)}</span></div></div>
-    <div class="sect-h" style="margin-top:8px"><div><h2>${L("Mistakes that cost the most","Fehler, die am meisten kosten")}</h2></div></div>${ins(SW.mistakes)}
-    <div class="sect-h" style="margin-top:28px"><div><h2>${L("5-minute checklist","5-Minuten-Checkliste")}</h2><p>${L("Go through it at the end of every text – also in the exam","Am Ende jedes Textes durchgehen – auch in der Prüfung")}</p></div></div>${ins(SW.check,"check")}
+    <div class="sect-h" style="margin-top:8px"><div><h2>${L("Mistakes that cost the most","Fehler, die am meisten kosten")} ${wtag("und")}</h2></div></div>${ins(SW.mistakes)}
+    <div class="sect-h" style="margin-top:28px"><div><h2>${L("5-minute checklist","5-Minuten-Checkliste")} ${wtag("und")}</h2><p>${L("Go through it at the end of every text – also in the exam","Am Ende jedes Textes durchgehen – auch in der Prüfung")}</p></div></div>${ins(SW.check,"check")}
     <div class="pager"><a href="#schreiben-s-${SW.scen[SW.scen.length-1].id}"><small>${L("Back","Zurück")}</small>← ${L("Scenarios","Szenarien")}</a><a class="nx" href="#schreiben-practice"><small>${L("Next","Weiter")}</small>${L("Practice","Übung")} →</a></div></div>`);
 }
 
@@ -8662,6 +8705,7 @@ function wPracticeHome(){
   const sc = id => SW.scen.find(s=>s.id===id) || {};
   const open = SW.prompts.filter(p=>!(WDR[p.id]||{}).done), rnd = (open.length ? open : SW.prompts)[Math.floor(Math.random()*(open.length||SW.prompts.length))];
   page(wHdr() + wTabs("p") + `<div style="max-width:980px">
+    <div class="callout">${I("info")}<span>${L("While you write, the task page has the <b>Core 20</b> (try from memory first) and the scenario phrases (look up only) in folds.","Beim Schreiben findest du auf der Aufgabenseite die <b>Core 20</b> (erst aus dem Kopf versuchen) und die Szenario-Sätze (nur nachschlagen) zum Aufklappen.")}</span></div>
     <div class="card rc" style="flex-direction:row;align-items:center;gap:16px;margin-bottom:18px"><div class="ico b1">${I("clock")}</div><div style="flex:1"><h3>${L("Exam mode","Prüfungsmodus")}</h3><p>${L("A random task you haven't finished yet, with the 30-minute timer.","Eine zufällige Aufgabe, die du noch nicht fertig hast, mit 30-Minuten-Timer.")}</p></div><a class="btn pri" href="#schreiben-p-${rnd.id}" data-wstart>${I("play","width:14px;height:14px")} ${L("Start","Start")}</a></div>
     ${SW.scen.map(s=>`<div class="sect-h" style="margin:18px 0 10px"><div><h2 style="font-size:15.5px">${s.n} · ${esc(s.t)} ${regBadge(s.reg)}</h2></div><a href="#schreiben-s-${s.id}">${L("Model email","Muster-E-Mail")} →</a></div>
       <div class="g g2">${SW.prompts.filter(p=>p.sc===s.id).map(p=>{ const d = WDR[p.id]||{}, w = wWords(d.t||"");
@@ -8721,7 +8765,8 @@ function wPrompt(id){
       <p style="margin:16px 0 8px;font-weight:600">${L("Answer the email. Write something about all four points:","Antworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten:")}</p>
       <div class="wchk">${p.pts.map((x,j)=>`<label class="${d.pts[j]?"on":""}" data-wpt="${j}"><i class="pd p${j+1}">${d.pts[j]?"✓":j+1}</i><span>${esc(x)}</span></label>`).join("")}</div>
       <p class="note" style="margin:12px 0 0">${L("Think of: a good order of the points, Betreff, Anrede, opening and closing.","Denken Sie an: eine passende Reihenfolge der Punkte, Betreff, Anrede, Einleitung und Schluss.")}</p>
-      <details class="wfold"><summary>${L("Phrases for this scenario","Redemittel für dieses Szenario")}</summary>${s.red.map(g=>`<div><h4>${esc(g.t)}</h4>${g.r.map(([de,en])=>`<div class="kr"><p>${esc(de)}</p><small>${esc(en)}</small></div>`).join("")}</div>`).join("")}</details>
+      <details class="wfold"><summary>Core 20 ${wtag("mem")} <small>${L("try from memory first","erst aus dem Kopf versuchen")}</small></summary>${coreFold()}</details>
+      <details class="wfold"><summary>${L("Phrases for this scenario","Redemittel für dieses Szenario")} ${wtag("ref")}</summary>${s.red.map(g=>`<div><h4>${esc(g.t)}</h4>${g.r.map(([de,en])=>`<div class="kr"><p>${esc(de)}</p><small>${esc(en)}</small></div>`).join("")}</div>`).join("")}</details>
     </div>
     <div class="wright">
       <div class="wbar"><div class="wtime" id="wtime">${I("clock","width:16px;height:16px")}<b>${fmtT(tLeft())}</b></div><button class="btn sm" id="wtgo"></button><button class="btn sm ghost" id="wtre" title="${L("Reset timer","Timer zurücksetzen")}">↺</button><span class="badge" id="wcount" style="margin-left:auto"></span></div>
@@ -8733,7 +8778,7 @@ function wPrompt(id){
         ${nx?`<a class="btn ghost" href="#schreiben-p-${nx.id}">${L("Next task","Nächste Aufgabe")} →</a>`:""}
       </div>
       <p class="note" id="wmsg" style="margin:8px 0 0">${L("Paste the copied text into a chat with Claude: you get a grade for the 3 telc criteria and every mistake corrected.","Füge den kopierten Text in einen Chat mit Claude ein: du bekommst eine Bewertung nach den 3 telc-Kriterien und jeden Fehler korrigiert.")}</p>
-      <details class="wfold" ${d.done?"open":""}><summary>${L("5-minute checklist","5-Minuten-Checkliste")}</summary>${ins(SW.check,"check")}</details>
+      <details class="wfold" ${d.done?"open":""}><summary>${L("5-minute checklist","5-Minuten-Checkliste")} ${wtag("und")}</summary>${ins(SW.check,"check")}</details>
     </div></div>`);
   drawTimer(); drawHints(p);
 }
@@ -8760,6 +8805,9 @@ document.addEventListener("click", e=>{
   if(!id.startsWith("schreiben")) return;
   const rg = el.closest("[data-reg]"); if(rg){ e.preventDefault(); REG = rg.dataset.reg; store.set("kt-reg", REG); const y = scrollY; route(); scrollTo(0,y); return; }
   const jp = el.closest("[data-jump]"); if(jp){ e.preventDefault(); const t = document.getElementById(jp.dataset.jump); if(t) t.scrollIntoView({behavior:"smooth", block:"start"}); return; }
+  const kf = el.closest("[data-kitf]"); if(kf){ KITF = kf.dataset.kitf; store.set("kt-kitf", KITF); route(); return; }
+  const ch = el.closest("[data-corehide]"); if(ch){ const b = $("#kitbox"), on = !b.classList.contains("hideDe"); b.classList.toggle("hideDe", on); ch.textContent = on ? L("Show German","Deutsch zeigen") : L("Hide German","Deutsch verstecken"); return; }
+  const cr = el.closest("#kitbox .kr"); if(cr){ cr.classList.toggle("peek"); return; }
   const ml = el.closest("[data-ml]"); if(ml){ ml.classList.toggle("sh"); return; }
   if(el.closest("[data-wen]")){ const b = el.closest("[data-wen]"), on = !b.classList.contains("on"); b.classList.toggle("on", on); document.querySelectorAll(".mail .ml").forEach(x=>x.classList.toggle("sh", on)); return; }
   if(el.closest("[data-wstart]")){ WTIM = {id:null, left:1800, end:0}; setTimeout(()=>{ if(!WTIM.end){ WTIM.end = Date.now() + WTIM.left*1000; drawTimer(); } }, 60); return; }
